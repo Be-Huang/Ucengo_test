@@ -18,3 +18,19 @@
 - **結帳系統**：支持使用 **TRC20-USDT** 進行支付，實現穩定幣交易。
 - **訂單查詢系統**：用戶可以查看和追蹤訂單狀態。
 - **後台管理系統**：管理員可以進行商品管理、訂單管理、用戶管理等操作。
+
+## Composer
+
+此項目使用 Composer 來管理 PHP 依賴，以下是 composer.json 中的主要依賴庫：
+
+- **Laravel 框架**："laravel/framework": "^11.9"
+
+- **TRON API**："iexbase/tron-api": "^5.0"，用於與 TRON 網絡進行交互。
+
+其他依賴：
+
+- **Guzzle**："guzzlehttp/guzzle": "^7.2"，用於處理 HTTP 請求。
+
+- **Web3p**："web3p/web3.php": "^0.3.2" 和 "web3p/ethereum-tx": "^0.4.3"，用於以太坊和 TRON 交易。
+
+- **Laravel Sanctum**："laravel/sanctum": "^4.0"，用於 API 身份驗證。
