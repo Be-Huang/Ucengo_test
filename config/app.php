@@ -185,5 +185,5 @@ return [
     
     'net' => env('NET', 'default_value'),
     
-    'kycloginUrl' => env('kycloginUrl', 'https://api.testing.b.style/api/dapp/connect/info'),
+    'kycloginUrl' => env('kycloginUrl', 'default_value'),
 ];
