@@ -1,0 +1,140 @@
+2025-02-21 16:48:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 3
+            [product_id] => 7
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-03-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-04T19:01:02.000000Z
+            [deleted_at] => 2025-02-05 03:01:02
+        )
+
+    [datetime] => 2025-02-21 16:48:48
+)
+
+========END========
+2025-02-21 16:55:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 3
+            [product_id] => 7
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.006
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-03-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-21T08:48:48.000000Z
+            [deleted_at] => 2025-02-21 16:48:48
+        )
+
+    [datetime] => 2025-02-21 16:55:02
+)
+
+========END========
+2025-02-21 17:21:08
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 3
+            [product_id] => 7
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.2
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-03-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-21T08:55:02.000000Z
+            [deleted_at] => 2025-02-21 16:55:02
+        )
+
+    [datetime] => 2025-02-21 17:21:08
+)
+
+========END========
+2025-02-21 17:21:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 3
+            [product_id] => 7
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.23
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-03-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-21T09:21:08.000000Z
+            [deleted_at] => 2025-02-21 17:21:08
+        )
+
+    [datetime] => 2025-02-21 17:21:18
+)
+
+========END========
+2025-02-21 17:37:16
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 1
+            [product_id] => 4
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-03-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-21T09:21:18.000000Z
+            [deleted_at] => 2025-02-21 17:21:18
+        )
+
+    [datetime] => 2025-02-21 17:37:16
+)
+
+========END========

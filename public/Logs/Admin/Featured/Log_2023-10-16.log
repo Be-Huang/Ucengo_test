@@ -1,0 +1,186 @@
+2023-10-16 10:09:20
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-16 10:09:20
+)
+
+========END========
+2023-10-16 10:10:11
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 3
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-16 10:10:11
+)
+
+========END========
+2023-10-16 10:12:16
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 15
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-16 10:12:16
+)
+
+========END========
+2023-10-16 10:28:30
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 
+        )
+
+    [datetime] => 2023-10-16 10:28:30
+)
+
+========END========
+2023-10-16 10:28:38
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-16 10:28:38
+)
+
+========END========
+2023-10-16 11:43:41
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => 直購商品
+            [is_life] => 0
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 直購商品
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [5] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [datetime] => 2023-10-16 11:43:41
+)
+
+========END========
+2023-10-16 11:43:47
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-16 11:43:47
+)
+
+========END========
+2023-10-16 11:44:03
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => 分期商品
+            [is_life] => 0
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 分期商品
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [5] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [datetime] => 2023-10-16 11:44:03
+)
+
+========END========
+2023-10-16 11:44:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-16 11:44:08
+)
+
+========END========

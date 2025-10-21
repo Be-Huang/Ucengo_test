@@ -1,0 +1,47 @@
+2023-09-22 17:39:12
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 28
+            [ecpay_info] => {"Barcode1":"1209256V1","Barcode2":"2176326826174583","Barcode3":"092518000001000","ExpireDate":"2023\/09\/25 23:59:59","MerchantID":"2000132","MerchantTradeNo":"XBN230922Y5HZ8T61001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1000","TradeDate":"2023\/09\/22 17:39:12","TradeNo":"2309221738598319","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"231A8D2269B2E4846C8F786D21401AC596994E8DC775E921D557F801408CC72E"}
+        )
+
+    [datetime] => 2023-09-22 17:39:12
+)
+
+========END========
+2023-09-22 17:39:15
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 28
+            [ecpay_info] => {"Barcode1":"1209256V1","Barcode2":"2176326826174583","Barcode3":"092518000001000","ExpireDate":"2023\/09\/25 23:59:59","MerchantID":"2000132","MerchantTradeNo":"XBN230922Y5HZ8T61001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1000","TradeDate":"2023\/09\/22 17:39:12","TradeNo":"2309221738598319","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"231A8D2269B2E4846C8F786D21401AC596994E8DC775E921D557F801408CC72E"}
+        )
+
+    [datetime] => 2023-09-22 17:39:15
+)
+
+========END========
+2023-09-22 17:42:47
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 28
+            [payment_date] => 2023-09-22
+            [payment] => 1000
+            [ecpay_return] => {"PaymentType":"BARCODE_BARCODE","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/09\/22 17:42:47","TradeNo":"2309221738598319","TradeAmt":"1000","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"XBN230922Y5HZ8T61001","CustomField4":null,"CheckMacValue":"BAC886DEE1158E76A861E2E2258957CAF4AF1D4B8E0F0F2C2F368B5073F7E764","TradeDate":"2023\/09\/22 17:38:59","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-09-22 17:42:47
+)
+
+========END========

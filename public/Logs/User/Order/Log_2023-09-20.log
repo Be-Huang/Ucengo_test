@@ -1,0 +1,162 @@
+2023-09-20 14:05:09
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ZTH2309204VP
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 11
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 11
+            [p_id] => 2
+            [pc_id] => 3
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 128G"},{"lang_id":2,"name":"黑色 + 128G"},{"lang_id":3,"name":"Black + 128G"},{"lang_id":4,"name":"黒 + 128G"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 11
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-20 14:05:09
+)
+
+========END========
+2023-09-20 14:05:30
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 9
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市大安區TEST
+            [current_addr] => 台北市大安區TEST
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-09-20 14:05:30
+)
+
+========END========
+2023-09-20 14:06:00
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 9
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區TEST","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"TEST"}
+            [contactData] => {"secret":1,"name1":"TEST","name2":"TEST","relationship1":"TE","relationship2":"TE","tel1":"091212121212","phone1":"0900000000","phone2":"0900000000","tel2":"091212121212"}
+        )
+
+    [datetime] => 2023-09-20 14:06:00
+)
+
+========END========
+2023-09-20 14:06:52
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 9
+            [TWID_county] => 新北市
+            [TWID_date] => 33/3/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/ZTH2309204VP\/front_1695190012.png","back":"Order\/ZTH2309204VP\/back_1695190012.png","secondfront":"Order\/ZTH2309204VP\/secondfront_1695190012.png","secondback":"Order\/ZTH2309204VP\/secondback_1695190012.png"}
+        )
+
+    [datetime] => 2023-09-20 14:06:52
+)
+
+========END========
+2023-09-20 14:06:53
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 9
+            [TWID_county] => 新北市
+            [TWID_date] => 33/3/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/ZTH2309204VP\/front_1695190013.png","back":"Order\/ZTH2309204VP\/back_1695190013.png","secondfront":"Order\/ZTH2309204VP\/secondfront_1695190013.png","secondback":"Order\/ZTH2309204VP\/secondback_1695190013.png"}
+        )
+
+    [datetime] => 2023-09-20 14:06:53
+)
+
+========END========
+2023-09-20 14:07:03
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 9
+            [image] => {"back":"Order\/ZTH2309204VP\/back_1695190013.png","front":"Order\/ZTH2309204VP\/front_1695190013.png","secondback":"Order\/ZTH2309204VP\/secondback_1695190013.png","secondfront":"Order\/ZTH2309204VP\/secondfront_1695190013.png","signature":"Order\/ZTH2309204VP\/sign_1695190023.png"}
+        )
+
+    [datetime] => 2023-09-20 14:07:03
+)
+
+========END========

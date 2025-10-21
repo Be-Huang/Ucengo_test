@@ -1,0 +1,30 @@
+2023-07-28 11:19:21
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'field list' (SQL: update `products` set `status` = 2, `products`.`updated_at` = 2023-07-28 11:19:21 where `id` = 3)
+========END========
+2023-07-31 16:19:05
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = 230728, `lang` = 1, `products_name`.`updated_at` = 2023-07-31 16:19:05 where `id` = 4)
+========END========
+2023-07-31 16:19:05
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = ?, `lang` = 2, `products_name`.`updated_at` = 2023-07-31 16:19:05 where `id` = 5)
+========END========
+2023-07-31 16:20:19
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = 230728, `lang` = 1, `products_name`.`updated_at` = 2023-07-31 16:20:19 where `id` = 4)
+========END========
+2023-07-31 16:20:19
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = ?, `lang` = 2, `products_name`.`updated_at` = 2023-07-31 16:20:19 where `id` = 5)
+========END========
+2023-07-31 16:20:49
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = 230728, `lang` = 1, `products_name`.`updated_at` = 2023-07-31 16:20:49 where `id` = 4)
+========END========
+2023-07-31 16:20:49
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = ?, `lang` = 2, `products_name`.`updated_at` = 2023-07-31 16:20:49 where `id` = 5)
+========END========
+2023-07-31 16:22:01
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = 230728, `lang` = 1, `products_name`.`updated_at` = 2023-07-31 16:22:01 where `id` = 4)
+========END========
+2023-07-31 16:22:01
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'lang' in 'field list' (SQL: update `products_name` set `name` = 20230728rrr, `lang` = 2, `products_name`.`updated_at` = 2023-07-31 16:22:01 where `id` = 5)
+========END========
+2023-08-01 07:04:25
+SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'name' cannot be null (SQL: update `mall_name` set `name` = ?, `lang_id` = 2, `mall_name`.`updated_at` = 2023-08-01 07:04:25 where `id` = 7)
+========END========

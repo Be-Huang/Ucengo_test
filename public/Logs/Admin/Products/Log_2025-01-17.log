@@ -1,0 +1,1310 @@
+2025-01-17 03:29:04
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                    [5] => ROT
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-16T06:59:48.000000Z
+            [deleted_at] => 2025-01-16 06:59:44
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST24120301
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => TEST241203
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 189
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 190
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST24120301
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 63
+                    [name] => TEST241203
+                    [lang_id] => 2
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 03:29:04
+)
+
+========END========
+2025-01-17 03:29:22
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                    [5] => ROT
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-17T03:29:04.000000Z
+            [deleted_at] => 2025-01-17 03:29:04
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST24120301
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => TEST241203
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 189
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 190
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST24120301
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 63
+                    [name] => TEST241203
+                    [lang_id] => 2
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 03:29:22
+)
+
+========END========
+2025-01-17 03:35:54
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                    [5] => ROT
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-17T03:29:22.000000Z
+            [deleted_at] => 2025-01-17 03:29:22
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST24120301
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => TEST241203
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 189
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 190
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST24120301
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 63
+                    [name] => TEST241203
+                    [lang_id] => 2
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 03:35:54
+)
+
+========END========
+2025-01-17 03:41:38
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                    [5] => ROT
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-17T03:35:54.000000Z
+            [deleted_at] => 2025-01-17 03:35:54
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST24120301
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => TEST241203
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 189
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 190
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST24120301
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 63
+                    [name] => TEST241203
+                    [lang_id] => 2
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 03:41:38
+)
+
+========END========
+2025-01-17 07:57:45
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                    [5] => ROT
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-17T03:41:38.000000Z
+            [deleted_at] => 2025-01-17 03:41:38
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST24120301
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => TEST241203
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 189
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 190
+                                    [p_id] => 41
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-14T09:21:00.000000Z
+                                    [updated_at] => 2025-01-16T05:52:19.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST24120301
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 63
+                    [name] => TEST241203
+                    [lang_id] => 2
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 07:57:45
+)
+
+========END========
+2025-01-17 07:57:49
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23", "ROT"]
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-17T07:57:45.000000Z
+            [deleted_at] => 2025-01-17 07:57:45
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 374
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 375
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-17 07:57:49
+)
+
+========END========
+2025-01-17 08:09:38
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.1
+            [fee] => 0
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [stock] => 0
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [is_life] => 1
+            [is_delete] => 0
+            [image] => [{"image":"products\/SANO\/SANO_1737101378_0.png","main":1}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [status] => 2
+            [symbol] => USDT
+            [tag] => []
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 43
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                    [created_at] => 2025-01-17 08:09
+                    [updated_at] => 2025-01-17 08:09
+                )
+
+        )
+
+    [datetime] => 2025-01-17 08:09:38
+)
+
+========END========
+2025-01-17 08:27:55
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 1, "image": "products/SANO/SANO_1737101378_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-17T08:09:38.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 1
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                    [0] => Array
+                        (
+                            [image] => data:image/png;base64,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
+                            [main] => 1
+                        )
+
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-17 08:27:55
+)
+
+========END========
+2025-01-17 08:29:00
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 1, "image": "products/SANO/SANO_1737102115_1.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-17T08:27:55.000000Z
+            [deleted_at] => 2025-01-17 08:27:55
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 1
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                    [0] => Array
+                        (
+                            [image] => data:image/png;base64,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
+                            [main] => 1
+                        )
+
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-17 08:29:00
+)
+
+========END========

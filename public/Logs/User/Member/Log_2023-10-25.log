@@ -1,0 +1,36 @@
+2023-10-25 10:32:06
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 364008
+        )
+
+    [datetime] => 2023-10-25 10:32:06
+)
+
+========END========
+2023-10-25 10:32:17
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [member_no] => DSQ231025APF
+            [name] => 測試1
+            [birth] => 2023-10-25
+            [TWID] => N120000001
+            [phone] => 0975673906
+            [phone_verified] => 1
+            [type] => 1
+            [account] => aaa123456
+            [password] => 12345678
+            [passwd_hash] => $2y$10$u2xY9Wot4GasLcVmq8ybq.vLVIoAI8rN1hzrniUMGkXfEw2FifuCm
+        )
+
+    [datetime] => 2023-10-25 10:32:17
+)
+
+========END========

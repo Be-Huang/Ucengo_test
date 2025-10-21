@@ -1,0 +1,235 @@
+2025-04-22 16:47:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T00:09:38.000000Z
+            [updated_at] => 2025-01-20T00:23:48.000000Z
+            [deleted_at] => 2025-01-20 03:45:01
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                    [5] => Array
+                        (
+                            [lang] => 6
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 193
+                                    [p_id] => 43
+                                    [attr_id] => 2
+                                    [attrd_id] => 8
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-19T19:45:00.000000Z
+                                    [updated_at] => 2025-01-19T19:45:00.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => XL
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-04-22 16:47:02
+)
+
+========END========
+2025-04-22 16:47:07
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 1, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 0, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T00:09:38.000000Z
+            [updated_at] => 2025-04-22T08:47:02.000000Z
+            [deleted_at] => 2025-04-22 16:47:02
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 376
+                    [difference] => 0.100000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-04-22 16:47:07
+)
+
+========END========

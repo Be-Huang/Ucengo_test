@@ -1,0 +1,137 @@
+2024-12-24 02:27:45
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => STV241224X1Q
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.04
+            [price_review] => 0.04
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 8
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"攜帶式水壺","lang_id":1},{"name":"携带式水壶","lang_id":2},{"name":"portable kettle","lang_id":3},{"name":"ポータブルケトル","lang_id":4},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 4
+                    [created_at] => 2024-12-24 02:27
+                    [updated_at] => 2024-12-24 02:27
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 8
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-24 02:27:45
+)
+
+========END========
+2024-12-24 10:12:25
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 8
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 新竹縣新埔鎮eee
+            [current_addr] => 宜蘭縣員山鄉3333
+            [resident_tel] => 
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"need_carrier":"1","name":"Erasmo Ramirez","tel":null,"phone":"0900000001","carrier":"\/2221111","addr":"宜蘭縣員山鄉3333","receiver_county":"宜蘭縣","receiver_district":"員山鄉","receiver_addr":"3333"}
+        )
+
+    [datetime] => 2024-12-24 10:12:25
+)
+
+========END========
+2024-12-24 10:19:15
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 8
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 新竹縣新埔鎮eee
+            [current_addr] => 宜蘭縣員山鄉3333
+            [resident_tel] => 
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"need_carrier":"0","name":"Erasmo Ramirez","tel":null,"phone":"0900000001","carrier":null,"addr":"宜蘭縣員山鄉3333","receiver_county":"宜蘭縣","receiver_district":"員山鄉","receiver_addr":"3333"}
+        )
+
+    [datetime] => 2024-12-24 10:19:15
+)
+
+========END========
+2024-12-24 10:20:02
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 8
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 新竹縣新埔鎮eee
+            [current_addr] => 宜蘭縣員山鄉3333
+            [resident_tel] => 
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"need_carrier":"1","name":"Erasmo Ramirez","tel":null,"phone":"0900000001","carrier":"\/1212121","addr":"宜蘭縣員山鄉3333","receiver_county":"宜蘭縣","receiver_district":"員山鄉","receiver_addr":"3333"}
+        )
+
+    [datetime] => 2024-12-24 10:20:02
+)
+
+========END========

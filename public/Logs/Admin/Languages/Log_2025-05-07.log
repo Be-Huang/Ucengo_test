@@ -1,0 +1,112 @@
+2025-05-07 14:51:55
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-05-07 14:51:55
+)
+
+========END========
+2025-05-07 15:06:30
+Array
+(
+    [function] => updateDataBySave
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-05-07 15:06:30
+)
+
+========END========
+2025-05-07 15:07:25
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-05-07 15:07:25
+)
+
+========END========
+2025-05-07 15:07:38
+Array
+(
+    [function] => updateDataBySave
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-05-07 15:07:38
+)
+
+========END========
+2025-05-07 15:08:41
+Array
+(
+    [function] => updateDataBySave
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-05-07 15:08:41
+)
+
+========END========
+2025-05-07 15:08:56
+Array
+(
+    [function] => updateDataBySave
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-05-07 15:08:56
+)
+
+========END========
+2025-05-07 15:09:05
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 4
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-05-07 15:09:05
+)
+
+========END========
+2025-05-07 15:09:19
+Array
+(
+    [function] => updateDataBySave
+    [data] => Array
+        (
+            [id] => 4
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-05-07 15:09:19
+)
+
+========END========

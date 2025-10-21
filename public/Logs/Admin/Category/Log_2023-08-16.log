@@ -1,0 +1,154 @@
+2023-08-16 02:55:23
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/MONKEY\/MONKEY_1692091115_0.png"},{"main":0,"image":"products\/MONKEY\/MONKEY_1692091115_2.png"}]
+        )
+
+    [datetime] => 2023-08-16 02:55:23
+)
+
+========END========
+2023-08-16 02:55:45
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/MONKEY\/MONKEY_1692091115_2.png"}]
+        )
+
+    [datetime] => 2023-08-16 02:55:45
+)
+
+========END========
+2023-08-16 02:56:00
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => []
+        )
+
+    [datetime] => 2023-08-16 02:56:00
+)
+
+========END========
+2023-08-16 02:57:30
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"}]
+        )
+
+    [datetime] => 2023-08-16 02:57:30
+)
+
+========END========
+2023-08-16 02:57:32
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"}]
+        )
+
+    [datetime] => 2023-08-16 02:57:32
+)
+
+========END========
+2023-08-16 02:57:34
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"}]
+        )
+
+    [datetime] => 2023-08-16 02:57:34
+)
+
+========END========
+2023-08-16 03:59:10
+Array
+(
+    [function] => deleteImage
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":1,"image":"products\/MONKEY\/MONKEY_1692157869_3.png"},{"main":0,"image":"products\/MONKEY\/MONKEY_1692157899_4.png"}]
+        )
+
+    [datetime] => 2023-08-16 03:59:10
+)
+
+========END========
+2023-08-16 03:59:14
+Array
+(
+    [function] => deleteImage
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":0,"image":"products\/DOC12345\/DOC12345_1692090920.png"},{"main":1,"image":"products\/MONKEY\/MONKEY_1692157869_3.png"},{"main":0,"image":"products\/MONKEY\/MONKEY_1692157899_4.png"}]
+        )
+
+    [datetime] => 2023-08-16 03:59:14
+)
+
+========END========
+2023-08-16 03:59:16
+Array
+(
+    [function] => deleteImage
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":1,"image":"products\/MONKEY\/MONKEY_1692157869_3.png"},{"main":0,"image":"products\/MONKEY\/MONKEY_1692157899_4.png"}]
+        )
+
+    [datetime] => 2023-08-16 03:59:16
+)
+
+========END========
+2023-08-16 03:59:20
+Array
+(
+    [function] => deleteImage
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":1,"image":"products\/MONKEY\/MONKEY_1692157869_3.png"}]
+        )
+
+    [datetime] => 2023-08-16 03:59:20
+)
+
+========END========
+2023-08-16 03:59:23
+Array
+(
+    [function] => deleteImage
+    [data] => Array
+        (
+            [id] => 18
+            [image] => [{"main":1}]
+        )
+
+    [datetime] => 2023-08-16 03:59:23
+)
+
+========END========

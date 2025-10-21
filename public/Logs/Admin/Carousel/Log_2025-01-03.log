@@ -1,0 +1,66 @@
+2025-01-03 08:42:43
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [customize_id] => PZC231016X4T
+            [title] => 輪播圖1
+            [link] => google
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-10-16T23:01:02.000000Z
+            [updated_at] => 2023-10-26T01:11:02.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+        )
+
+    [datetime] => 2025-01-03 08:42:43
+)
+
+========END========
+2025-01-03 08:42:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [customize_id] => PZC231016X4T
+            [title] => 輪播01
+            [link] => google
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-10-16T23:01:02.000000Z
+            [updated_at] => 2025-01-03T08:42:43.000000Z
+            [deleted_at] => 2025-01-03 08:42:43
+            [has_upload] => 0
+        )
+
+    [datetime] => 2025-01-03 08:42:57
+)
+
+========END========
+2025-01-03 08:43:04
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [customize_id] => PZC231016X4T
+            [title] => 輪播01
+            [link] => google
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-10-16T23:01:02.000000Z
+            [updated_at] => 2025-01-03T08:42:57.000000Z
+            [deleted_at] => 2025-01-03 08:42:57
+            [has_upload] => 0
+        )
+
+    [datetime] => 2025-01-03 08:43:04
+)
+
+========END========

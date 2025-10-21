@@ -1,0 +1,66 @@
+2023-10-25 16:15:27
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 越南文
+            [code] => VN
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-25 16:15:27
+)
+
+========END========
+2023-10-25 16:16:28
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 111
+            [code] => 11
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-25 16:16:28
+)
+
+========END========
+2023-10-25 16:43:47
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:43:47
+)
+
+========END========
+2023-10-25 16:43:48
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 7
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:43:48
+)
+
+========END========

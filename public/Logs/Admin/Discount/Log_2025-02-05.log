@@ -1,0 +1,50 @@
+2025-02-05 09:07:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [type] => 1
+            [category_id] => 0
+            [minimum_purchase] => 20000.01
+            [discount] => 200.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-03-09 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-03T03:17:29.000000Z
+            [updated_at] => 2025-02-03T08:54:44.000000Z
+            [deleted_at] => 2025-02-03 08:54:44
+        )
+
+    [datetime] => 2025-02-05 09:07:07
+)
+
+========END========
+2025-02-05 09:07:22
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [type] => 1
+            [category_id] => 0
+            [minimum_purchase] => 20000.012
+            [discount] => 200.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-03-09 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-03T03:17:29.000000Z
+            [updated_at] => 2025-02-05T09:07:07.000000Z
+            [deleted_at] => 2025-02-05 09:07:07
+        )
+
+    [datetime] => 2025-02-05 09:07:22
+)
+
+========END========

@@ -1,0 +1,134 @@
+2023-10-12 11:16:45
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [payment_status] => 2
+            [delivery] => 2
+            [status] => -1
+            [reply] => "2023-10-12 11:16:45|你怪怪的"
+            [price_review] => 21000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 25
+            [price_review] => 23100
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 25
+            [period_review] => 3
+            [monthly_payment] => 7700
+            [down_payment] => 7700
+        )
+
+    [datetime] => 2023-10-12 11:16:45
+)
+
+========END========
+2023-10-12 11:22:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 19
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => -3
+            [price_review] => 60000
+            [interest_review] => 6000.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 19
+            [price_review] => 66000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 19
+            [period_review] => 21
+            [monthly_payment] => 3142
+            [down_payment] => 3160
+        )
+
+    [datetime] => 2023-10-12 11:22:26
+)
+
+========END========
+2023-10-12 11:24:27
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 14
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => -2
+            [price_review] => 40000
+            [interest_review] => 6000.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 14
+            [price_review] => 46000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 14
+            [period_review] => 21
+            [monthly_payment] => 2190
+            [down_payment] => 2200
+        )
+
+    [datetime] => 2023-10-12 11:24:27
+)
+
+========END========
+2023-10-12 16:14:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [payment_status] => 2
+            [delivery] => 2
+            [status] => 0
+            [reply] => "2023-10-12 16:14:13|測試測試測試測試測"
+            [price_review] => 42000
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 28
+            [price_review] => 44000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 28
+            [period_review] => 12
+            [monthly_payment] => 3666
+            [down_payment] => 3674
+        )
+
+    [datetime] => 2023-10-12 16:14:13
+)
+
+========END========

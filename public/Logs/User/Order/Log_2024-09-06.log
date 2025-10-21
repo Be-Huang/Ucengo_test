@@ -1,0 +1,144 @@
+2024-09-06 16:49:38
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => BDP240906M61
+            [m_id] => 7
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 31000
+            [price_review] => 31000
+            [price_type] => 1
+            [fee] => 1.44
+            [fee_type] => 2
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 5
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 149
+            [period] => 12
+            [period_review] => 12
+            [monthly_payment] => 2750
+            [down_payment] => 2750
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 149
+            [p_id] => 4
+            [pc_id] => 297
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [price] => 33000
+            [price_review] => 33000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 149
+            [m_id] => 7
+            [name] => 測試1
+            [birth] => 1995-01-01
+            [TWID] => N120000001
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975673906
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-09-06 16:49:38
+)
+
+========END========
+2024-09-06 16:50:10
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 128
+            [birth] => 1995-01-01
+            [TWID] => N120000001
+            [phone] => 0975673906
+            [email] => 
+            [resident_addr] => 台北市大安區RAYS
+            [current_addr] => 台北市大安區RAYS
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-09-06 16:50:10
+)
+
+========END========
+2024-09-06 16:50:53
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 128
+            [receiverData] => {"has_taxID":0,"name":"測試1","tel":null,"phone":"0975673906","addr":"台北市大安區RAYS","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"RAYS"}
+            [contactData] => {"secret":1,"name1":"rrr","relationship1":"rrr","tel1":null,"phone1":"0912121212","phone2":"0912121212","name2":"eee","relationship2":"eee"}
+        )
+
+    [datetime] => 2024-09-06 16:50:53
+)
+
+========END========
+2024-09-06 16:52:01
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 128
+            [TWID_county] => 基市
+            [TWID_date] => 50/11/18
+            [TWID_type] => 2
+            [image] => {"front":"Order\/BDP240906M61\/front_1725612720.png","back":"Order\/BDP240906M61\/back_1725612721.png"}
+        )
+
+    [datetime] => 2024-09-06 16:52:01
+)
+
+========END========
+2024-09-06 16:52:17
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 128
+            [image] => {"back":"Order\/BDP240906M61\/back_1725612721.png","front":"Order\/BDP240906M61\/front_1725612720.png","signature":"Order\/BDP240906M61\/sign_1725612737.png"}
+        )
+
+    [datetime] => 2024-09-06 16:52:17
+)
+
+========END========

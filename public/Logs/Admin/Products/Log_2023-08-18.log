@@ -1,0 +1,3140 @@
+2023-08-18 07:10:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 2
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-17T06:34:43.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 山道猴子的一生
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 吱吱吱
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=2
+                        )
+
+                    [3] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=3
+                        )
+
+                    [4] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=4
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子的一生
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => 吱吱吱
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-18 07:10:21
+)
+
+========END========
+2023-08-18 07:10:33
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1"]
+            [shipping] => ["1"]
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T07:10:21.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [difference] => 3500.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 5
+                    [difference] => 1700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 2
+                    [difference] => 2700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [4] => Array
+                (
+                    [id] => 4
+                    [difference] => 4000.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [5] => Array
+                (
+                    [id] => 1
+                    [difference] => 4700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [p_id] => 1
+                    [period] => 3
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":5268,\"monthly_pay\":5266,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":4600,\"monthly_pay\":4600,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":4668,\"monthly_pay\":4666,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":5000,\"monthly_pay\":5000,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":5434,\"monthly_pay\":5433,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":5668,\"monthly_pay\":5666,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [p_id] => 1
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":2635,\"monthly_pay\":2633,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":2300,\"monthly_pay\":2300,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":2335,\"monthly_pay\":2333,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":2500,\"monthly_pay\":2500,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":2720,\"monthly_pay\":2716,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":2835,\"monthly_pay\":2833,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [p_id] => 1
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":1760,\"monthly_pay\":1755,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":1536,\"monthly_pay\":1533,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":1560,\"monthly_pay\":1555,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":1672,\"monthly_pay\":1666,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":1812,\"monthly_pay\":1811,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":1896,\"monthly_pay\":1888,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [p_id] => 1
+                    [period] => 18
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":891,\"monthly_pay\":877,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":778,\"monthly_pay\":766,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":791,\"monthly_pay\":777,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":839,\"monthly_pay\":833,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":915,\"monthly_pay\":905,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":952,\"monthly_pay\":944,\"_interest\":0,\"total\":17000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 07:10:33
+)
+
+========END========
+2023-08-18 07:10:42
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-17T06:34:42.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 07:10:42
+)
+
+========END========
+2023-08-18 07:10:52
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T07:10:42.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 1000.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":5500,\"monthly_pay\":5500,\"_interest\":15000,\"total\":16500}","{\"combination\":9,\"down_payment\":4400,\"monthly_pay\":4400,\"_interest\":12000,\"total\":13200}","{\"combination\":8,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}","{\"combination\":10,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":250,\"monthly_pay\":250,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":200,\"monthly_pay\":200,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":172,\"monthly_pay\":166,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":136,\"monthly_pay\":133,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 8
+                    [p_id] => 2
+                    [period] => 12
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":125,\"monthly_pay\":125,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":100,\"monthly_pay\":100,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 07:10:52
+)
+
+========END========
+2023-08-18 08:27:28
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T07:10:52.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:27:28
+)
+
+========END========
+2023-08-18 08:27:34
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:27:28.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 1000.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":5500,\"monthly_pay\":5500,\"_interest\":15000,\"total\":16500}","{\"combination\":9,\"down_payment\":4400,\"monthly_pay\":4400,\"_interest\":12000,\"total\":13200}","{\"combination\":8,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}","{\"combination\":10,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":250,\"monthly_pay\":250,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":200,\"monthly_pay\":200,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":172,\"monthly_pay\":166,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":136,\"monthly_pay\":133,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 8
+                    [p_id] => 2
+                    [period] => 12
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":125,\"monthly_pay\":125,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":100,\"monthly_pay\":100,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:27:34
+)
+
+========END========
+2023-08-18 08:28:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 2
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T07:10:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 山道猴子的一生
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 吱吱吱
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=2
+                        )
+
+                    [3] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=3
+                        )
+
+                    [4] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=4
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子的一生
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => 吱吱吱
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:28:35
+)
+
+========END========
+2023-08-18 08:29:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:27:34.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:29:54
+)
+
+========END========
+2023-08-18 08:30:07
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:29:54.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 1000.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":5500,\"monthly_pay\":5500,\"_interest\":15000,\"total\":16500}","{\"combination\":9,\"down_payment\":4400,\"monthly_pay\":4400,\"_interest\":12000,\"total\":13200}","{\"combination\":8,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}","{\"combination\":10,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":250,\"monthly_pay\":250,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":200,\"monthly_pay\":200,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":172,\"monthly_pay\":166,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":136,\"monthly_pay\":133,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 8
+                    [p_id] => 2
+                    [period] => 12
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":125,\"monthly_pay\":125,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":100,\"monthly_pay\":100,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:30:07
+)
+
+========END========
+2023-08-18 08:30:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T08:28:35.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 山道猴子的一生
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 吱吱吱
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=2
+                        )
+
+                    [3] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=3
+                        )
+
+                    [4] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=4
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子的一生
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => 吱吱吱
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:30:15
+)
+
+========END========
+2023-08-18 08:30:19
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1"]
+            [shipping] => ["1"]
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T08:30:15.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [difference] => 3500.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 5
+                    [difference] => 1700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 2
+                    [difference] => 2700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [4] => Array
+                (
+                    [id] => 4
+                    [difference] => 4000.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [5] => Array
+                (
+                    [id] => 1
+                    [difference] => 4700.00
+                    [type] => 1
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [p_id] => 1
+                    [period] => 3
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":5268,\"monthly_pay\":5266,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":4600,\"monthly_pay\":4600,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":4668,\"monthly_pay\":4666,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":5000,\"monthly_pay\":5000,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":5434,\"monthly_pay\":5433,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":5668,\"monthly_pay\":5666,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [p_id] => 1
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":2635,\"monthly_pay\":2633,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":2300,\"monthly_pay\":2300,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":2335,\"monthly_pay\":2333,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":2500,\"monthly_pay\":2500,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":2720,\"monthly_pay\":2716,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":2835,\"monthly_pay\":2833,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [p_id] => 1
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":1760,\"monthly_pay\":1755,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":1536,\"monthly_pay\":1533,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":1560,\"monthly_pay\":1555,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":1672,\"monthly_pay\":1666,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":1812,\"monthly_pay\":1811,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":1896,\"monthly_pay\":1888,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [p_id] => 1
+                    [period] => 18
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":891,\"monthly_pay\":877,\"_interest\":0,\"total\":15800}","{\"combination\":3,\"down_payment\":778,\"monthly_pay\":766,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":791,\"monthly_pay\":777,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":839,\"monthly_pay\":833,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":915,\"monthly_pay\":905,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":952,\"monthly_pay\":944,\"_interest\":0,\"total\":17000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:30:19
+)
+
+========END========
+2023-08-18 08:31:09
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 2
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T08:31:01.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 山道猴子的一生
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 吱吱吱
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=2
+                        )
+
+                    [3] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=3
+                        )
+
+                    [4] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=4
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子的一生
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => 吱吱吱
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:31:09
+)
+
+========END========
+2023-08-18 08:33:14
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1"]
+            [shipping] => ["1"]
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T08:31:09.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [difference] => 10
+                    [type] => 2
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 5
+                    [difference] => 1700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 2
+                    [difference] => 2700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [4] => Array
+                (
+                    [id] => 4
+                    [difference] => 4000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [5] => Array
+                (
+                    [id] => 1
+                    [difference] => 4700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [p_id] => 1
+                    [period] => 3
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":4510,\"monthly_pay\":4510,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":4600,\"monthly_pay\":4600,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":4668,\"monthly_pay\":4666,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":5000,\"monthly_pay\":5000,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":5434,\"monthly_pay\":5433,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":5668,\"monthly_pay\":5666,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [p_id] => 1
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":2255,\"monthly_pay\":2255,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":2300,\"monthly_pay\":2300,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":2335,\"monthly_pay\":2333,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":2500,\"monthly_pay\":2500,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":2720,\"monthly_pay\":2716,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":2835,\"monthly_pay\":2833,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [p_id] => 1
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":1506,\"monthly_pay\":1503,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":1536,\"monthly_pay\":1533,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":1560,\"monthly_pay\":1555,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":1672,\"monthly_pay\":1666,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":1812,\"monthly_pay\":1811,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":1896,\"monthly_pay\":1888,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [p_id] => 1
+                    [period] => 18
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":763,\"monthly_pay\":751,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":778,\"monthly_pay\":766,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":791,\"monthly_pay\":777,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":839,\"monthly_pay\":833,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":915,\"monthly_pay\":905,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":952,\"monthly_pay\":944,\"_interest\":0,\"total\":17000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:33:14
+)
+
+========END========
+2023-08-18 08:34:38
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 2
+            [mall_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1"]
+            [shipping] => ["1"]
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-16T06:55:42.000000Z
+            [updated_at] => 2023-08-18T08:33:13.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [difference] => 10.00
+                    [type] => 2
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 5
+                    [difference] => 1700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 2
+                    [difference] => 2700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [4] => Array
+                (
+                    [id] => 4
+                    [difference] => 4000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [5] => Array
+                (
+                    [id] => 1
+                    [difference] => 4700.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [p_id] => 1
+                    [period] => 3
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":4510,\"monthly_pay\":4510,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":4600,\"monthly_pay\":4600,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":4668,\"monthly_pay\":4666,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":5000,\"monthly_pay\":5000,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":5434,\"monthly_pay\":5433,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":5668,\"monthly_pay\":5666,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [p_id] => 1
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":2255,\"monthly_pay\":2255,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":2300,\"monthly_pay\":2300,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":2335,\"monthly_pay\":2333,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":2500,\"monthly_pay\":2500,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":2720,\"monthly_pay\":2716,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":2835,\"monthly_pay\":2833,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [p_id] => 1
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":1506,\"monthly_pay\":1503,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":1536,\"monthly_pay\":1533,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":1560,\"monthly_pay\":1555,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":1672,\"monthly_pay\":1666,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":1812,\"monthly_pay\":1811,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":1896,\"monthly_pay\":1888,\"_interest\":0,\"total\":17000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [p_id] => 1
+                    [period] => 18
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":6,\"down_payment\":763,\"monthly_pay\":751,\"_interest\":0,\"total\":13530}","{\"combination\":3,\"down_payment\":778,\"monthly_pay\":766,\"_interest\":0,\"total\":13800}","{\"combination\":5,\"down_payment\":791,\"monthly_pay\":777,\"_interest\":0,\"total\":14000}","{\"combination\":2,\"down_payment\":839,\"monthly_pay\":833,\"_interest\":0,\"total\":15000}","{\"combination\":4,\"down_payment\":915,\"monthly_pay\":905,\"_interest\":0,\"total\":16300}","{\"combination\":1,\"down_payment\":952,\"monthly_pay\":944,\"_interest\":0,\"total\":17000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:34:38
+)
+
+========END========
+2023-08-18 08:34:51
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:30:59.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:34:51
+)
+
+========END========
+2023-08-18 08:53:37
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:34:51.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:53:37
+)
+
+========END========
+2023-08-18 08:53:41
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:53:37.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [datetime] => 2023-08-18 08:53:41
+)
+
+========END========
+2023-08-18 08:53:59
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:53:41.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:53:59
+)
+
+========END========
+2023-08-18 08:54:02
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:53:59.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 1000.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":5500,\"monthly_pay\":5500,\"_interest\":15000,\"total\":16500}","{\"combination\":9,\"down_payment\":4400,\"monthly_pay\":4400,\"_interest\":12000,\"total\":13200}","{\"combination\":8,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}","{\"combination\":10,\"down_payment\":3668,\"monthly_pay\":3666,\"_interest\":10000,\"total\":11000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":250,\"monthly_pay\":250,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":200,\"monthly_pay\":200,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":172,\"monthly_pay\":166,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":136,\"monthly_pay\":133,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 8
+                    [p_id] => 2
+                    [period] => 12
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":125,\"monthly_pay\":125,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":100,\"monthly_pay\":100,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":87,\"monthly_pay\":83,\"_interest\":0,\"total\":1000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 08:54:02
+)
+
+========END========
+2023-08-18 09:02:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T08:54:02.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:02:34
+)
+
+========END========
+2023-08-18 09:02:37
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:02:34.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [datetime] => 2023-08-18 09:02:37
+)
+
+========END========
+2023-08-18 09:03:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:02:37.000000Z
+            [deleted_at] => 
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:03:03
+)
+
+========END========
+2023-08-18 09:03:13
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:03:03.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 0
+                    [interest_type] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":500,\"monthly_pay\":500,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":400,\"monthly_pay\":400,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":334,\"monthly_pay\":333,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":334,\"monthly_pay\":333,\"_interest\":0,\"total\":1000}"]
+                    [is_life] => 1
+                    [created_at] => 2023-08-18 09:03
+                    [updated_at] => 2023-08-18 09:03
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 0
+                    [interest_type] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":250,\"monthly_pay\":250,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":200,\"monthly_pay\":200,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":170,\"monthly_pay\":166,\"_interest\":0,\"total\":1000}"]
+                    [is_life] => 1
+                    [created_at] => 2023-08-18 09:03
+                    [updated_at] => 2023-08-18 09:03
+                )
+
+            [2] => Array
+                (
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 0
+                    [interest_type] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":172,\"monthly_pay\":166,\"_interest\":0,\"total\":1500}","{\"combination\":9,\"down_payment\":136,\"monthly_pay\":133,\"_interest\":0,\"total\":1200}","{\"combination\":8,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}","{\"combination\":10,\"down_payment\":112,\"monthly_pay\":111,\"_interest\":0,\"total\":1000}"]
+                    [is_life] => 1
+                    [created_at] => 2023-08-18 09:03
+                    [updated_at] => 2023-08-18 09:03
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:03:13
+)
+
+========END========
+2023-08-18 09:03:30
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:03:13.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":1168,\"monthly_pay\":1166,\"_interest\":2000,\"total\":3500}","{\"combination\":9,\"down_payment\":1068,\"monthly_pay\":1066,\"_interest\":2000,\"total\":3200}","{\"combination\":8,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":10,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":920,\"monthly_pay\":916,\"_interest\":4000,\"total\":5500}","{\"combination\":9,\"down_payment\":870,\"monthly_pay\":866,\"_interest\":4000,\"total\":5200}","{\"combination\":8,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":10,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":284,\"monthly_pay\":277,\"_interest\":1000,\"total\":2500}","{\"combination\":9,\"down_payment\":248,\"monthly_pay\":244,\"_interest\":1000,\"total\":2200}","{\"combination\":8,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":10,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:03:30
+)
+
+========END========
+2023-08-18 09:36:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:03:30.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:36:21
+)
+
+========END========
+2023-08-18 09:36:24
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>test<img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/im21PJoeq7NVC1PH6R7xpdgBoNHq8LKcSNO1BUI4.jpg" alt="" width="400" height="211"></p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T08:52:19.000000Z
+            [updated_at] => 2023-08-18T09:36:21.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [difference] => 500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [difference] => 20.00
+                    [type] => 2
+                    [is_life] => 0
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 10
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":1168,\"monthly_pay\":1166,\"_interest\":2000,\"total\":3500}","{\"combination\":9,\"down_payment\":1068,\"monthly_pay\":1066,\"_interest\":2000,\"total\":3200}","{\"combination\":8,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":10,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":920,\"monthly_pay\":916,\"_interest\":4000,\"total\":5500}","{\"combination\":9,\"down_payment\":870,\"monthly_pay\":866,\"_interest\":4000,\"total\":5200}","{\"combination\":8,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":10,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":7,\"down_payment\":284,\"monthly_pay\":277,\"_interest\":1000,\"total\":2500}","{\"combination\":9,\"down_payment\":248,\"monthly_pay\":244,\"_interest\":1000,\"total\":2200}","{\"combination\":8,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":10,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-08-18 09:36:24
+)
+
+========END========

@@ -1,0 +1,167 @@
+2025-05-28 11:37:17
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => FAB2505283FR
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 118
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 108.1
+            [price_review] => 108.1
+            [price_type] => 2
+            [fee] => 1
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 204
+                    [p_id] => 8
+                    [pc_id] => 91
+                    [product_no] => shop04
+                    [name] => [{"name":"MLB2023搖頭娃娃","lang_id":1},{"name":"MLB2023搖頭娃娃","lang_id":2},{"name":"MLB2023搖頭娃娃","lang_id":3},{"name":"MLB2023搖頭娃娃","lang_id":4},{"name":"MLB2023搖頭娃娃","lang_id":5},{"name":"MLB2023搖頭娃娃","lang_id":6},{"name":"MLB2023搖頭娃娃","lang_id":7}]
+                    [attributeData] => [{"name":"綠色","lang_id":1},{"name":"綠色","lang_id":2},{"name":"Green","lang_id":3},{"name":"緑","lang_id":4},{"name":"綠色","lang_id":5},{"name":"綠色","lang_id":6},{"name":"綠色","lang_id":7}]
+                    [price] => 59
+                    [price_review] => 59
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2025-05-28 11:37
+                    [updated_at] => 2025-05-28 11:37
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 204
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 1990-05-28
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-28 11:37:17
+)
+
+========END========
+2025-05-28 11:39:43
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => FGJ250528WMY
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 118
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 108.1
+            [price_review] => 108.1
+            [price_type] => 2
+            [fee] => 1
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 205
+                    [p_id] => 8
+                    [pc_id] => 91
+                    [product_no] => shop04
+                    [name] => [{"name":"MLB2023搖頭娃娃","lang_id":1},{"name":"MLB2023搖頭娃娃","lang_id":2},{"name":"MLB2023搖頭娃娃","lang_id":3},{"name":"MLB2023搖頭娃娃","lang_id":4},{"name":"MLB2023搖頭娃娃","lang_id":5},{"name":"MLB2023搖頭娃娃","lang_id":6},{"name":"MLB2023搖頭娃娃","lang_id":7}]
+                    [attributeData] => [{"name":"綠色","lang_id":1},{"name":"綠色","lang_id":2},{"name":"Green","lang_id":3},{"name":"緑","lang_id":4},{"name":"綠色","lang_id":5},{"name":"綠色","lang_id":6},{"name":"綠色","lang_id":7}]
+                    [price] => 59
+                    [price_review] => 59
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2025-05-28 11:39
+                    [updated_at] => 2025-05-28 11:39
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 205
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 1990-05-28
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-28 11:39:43
+)
+
+========END========
+2025-05-28 11:46:06
+Array
+(
+    [function] => updateData
+    [status] => 1
+    [data] => Array
+        (
+            [id] => 142
+            [birth] => 1990-05-28
+            [phone] => 0917279099
+            [email] => bing@8899.com.tw
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+            [current_tel] => 
+            [receiverData] => {"receiver_name":"吳秉翰","receiver_tel":null,"receiver_phone":"0917279099","has_taxID":0,"taxID":null,"need_carrier":0,"carrier":null,"company":null,"remark":null,"addr":"台中市西區公正里15鄰向上路一段516號","receiver_county":"台中市","receiver_district":"西區","receiver_addr":"公正里15鄰向上路一段516號"}
+            [image] => {"signature":""}
+        )
+
+    [datetime] => 2025-05-28 11:46:06
+)
+
+========END========

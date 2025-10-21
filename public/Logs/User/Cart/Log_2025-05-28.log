@@ -1,0 +1,3806 @@
+2025-05-28 11:12:29
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 3
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 59
+                    [product_name] => MLB2023搖頭娃娃
+                    [category_name] => 快速到貨專區
+                    [category_Detailname] => 
+                    [pc_id] => 91
+                    [original_price] => 99
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 2
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 43
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 10
+        )
+
+    [datetime] => 2025-05-28 11:12:29
+)
+
+========END========
+2025-05-28 11:12:51
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:12:29.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:12:51
+)
+
+========END========
+2025-05-28 11:12:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:12:51.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:12:54
+)
+
+========END========
+2025-05-28 11:13:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:12:54.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:13:06
+)
+
+========END========
+2025-05-28 11:13:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:13:06.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:13:10
+)
+
+========END========
+2025-05-28 11:14:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:13:10.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:14:36
+)
+
+========END========
+2025-05-28 11:15:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:14:36.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:15:03
+)
+
+========END========
+2025-05-28 11:15:49
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:15:03.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:15:49
+)
+
+========END========
+2025-05-28 11:17:30
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:15:49.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:17:30
+)
+
+========END========
+2025-05-28 11:17:41
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 1
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:17:30.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:17:41
+)
+
+========END========
+2025-05-28 11:20:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 1
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:12:29.000000Z
+            [updated_at] => 2025-05-28T03:17:41.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:20:02
+)
+
+========END========
+2025-05-28 11:22:07
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 1
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 499
+                    [product_name] => Play Stations 5 數位版
+                    [category_name] => 德國進口
+                    [category_Detailname] => 
+                    [pc_id] => 391
+                    [original_price] => 699
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 207
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 3
+                            [name] => 容量
+                            [attrd_id] => 208
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 10
+        )
+
+    [datetime] => 2025-05-28 11:22:07
+)
+
+========END========
+2025-05-28 11:24:04
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 3
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 59
+                    [product_name] => MLB2023搖頭娃娃
+                    [category_name] => 快速到貨專區
+                    [category_Detailname] => 
+                    [pc_id] => 91
+                    [original_price] => 99
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 43
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 10
+        )
+
+    [datetime] => 2025-05-28 11:24:04
+)
+
+========END========
+2025-05-28 11:24:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 95
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:22:07.000000Z
+            [updated_at] => 2025-05-28T03:22:07.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:24:20
+)
+
+========END========
+2025-05-28 11:24:22
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 95
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:22:07.000000Z
+            [updated_at] => 2025-05-28T03:24:20.000000Z
+            [deleted_at] => 2025-05-28 11:24:20
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:24:22
+)
+
+========END========
+2025-05-28 11:24:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:24:04.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:24:32
+)
+
+========END========
+2025-05-28 11:24:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:24:32.000000Z
+            [deleted_at] => 2025-05-28 11:24:32
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:24:36
+)
+
+========END========
+2025-05-28 11:25:09
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:24:36.000000Z
+            [deleted_at] => 2025-05-28 11:24:36
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:25:09
+)
+
+========END========
+2025-05-28 11:25:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:25:09.000000Z
+            [deleted_at] => 2025-05-28 11:25:09
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:25:11
+)
+
+========END========
+2025-05-28 11:25:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:25:11.000000Z
+            [deleted_at] => 2025-05-28 11:25:11
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:25:13
+)
+
+========END========
+2025-05-28 11:25:14
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:25:13.000000Z
+            [deleted_at] => 2025-05-28 11:25:13
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:25:14
+)
+
+========END========
+2025-05-28 11:25:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:25:14.000000Z
+            [deleted_at] => 2025-05-28 11:25:14
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:25:21
+)
+
+========END========
+2025-05-28 11:32:59
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:25:21.000000Z
+            [deleted_at] => 2025-05-28 11:25:21
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 59
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:32:59
+)
+
+========END========
+2025-05-28 11:35:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:32:59.000000Z
+            [deleted_at] => 2025-05-28 11:32:59
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:35:26
+)
+
+========END========
+2025-05-28 11:35:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:35:26.000000Z
+            [deleted_at] => 2025-05-28 11:35:26
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:35:32
+)
+
+========END========
+2025-05-28 11:35:49
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:35:32.000000Z
+            [deleted_at] => 2025-05-28 11:35:32
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-05-28 11:35:49
+)
+
+========END========
+2025-05-28 11:35:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:35:49.000000Z
+            [deleted_at] => 2025-05-28 11:35:49
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 177
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:35:57
+)
+
+========END========
+2025-05-28 11:36:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 96
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:24:04.000000Z
+            [updated_at] => 2025-05-28T03:35:57.000000Z
+            [deleted_at] => 2025-05-28 11:35:57
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 99.000000
+                    [discounted_price] => 59.000000
+                    [symbol] => USDT
+                    [fee] => 1.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [deleted_at] => 2025-05-23 17:34:27
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 99
+            [discounted_price] => 59
+            [Combination] => Array
+                (
+                    [id] => 91
+                    [pa_id1] => 43
+                    [pa_id2] => -99
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                    [created_at] => 2023-09-25T18:09:00.000000Z
+                    [updated_at] => 2025-05-23T09:34:39.000000Z
+                    [attr1_name] => 顏色
+                    [attrd1_name] => 綠色
+                    [attr2_name] => 
+                    [attrd2_name] => 
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 59
+            [price_total] => 118
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:36:03
+)
+
+========END========
+2025-05-28 11:36:58
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 95
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 1
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T03:22:07.000000Z
+            [updated_at] => 2025-05-28T03:24:22.000000Z
+            [deleted_at] => 2025-05-28 11:24:22
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 11:36:58
+)
+
+========END========
+2025-05-28 15:33:09
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 1
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 499
+                    [product_name] => Play Stations 5 數位版
+                    [category_name] => 德國進口
+                    [category_Detailname] => 
+                    [pc_id] => 391
+                    [original_price] => 699
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 207
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 3
+                            [name] => 容量
+                            [attrd_id] => 208
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 10
+        )
+
+    [datetime] => 2025-05-28 15:33:09
+)
+
+========END========
+2025-05-28 15:33:30
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 97
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T07:33:09.000000Z
+            [updated_at] => 2025-05-28T07:33:09.000000Z
+            [deleted_at] => 
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 15:33:30
+)
+
+========END========
+2025-05-28 15:33:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 97
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T07:33:09.000000Z
+            [updated_at] => 2025-05-28T07:33:30.000000Z
+            [deleted_at] => 2025-05-28 15:33:30
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 15:33:31
+)
+
+========END========
+2025-05-28 15:33:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 97
+            [m_id] => 10
+            [o_id] => 
+            [p_id] => 7
+            [pc_id] => 391
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 1
+            [attributeData] => [{"name": "白色 + 256G", "lang_id": 1}, {"name": "白色 + 256G", "lang_id": 2}, {"name": "白色 + 256G", "lang_id": 3}, {"name": "白色 + 256G", "lang_id": 4}, {"name": "白色 + 256G", "lang_id": 5}, {"name": "白色 + 256G", "lang_id": 6}, {"name": "白色 + 256G", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-05-28T07:33:09.000000Z
+            [updated_at] => 2025-05-28T07:33:31.000000Z
+            [deleted_at] => 2025-05-28 15:33:31
+            [stock] => -99
+            [is_life] => 1
+            [productData] => Array
+                (
+                    [id] => 7
+                    [status] => 2
+                    [category_id] => 11
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => CFI2025P
+                    [price] => 699.000000
+                    [discounted_price] => 499.000000
+                    [symbol] => USDT
+                    [fee] => 2.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => ["PS5", "SONY", "Play station", "PlayStation 5"]
+                    [image] => [{"main": 1, "image": "products/shop03/shop03_1695636153_0.png"}]
+                    [contents] => <p class="MsoNormal"><strong><span lang="EN-US"><img title="PS5_DIGITAL_box_02.jpg" src="../../showEditerImg?img=img_683419428055e6.69627051_PS5_DIGITAL_box_02.jpg" alt="" width="700" height="700"><img title="PS5_DIGITAL_01.jpg" src="../../showEditerImg?img=img_6834195776f479.83482827_PS5_DIGITAL_01.jpg" alt=""></span></strong></p>
+<p class="MsoNormal"><strong><span lang="EN-US">New PlayStation 5 數位版主機 (CFI-2018B01)<br>*本產品不包含特製款底座<br>*本產品不包含外接式&nbsp;</span></strong><strong>PS5專用Ultra HD Blu-ray光碟機<br><br></strong></p>
+<p class="MsoNormal"><strong>Model No.：CFI-2018</strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong>NCC Certificate No. : CCAB23LP1110T9 &amp; CCAB23LP1210T0</strong></p>
+                    [shoppingGuidelines] => <p class="" data-start="32" data-end="40">&nbsp;</p>
+<ol data-start="42" data-end="663">
+<li class="" data-start="42" data-end="120">
+<p class="" data-start="45" data-end="53"><strong data-start="45" data-end="53">訂單處理</strong></p>
+<ul data-start="57" data-end="120">
+<li class="" data-start="57" data-end="90">
+<p class="" data-start="59" data-end="90">訂單確認後，系統將會發送一封確認郵件，請確認訂單資訊是否正確。</p>
+</li>
+<li class="" data-start="94" data-end="120">
+<p class="" data-start="96" data-end="120">若您在訂單確認後未收到郵件，請聯繫客服進行查詢。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="122" data-end="201">
+<p class="" data-start="125" data-end="133"><strong data-start="125" data-end="133">商品價格</strong></p>
+<ul data-start="137" data-end="201">
+<li class="" data-start="137" data-end="167">
+<p class="" data-start="139" data-end="167">所有商品價格均以網站上顯示的價格為準，並已包含相關稅費。</p>
+</li>
+<li class="" data-start="171" data-end="201">
+<p class="" data-start="173" data-end="201">商品價格如有變動，恕不另行通知，最終價格以您結帳時為準。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="203" data-end="285">
+<p class="" data-start="206" data-end="214"><strong data-start="206" data-end="214">付款方式</strong></p>
+<ul data-start="218" data-end="285">
+<li class="" data-start="218" data-end="255">
+<p class="" data-start="220" data-end="255">本網站支持多種付款方式，包括信用卡、銀行轉帳及虛擬貨幣（如USDT）。</p>
+</li>
+<li class="" data-start="259" data-end="285">
+<p class="" data-start="261" data-end="285">請確認您的支付方式是否可用，並在結帳時完成支付。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="287" data-end="375">
+<p class="" data-start="290" data-end="299"><strong data-start="290" data-end="299">配送與運送</strong></p>
+<ul data-start="303" data-end="375">
+<li class="" data-start="303" data-end="345">
+<p class="" data-start="305" data-end="345">商品一經確認付款，將會在 1-3 個工作日內處理並發貨，運送時間視配送地點而異。</p>
+</li>
+<li class="" data-start="349" data-end="375">
+<p class="" data-start="351" data-end="375">若您提供的送貨地址有誤，請即時聯絡客服更新資訊。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="377" data-end="478">
+<p class="" data-start="380" data-end="389"><strong data-start="380" data-end="389">退換貨政策</strong></p>
+<ul data-start="393" data-end="478">
+<li class="" data-start="393" data-end="433">
+<p class="" data-start="395" data-end="433">如因商品瑕疵或錯誤發貨導致問題，請在收到商品後7天內聯繫客服處理退換貨事宜。</p>
+</li>
+<li class="" data-start="437" data-end="478">
+<p class="" data-start="439" data-end="478">若因個人原因（如不喜歡、不合適等）要求退換貨，需保證商品未使用，並需支付運費。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="480" data-end="558">
+<p class="" data-start="483" data-end="491"><strong data-start="483" data-end="491">商品保固</strong></p>
+<ul data-start="495" data-end="558">
+<li class="" data-start="495" data-end="525">
+<p class="" data-start="497" data-end="525">部分商品提供保固服務，詳情請參見各商品頁面上的保固條款。</p>
+</li>
+<li class="" data-start="529" data-end="558">
+<p class="" data-start="531" data-end="558">保固期內，如商品有瑕疵，將根據保固條款提供維修或更換。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="560" data-end="610">
+<p class="" data-start="563" data-end="571"><strong data-start="563" data-end="571">隱私政策</strong></p>
+<ul data-start="575" data-end="610">
+<li class="" data-start="575" data-end="610">
+<p class="" data-start="577" data-end="610">您的個人資料將會根據我們的隱私政策進行保護，不會隨意透露給第三方。</p>
+</li>
+</ul>
+</li>
+<li class="" data-start="612" data-end="663">
+<p class="" data-start="615" data-end="623"><strong data-start="615" data-end="623">聯絡客服</strong></p>
+<ul data-start="627" data-end="663">
+<li class="" data-start="627" data-end="663">
+<p class="" data-start="629" data-end="663">如有任何問題，請隨時聯繫我們的客服團隊，聯絡方式請參見網站聯絡頁面。</p>
+</li>
+</ul>
+</li>
+</ol>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:02:33.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [deleted_at] => 2025-05-28 09:44:36
+                )
+
+            [image] => https://shop.appfenfa168.com/show?product=CFI2025P&key=0
+            [p_name] => Play Stations 5 數位版
+            [c_name] => 德國進口
+            [attr_name] => 白色 + 256G
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 699
+            [discounted_price] => 499
+            [Combination] => Array
+                (
+                    [id] => 391
+                    [pa_id1] => 207
+                    [pa_id2] => 208
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 1
+                    [created_at] => 2025-05-26T07:34:00.000000Z
+                    [updated_at] => 2025-05-28T01:45:59.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 容量
+                    [attrd1_name] => 白色
+                    [attrd2_name] => 256G
+                )
+
+            [isUpdating] => 
+            [_interest] => 0
+            [price_review] => 499
+            [price_total] => 499
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-05-28 15:33:35
+)
+
+========END========

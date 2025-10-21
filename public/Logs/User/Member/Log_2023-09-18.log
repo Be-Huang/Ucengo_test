@@ -1,0 +1,21 @@
+2023-09-18 15:17:45
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 彭于晏
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [phone] => 0975673906
+            [phone_verified] => 1
+            [type] => 1
+            [account] => harry123456
+            [password] => 12345678
+            [passwd_hash] => $2y$10$UtEJK5icqCrSCXiVsHkeyO2ygmLqmYRZcD9jj2ZVK6mmdB7NQaLaq
+        )
+
+    [datetime] => 2023-09-18 15:17:45
+)
+
+========END========

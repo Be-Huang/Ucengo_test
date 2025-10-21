@@ -1,0 +1,161 @@
+2025-02-27 17:35:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [type] => 2
+            [category_id] => 1
+            [minimum_purchase] => 500.000000
+            [discount] => 100.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-02-28 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-03T00:55:12.000000Z
+            [updated_at] => 2025-02-03T01:20:50.000000Z
+            [deleted_at] => 2025-02-03 09:20:50
+        )
+
+    [datetime] => 2025-02-27 17:35:02
+)
+
+========END========
+2025-02-27 17:35:16
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [type] => 2
+            [category_id] => 1
+            [minimum_purchase] => 500.000000
+            [discount] => 100.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-03-28 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-03T00:55:12.000000Z
+            [updated_at] => 2025-02-27T09:35:02.000000Z
+            [deleted_at] => 2025-02-27 17:35:02
+        )
+
+    [datetime] => 2025-02-27 17:35:16
+)
+
+========END========
+2025-02-27 17:36:11
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-02-27 17:36:11
+)
+
+========END========
+2025-02-27 17:37:27
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [type] => 2
+            [category_id] => 7
+            [minimum_purchase] => 10
+            [discount] => 2
+            [symbol] => USDT
+            [date_start] => 2025-02-27
+            [date_end] => 2025-03-08 23:59:59
+        )
+
+    [datetime] => 2025-02-27 17:37:27
+)
+
+========END========
+2025-02-27 17:37:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [type] => 2
+            [category_id] => 7
+            [minimum_purchase] => 0.200000
+            [discount] => 0.100000
+            [symbol] => USDT
+            [date_start] => 2025-02-27
+            [date_end] => 2025-03-08 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-27T09:37:27.000000Z
+            [updated_at] => 2025-02-27T09:37:27.000000Z
+            [deleted_at] => 
+        )
+
+    [datetime] => 2025-02-27 17:37:52
+)
+
+========END========
+2025-02-27 17:40:17
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [type] => 2
+            [category_id] => 7
+            [minimum_purchase] => 0.400000
+            [discount] => 0.100000
+            [symbol] => USDT
+            [date_start] => 2025-02-27
+            [date_end] => 2025-03-08 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-27T09:37:27.000000Z
+            [updated_at] => 2025-02-27T09:37:52.000000Z
+            [deleted_at] => 2025-02-27 17:37:52
+        )
+
+    [datetime] => 2025-02-27 17:40:17
+)
+
+========END========
+2025-02-27 17:43:56
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-02-27 17:43:56
+)
+
+========END========
+2025-02-27 18:21:00
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-02-27 18:21:00
+)
+
+========END========

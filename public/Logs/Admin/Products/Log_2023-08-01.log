@@ -1,0 +1,226 @@
+2023-08-01 05:58:11
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 4
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-08-01 05:58:11
+)
+
+========END========
+2023-08-01 05:58:18
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 7
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-08-01 05:58:18
+)
+
+========END========
+2023-08-01 08:28:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 1
+            [product_no] => TEST1234
+            [price] => 1500
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=TEST1234
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:20:10.000000Z
+            [updated_at] => 2023-07-31T08:28:30.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=TEST1234
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-01 08:28:57
+)
+
+========END========
+2023-08-01 08:30:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 1
+            [product_no] => TEST1234
+            [price] => 1500
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=TEST1234
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:20:10.000000Z
+            [updated_at] => 2023-08-01T08:29:32.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=TEST1234
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-01 08:30:31
+)
+
+========END========

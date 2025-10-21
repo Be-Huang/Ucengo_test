@@ -1,0 +1,234 @@
+2023-10-24 14:06:44
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 142
+            [payment_date] => 2023-10-24
+            [payment] => 6250
+            [write_off_type] => 2
+            [write_off_Info] => {"period":1,"date":"2023-10-24","payment":6250,"image":"Installment\/MYP231024421\/Installment_1698127604.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:06:44
+)
+
+========END========
+2023-10-24 14:07:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 142
+            [payment_date] => 2023-10-24
+            [payment] => 6666
+            [write_off_type] => 2
+            [write_off_Info] => {"period":1,"date":"2023-10-24","payment":6666,"image":"Installment\/MYP231024421\/Installment_1698127631.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:07:11
+)
+
+========END========
+2023-10-24 14:13:05
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 143
+            [payment_date] => 2023-10-10
+            [payment] => 6250
+            [write_off_type] => 2
+            [write_off_Info] => {"period":2,"date":"2023-10-10","payment":6250,"image":"Installment\/MYP231024421\/Installment_1698127985.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:13:05
+)
+
+========END========
+2023-10-24 14:16:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 144
+            [payment_date] => 2023-11-22
+            [payment] => 6500
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-11-22","payment":6500,"image":"Installment\/MYP231024421\/Installment_1698128171.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:16:11
+)
+
+========END========
+2023-10-24 14:17:56
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 144
+            [payment_date] => 2023-10-24
+            [payment] => 7000
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-10-24","payment":7000,"image":"Installment\/MYP231024421\/Installment_1698128276.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:17:56
+)
+
+========END========
+2023-10-24 14:18:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 144
+            [payment_date] => 2023-10-24
+            [payment] => 7200
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-10-24","payment":7200,"image":"Installment\/MYP231024421\/Installment_1698128295.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-10-24 14:18:15
+)
+
+========END========
+2023-10-24 14:42:18
+Array
+(
+    [function] => closeOut
+    [data] => Array
+        (
+            [id] => 20
+            [info] => Array
+                (
+                    [status] => 2
+                )
+
+        )
+
+    [datetime] => 2023-10-24 14:42:18
+)
+
+========END========
+2023-10-24 14:53:15
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 90
+            [late_fee] => 10000
+            [lateFeeLogs] => [{"late_fee":"10000","time":"2023-10-24 14:53:15","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 14:53:15
+)
+
+========END========
+2023-10-24 14:53:32
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 90
+            [late_fee] => 22222
+            [lateFeeLogs] => [{"ip":"114.46.199.161","time":"2023-10-24 14:53:15","user":"test","late_fee":"10000"},{"late_fee":"22222","time":"2023-10-24 14:53:32","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 14:53:32
+)
+
+========END========
+2023-10-24 14:55:31
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 89
+            [late_fee] => 1
+            [lateFeeLogs] => [{"late_fee":"1","time":"2023-10-24 14:55:31","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 14:55:31
+)
+
+========END========
+2023-10-24 14:56:35
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 88
+            [late_fee] => 6000
+            [lateFeeLogs] => [{"ip":"114.46.236.126","time":1697448732,"user":"test","late_fee":"300"},{"ip":"114.46.236.126","time":"2023-10-16 17:33:37","user":"test","late_fee":300},{"late_fee":"6000","time":"2023-10-24 14:56:35","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 14:56:35
+)
+
+========END========
+2023-10-24 15:35:41
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 90
+            [late_fee] => 1000
+            [lateFeeLogs] => [{"ip":"114.46.199.161","time":"2023-10-24 14:53:15","user":"test","late_fee":"10000"},{"ip":"114.46.199.161","time":"2023-10-24 14:53:32","user":"test","late_fee":"22222"},{"late_fee":"1000","time":"2023-10-24 15:35:41","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 15:35:41
+)
+
+========END========
+2023-10-24 16:16:56
+Array
+(
+    [function] => lateFeeData
+    [data] => Array
+        (
+            [id] => 22
+            [late_fee] => 3000
+            [lateFeeLogs] => [{"ip":"114.46.223.46","time":"2023-10-16 17:36:33","user":"test","late_fee":"10000"},{"ip":"114.46.223.46","time":"2023-10-16 17:36:47","user":"test","late_fee":"2000"},{"ip":"114.46.165.243","time":"2023-10-17 15:15:16","user":"test","late_fee":"1111"},{"ip":"114.46.165.243","time":"2023-10-17 15:15:24","user":"test","late_fee":"11112"},{"ip":"114.46.165.243","time":"2023-10-17 15:15:32","user":"test","late_fee":"222"},{"ip":"114.46.165.243","time":"2023-10-18 14:19:24","user":"test","late_fee":"7414"},{"late_fee":"3000","time":"2023-10-24 16:16:56","user":"test","ip":"114.46.199.161"}]
+        )
+
+    [datetime] => 2023-10-24 16:16:56
+)
+
+========END========

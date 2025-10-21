@@ -1,0 +1,124 @@
+2025-01-20 05:56:29
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:50:38.000000Z
+            [deleted_at] => 2025-01-20 03:45:01
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [_price] => 0.19
+            [product_name] => SAN ORIGIN
+            [category_name] => JAPAN日本進口
+            [pc_id] => 376
+            [quantity] => 1
+            [firstAttr] => 1
+            [direct_purchase] => 1
+            [original_price] => 0.19
+            [chain] => tron
+        )
+
+    [datetime] => 2025-01-20 05:56:29
+)
+
+========END========
+2025-01-20 06:00:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [quantity] => 12
+            [updated_at] => 2025-01-20 06:00:20
+        )
+
+    [datetime] => 2025-01-20 06:00:20
+)
+
+========END========
+2025-01-20 06:00:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [quantity] => 1
+            [updated_at] => 2025-01-20 06:00:21
+        )
+
+    [datetime] => 2025-01-20 06:00:21
+)
+
+========END========
+2025-01-20 06:00:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [quantity] => 19
+            [updated_at] => 2025-01-20 06:00:21
+        )
+
+    [datetime] => 2025-01-20 06:00:21
+)
+
+========END========
+2025-01-20 06:00:23
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [quantity] => 1
+            [updated_at] => 2025-01-20 06:00:23
+        )
+
+    [datetime] => 2025-01-20 06:00:23
+)
+
+========END========
+2025-01-20 06:00:23
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [quantity] => 10
+            [updated_at] => 2025-01-20 06:00:23
+        )
+
+    [datetime] => 2025-01-20 06:00:23
+)
+
+========END========

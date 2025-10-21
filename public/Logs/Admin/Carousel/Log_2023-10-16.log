@@ -1,0 +1,261 @@
+2023-10-16 13:53:34
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:53:34
+)
+
+========END========
+2023-10-16 13:53:40
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:53:40
+)
+
+========END========
+2023-10-16 14:02:00
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:00
+)
+
+========END========
+2023-10-16 14:02:01
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:01
+)
+
+========END========
+2023-10-16 14:02:07
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:07
+)
+
+========END========
+2023-10-16 14:02:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:08
+)
+
+========END========
+2023-10-16 14:02:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:08
+)
+
+========END========
+2023-10-16 14:02:18
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:18
+)
+
+========END========
+2023-10-16 14:02:29
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:29
+)
+
+========END========
+2023-10-16 14:02:40
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:02:40
+)
+
+========END========
+2023-10-16 14:49:19
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [customize_id] => NTU2308158G3
+                    [title] => Title1
+                    [link] => https://google.com
+                    [image] => "carousel\/NTU2308158G3\/NTU2308158G3_1697438959.png"
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-14T18:31:48.000000Z
+                    [updated_at] => 2023-10-16T06:02:18.000000Z
+                    [has_upload] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:49:19
+)
+
+========END========
+2023-10-16 14:49:24
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:49:24
+)
+
+========END========
+2023-10-16 14:59:46
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:59:46
+)
+
+========END========
+2023-10-16 15:01:02
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => 輪播圖1
+            [link] => google
+            [is_life] => 1
+            [is_delete] => 0
+            [image] => "carousel\/PZC231016X4T\/PZC231016X4T_1697439662.png"
+            [customize_id] => PZC231016X4T
+        )
+
+    [datetime] => 2023-10-16 15:01:02
+)
+
+========END========

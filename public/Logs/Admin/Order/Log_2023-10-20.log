@@ -1,0 +1,34 @@
+2023-10-20 14:28:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 104
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 0
+            [reply] => "2023-10-20 14:28:33|test"
+            [price_review] => 30000
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 83
+            [price_review] => 32000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 83
+            [period_review] => 24
+            [monthly_payment] => 1333
+            [down_payment] => 1341
+        )
+
+    [datetime] => 2023-10-20 14:28:33
+)
+
+========END========

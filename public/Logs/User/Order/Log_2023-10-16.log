@@ -1,0 +1,2145 @@
+2023-10-16 10:02:24
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => RVP231016X1S
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10000
+            [price_review] => 10000
+            [price_type] => 1
+            [fee] => 100.00
+            [fee_type] => 1
+            [interest] => 0.00
+            [interest_type] => 1
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+            [insurance] => 100
+            [shipping_fee] => 100
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 43
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 3333
+            [down_payment] => 3334
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 43
+            [p_id] => 21
+            [pc_id] => 0
+            [product_no] => testshop6
+            [name] => [{"name":"測試商品6","lang_id":1},{"name":"測試商品6","lang_id":1},{"name":"測試商品6","lang_id":1},{"name":"測試商品6","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""}]
+            [price] => 10000
+            [price_review] => 10000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 43
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 10:02:24
+)
+
+========END========
+2023-10-16 10:02:54
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 43
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市大安區www
+            [current_addr] => 台北市大安區www
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 10:02:54
+)
+
+========END========
+2023-10-16 10:12:45
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JKU231016MK3
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 2
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 44
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 44
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 42000
+            [price_review] => 42000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 44
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 10:12:45
+)
+
+========END========
+2023-10-16 10:13:06
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 44
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 基隆市仁愛區test
+            [current_addr] => 台北市大安區test
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"3","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"2","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 10:13:06
+)
+
+========END========
+2023-10-16 10:13:57
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 44
+            [receiverData] => {"has_taxID":"0","name":"彭于晏","tel":null,"phone":"0975269161","addr":"台北市大安區test","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"test"}
+            [contactData] => {"secret":1,"name1":"test1","relationship1":"test","tel1":"048999999","phone1":"0900000000","name2":"test2","relationship2":"test","tel2":"0900000000","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-16 10:13:57
+)
+
+========END========
+2023-10-16 10:14:32
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 44
+            [TWID_county] => 基市
+            [TWID_date] => 36/6/5
+            [TWID_type] => 1
+            [image] => {"front":"Order\/JKU231016MK3\/front_1697422472.png","back":"Order\/JKU231016MK3\/back_1697422472.png"}
+        )
+
+    [datetime] => 2023-10-16 10:14:32
+)
+
+========END========
+2023-10-16 10:14:42
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 44
+            [image] => {"back":"Order\/JKU231016MK3\/back_1697422472.png","front":"Order\/JKU231016MK3\/front_1697422472.png","signature":"Order\/JKU231016MK3\/sign_1697422482.png"}
+        )
+
+    [datetime] => 2023-10-16 10:14:42
+)
+
+========END========
+2023-10-16 10:32:30
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JZQ231016J3B
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 45
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15033
+            [down_payment] => 15034
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 45
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 45100
+            [price_review] => 45100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 45
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 10:32:30
+)
+
+========END========
+2023-10-16 10:32:55
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 45
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => harry1001@8899.com.tw
+            [resident_addr] => 台北市大安區wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 048378787
+            [current_tel] => 048378787
+            [type] => 1
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 10:32:55
+)
+
+========END========
+2023-10-16 10:34:21
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 45
+            [receiverData] => {"has_taxID":"0","name":"彭于晏","tel":"048378787","phone":"0975269161","addr":"台北市大安區wwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwww"}
+            [contactData] => {"secret":1,"name1":"test","relationship1":"test","tel1":"048676767","phone1":"0900000000","phone2":"0900000000","tel2":"0900000000","relationship2":"www","name2":"www"}
+        )
+
+    [datetime] => 2023-10-16 10:34:21
+)
+
+========END========
+2023-10-16 10:34:58
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 45
+            [TWID_county] => 北縣
+            [TWID_date] => 32/5/5
+            [TWID_type] => 1
+            [image] => {"front":"Order\/JZQ231016J3B\/front_1697423698.png","back":"Order\/JZQ231016J3B\/back_1697423698.png","document":"Order\/JZQ231016J3B\/document_1697423698.png"}
+        )
+
+    [datetime] => 2023-10-16 10:34:58
+)
+
+========END========
+2023-10-16 10:35:07
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 45
+            [image] => {"back":"Order\/JZQ231016J3B\/back_1697423698.png","front":"Order\/JZQ231016J3B\/front_1697423698.png","document":"Order\/JZQ231016J3B\/document_1697423698.png","signature":"Order\/JZQ231016J3B\/sign_1697423707.png"}
+        )
+
+    [datetime] => 2023-10-16 10:35:07
+)
+
+========END========
+2023-10-16 14:05:19
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => QNV2310167QZ
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 52
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 33666
+            [down_payment] => 33668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 52
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 52
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 14:05:19
+)
+
+========END========
+2023-10-16 14:05:48
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => PEU231016MUK
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 53
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 33666
+            [down_payment] => 33668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 53
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 53
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 14:05:48
+)
+
+========END========
+2023-10-16 14:12:31
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => DNX2310164SG
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 54
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15033
+            [down_payment] => 15034
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 54
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"}]
+            [price] => 45100
+            [price_review] => 45100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 54
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 14:12:31
+)
+
+========END========
+2023-10-16 14:14:35
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 48
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => harry1001@8899.com.tw
+            [resident_addr] => 台中市北區台灣大道一段888號
+            [current_addr] => 台北市大安區台灣大道一段888號
+            [resident_tel] => 048376761
+            [current_tel] => 048376761
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"jobtype":"4","company_name":"鴻海股份有限公司","company_tel":"0900000001","company_extension":null,"seniority_year":"12","seniority_month":"10","salary":"80000","company_county":"台北市","company_district":"信義區","company_addr":"中山路一段999號12樓之5"}
+            [bankData] => {"status":"99","card":"123123123123","bank":"824","bankMonth":"12","bankYear":"28"}
+        )
+
+    [datetime] => 2023-10-16 14:14:35
+)
+
+========END========
+2023-10-16 14:15:47
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 48
+            [receiverData] => {"has_taxID":"1","name":"金城武","tel":"048376761","phone":"0911111111","taxID":"88888888","company":"鴻海股份有限公司","remark":"幫我送到警衛室","addr":"台北市大安區台灣大道一段888號","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"台灣大道一段888號"}
+            [contactData] => {"secret":1,"name1":"王大民","relationship1":"弟弟","tel1":"048567676","phone1":"0900000000","name2":"李大仁","relationship2":"哥哥","tel2":"048309090","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-16 14:15:47
+)
+
+========END========
+2023-10-16 14:16:41
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 48
+            [TWID_county] => 中市
+            [TWID_date] => 100/10/10
+            [TWID_type] => 1
+            [image] => {"front":"Order\/DNX2310164SG\/front_1697437001.png","back":"Order\/DNX2310164SG\/back_1697437001.png","secondfront":"Order\/DNX2310164SG\/secondfront_1697437001.png","secondback":"Order\/DNX2310164SG\/secondback_1697437001.png","document":"Order\/DNX2310164SG\/document_1697437001.png"}
+        )
+
+    [datetime] => 2023-10-16 14:16:41
+)
+
+========END========
+2023-10-16 14:17:19
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 48
+            [image] => {"back":"Order\/DNX2310164SG\/back_1697437001.png","front":"Order\/DNX2310164SG\/front_1697437001.png","document":"Order\/DNX2310164SG\/document_1697437001.png","secondback":"Order\/DNX2310164SG\/secondback_1697437001.png","secondfront":"Order\/DNX2310164SG\/secondfront_1697437001.png","signature":"Order\/DNX2310164SG\/sign_1697437039.png"}
+        )
+
+    [datetime] => 2023-10-16 14:17:19
+)
+
+========END========
+2023-10-16 14:45:50
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => RNJ231016KWJ
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10000
+            [price_review] => 10000
+            [price_type] => 2
+            [fee] => 100.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 100
+            [shipping_fee] => 100
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 70
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 70
+            [p_id] => 23
+            [pc_id] => 0
+            [product_no] => live123
+            [name] => [{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 10000
+            [price_review] => 10000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 70
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 14:45:50
+)
+
+========END========
+2023-10-16 14:57:36
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => WQJ231016VFG
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10000
+            [price_review] => 10000
+            [price_type] => 2
+            [fee] => 100.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 100
+            [shipping_fee] => 100
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 71
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 71
+            [p_id] => 23
+            [pc_id] => 0
+            [product_no] => live123
+            [name] => [{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 10000
+            [price_review] => 10000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 71
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 14:57:36
+)
+
+========END========
+2023-10-16 15:04:30
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => MJF231016NZC
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10000
+            [price_review] => 10000
+            [price_type] => 2
+            [fee] => 100.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 100
+            [shipping_fee] => 100
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 72
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 72
+            [p_id] => 23
+            [pc_id] => 0
+            [product_no] => live123
+            [name] => [{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 10000
+            [price_review] => 10000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 72
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 15:04:30
+)
+
+========END========
+2023-10-16 15:07:17
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 51
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => harry1001@8899.com.tw
+            [resident_addr] => 彰化縣員林市員林大道一段123號
+            [current_addr] => 台北市大安區員林大道一段123號
+            [resident_tel] => 048365656
+            [current_tel] => 048365656
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"jobtype":"4","company_name":"鴻海股份無限公司","company_tel":"0900000001","company_extension":null,"seniority_year":"12","seniority_month":"12","salary":"120000","company_county":"台中市","company_district":"北區","company_addr":"台灣大道十段999號"}
+            [bankData] => {"status":"99","card":"123123123123","bank":"016","bankMonth":"12","bankYear":"28"}
+        )
+
+    [datetime] => 2023-10-16 15:07:17
+)
+
+========END========
+2023-10-16 15:08:44
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 51
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => harry1001@8899.com.tw
+            [resident_addr] => 彰化縣員林市員林大道一段123號
+            [current_addr] => 台北市大安區員林大道一段123號
+            [resident_tel] => 048365656
+            [current_tel] => 048365656
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"jobtype":"4","company_name":"鴻海股份無限公司","company_tel":"0900000001","company_extension":null,"seniority_year":"12","seniority_month":"12","salary":"120000","company_county":"台中市","company_district":"北區","company_addr":"台灣大道十段999號"}
+            [bankData] => {"status":"99","card":"123123123123","bank":"016","bankMonth":"12","bankYear":"28"}
+        )
+
+    [datetime] => 2023-10-16 15:08:44
+)
+
+========END========
+2023-10-16 15:10:23
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 51
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => harry1001@8899.com.tw
+            [resident_addr] => 彰化縣員林市員林大道一段123號
+            [current_addr] => 台北市大安區員林大道一段123號
+            [resident_tel] => 048365656
+            [current_tel] => 048365656
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"jobtype":"4","company_name":"鴻海股份無限公司","company_tel":"0900000001","company_extension":null,"seniority_year":"12","seniority_month":"12","salary":"120000","company_county":"台中市","company_district":"北區","company_addr":"台灣大道十段999號"}
+            [bankData] => {"status":"99","card":"123123123123","bank":"016","bankMonth":"12","bankYear":"28"}
+        )
+
+    [datetime] => 2023-10-16 15:10:23
+)
+
+========END========
+2023-10-16 15:13:10
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 51
+            [receiverData] => {"has_taxID":"1","name":"金城武","tel":"048365656","phone":"0911111111","taxID":"88888888","company":"鴻海股份有限公司","remark":"幫我放到警衛室","addr":"台北市大安區員林大道一段123號","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"員林大道一段123號"}
+            [contactData] => {"secret":1,"name1":"王大民","relationship1":"哥哥","tel1":"048787878","phone1":"0900000001","name2":"李大仁","relationship2":"弟弟","tel2":"040909090","phone2":"0900000002"}
+        )
+
+    [datetime] => 2023-10-16 15:13:10
+)
+
+========END========
+2023-10-16 15:13:50
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 51
+            [TWID_county] => 中市
+            [TWID_date] => 100/10/10
+            [TWID_type] => 1
+            [image] => {"front":"Order\/MJF231016NZC\/front_1697440430.png","back":"Order\/MJF231016NZC\/back_1697440430.png","secondfront":"Order\/MJF231016NZC\/secondfront_1697440430.png","secondback":"Order\/MJF231016NZC\/secondback_1697440430.png","document":"Order\/MJF231016NZC\/document_1697440430.png"}
+        )
+
+    [datetime] => 2023-10-16 15:13:50
+)
+
+========END========
+2023-10-16 15:14:14
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 51
+            [image] => {"back":"Order\/MJF231016NZC\/back_1697440430.png","front":"Order\/MJF231016NZC\/front_1697440430.png","document":"Order\/MJF231016NZC\/document_1697440430.png","secondback":"Order\/MJF231016NZC\/secondback_1697440430.png","secondfront":"Order\/MJF231016NZC\/secondfront_1697440430.png","signature":"Order\/MJF231016NZC\/sign_1697440454.png"}
+        )
+
+    [datetime] => 2023-10-16 15:14:14
+)
+
+========END========
+2023-10-16 15:16:48
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => VQK231016AE8
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10000
+            [price_review] => 10000
+            [price_type] => 2
+            [fee] => 100.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 100
+            [shipping_fee] => 100
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 73
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 73
+            [p_id] => 23
+            [pc_id] => 0
+            [product_no] => live123
+            [name] => [{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1},{"name":"我是直購商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 10000
+            [price_review] => 10000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 73
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 15:16:48
+)
+
+========END========
+2023-10-16 15:18:34
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 52
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 南投縣埔里鎮wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 15:18:34
+)
+
+========END========
+2023-10-16 15:21:38
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 52
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 南投縣埔里鎮wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 15:21:38
+)
+
+========END========
+2023-10-16 15:22:02
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 52
+            [receiverData] => {"has_taxID":"1","name":"金城武","tel":null,"phone":"0911111111","addr":"台北市大安區wwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwww"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","tel1":"1231","phone1":"0900000000","phone2":"0900000000","name2":"www","relationship2":"www","tel2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-16 15:22:02
+)
+
+========END========
+2023-10-16 15:26:56
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 52
+            [TWID_county] => 北縣
+            [TWID_date] => 32/4/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/VQK231016AE8\/front_1697441216.png","back":"Order\/VQK231016AE8\/back_1697441216.png","secondfront":"Order\/VQK231016AE8\/secondfront_1697441216.png","secondback":"Order\/VQK231016AE8\/secondback_1697441216.png"}
+        )
+
+    [datetime] => 2023-10-16 15:26:56
+)
+
+========END========
+2023-10-16 15:27:25
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 52
+            [image] => {"back":"Order\/VQK231016AE8\/back_1697441216.png","front":"Order\/VQK231016AE8\/front_1697441216.png","secondback":"Order\/VQK231016AE8\/secondback_1697441216.png","secondfront":"Order\/VQK231016AE8\/secondfront_1697441216.png","signature":"Order\/VQK231016AE8\/sign_1697441245.png"}
+        )
+
+    [datetime] => 2023-10-16 15:27:25
+)
+
+========END========
+2023-10-16 15:42:47
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JKS231016AED
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 74
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 33666
+            [down_payment] => 33668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 74
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 74
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 15:42:47
+)
+
+========END========
+2023-10-16 15:44:18
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 53
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 台北市大安區wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 15:44:18
+)
+
+========END========
+2023-10-16 15:45:22
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 53
+            [receiverData] => {"has_taxID":"1","name":"金城武","tel":null,"phone":"0911111111","taxID":"11111111","addr":"台北市大安區wwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwww"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","tel1":"123123","phone1":"0900000001","name2":"www","relationship2":"www","tel2":"123123","phone2":"0900000001"}
+        )
+
+    [datetime] => 2023-10-16 15:45:22
+)
+
+========END========
+2023-10-16 15:45:50
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 53
+            [TWID_county] => 竹縣
+            [TWID_date] => 33/2/5
+            [TWID_type] => 2
+            [image] => {"front":"Order\/JKS231016AED\/front_1697442350.png","back":"Order\/JKS231016AED\/back_1697442350.png","secondfront":"Order\/JKS231016AED\/secondfront_1697442350.png","secondback":"Order\/JKS231016AED\/secondback_1697442350.png"}
+        )
+
+    [datetime] => 2023-10-16 15:45:50
+)
+
+========END========
+2023-10-16 15:46:08
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 53
+            [image] => {"back":"Order\/JKS231016AED\/back_1697442350.png","front":"Order\/JKS231016AED\/front_1697442350.png","secondback":"Order\/JKS231016AED\/secondback_1697442350.png","secondfront":"Order\/JKS231016AED\/secondfront_1697442350.png","signature":"Order\/JKS231016AED\/sign_1697442368.png"}
+        )
+
+    [datetime] => 2023-10-16 15:46:08
+)
+
+========END========
+2023-10-16 15:55:40
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => WRN23101676C
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 75
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 33666
+            [down_payment] => 33668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 75
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 75
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 15:55:40
+)
+
+========END========
+2023-10-16 15:56:04
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 54
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 南投縣埔里鎮test
+            [current_addr] => 台北市大安區test
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 15:56:04
+)
+
+========END========
+2023-10-16 15:57:12
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 54
+            [receiverData] => {"has_taxID":0,"name":"金城武","tel":null,"phone":"0911111111","addr":"台北市大安區test","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"test"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","tel1":"048787878","phone1":"0900000000","phone2":"0900000000","tel2":"048787878","name2":"www","relationship2":"www"}
+        )
+
+    [datetime] => 2023-10-16 15:57:12
+)
+
+========END========
+2023-10-16 15:57:40
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 54
+            [TWID_county] => 中縣
+            [TWID_date] => 40/7/7
+            [TWID_type] => 2
+            [image] => {"front":"Order\/WRN23101676C\/front_1697443060.png","back":"Order\/WRN23101676C\/back_1697443060.png","secondfront":"Order\/WRN23101676C\/secondfront_1697443060.png","secondback":"Order\/WRN23101676C\/secondback_1697443060.png"}
+        )
+
+    [datetime] => 2023-10-16 15:57:40
+)
+
+========END========
+2023-10-16 15:57:50
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 54
+            [image] => {"back":"Order\/WRN23101676C\/back_1697443060.png","front":"Order\/WRN23101676C\/front_1697443060.png","secondback":"Order\/WRN23101676C\/secondback_1697443060.png","secondfront":"Order\/WRN23101676C\/secondfront_1697443060.png","signature":"Order\/WRN23101676C\/sign_1697443070.png"}
+        )
+
+    [datetime] => 2023-10-16 15:57:50
+)
+
+========END========
+2023-10-16 16:03:39
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => TGP231016UH1
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 76
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 33666
+            [down_payment] => 33668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 76
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 76
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 16:03:39
+)
+
+========END========
+2023-10-16 16:04:04
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 55
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 新竹市香山區wwwwww
+            [current_addr] => 台北市大安區wwwwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 16:04:04
+)
+
+========END========
+2023-10-16 16:06:09
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 55
+            [receiverData] => {"has_taxID":"1","taxID":"55555555","addr":"台北市大安區wwwwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwwwww","name":"金城武","tel":null,"phone":"0911111111","company":"統編公司"}
+            [contactData] => {"secret":"0","name1":"測試一","relationship1":"test","tel1":"123123","phone1":"0900000001","name2":"測試二","relationship2":"test","tel2":"123123","phone2":"0900000001"}
+        )
+
+    [datetime] => 2023-10-16 16:06:09
+)
+
+========END========
+2023-10-16 16:06:36
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 55
+            [TWID_county] => 桃市
+            [TWID_date] => 33/5/3
+            [TWID_type] => 1
+            [image] => {"front":"Order\/TGP231016UH1\/front_1697443596.png","back":"Order\/TGP231016UH1\/back_1697443596.png","secondfront":"Order\/TGP231016UH1\/secondfront_1697443596.png","secondback":"Order\/TGP231016UH1\/secondback_1697443596.png"}
+        )
+
+    [datetime] => 2023-10-16 16:06:36
+)
+
+========END========
+2023-10-16 16:06:45
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 55
+            [image] => {"back":"Order\/TGP231016UH1\/back_1697443596.png","front":"Order\/TGP231016UH1\/front_1697443596.png","secondback":"Order\/TGP231016UH1\/secondback_1697443596.png","secondfront":"Order\/TGP231016UH1\/secondfront_1697443596.png","signature":"Order\/TGP231016UH1\/sign_1697443605.png"}
+        )
+
+    [datetime] => 2023-10-16 16:06:45
+)
+
+========END========
+2023-10-16 16:23:30
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => MAC231016WRC
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 77
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 16833
+            [down_payment] => 16835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 77
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 77
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 16:23:30
+)
+
+========END========
+2023-10-16 16:23:48
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 56
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 台北市大安區wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"2","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 16:23:48
+)
+
+========END========
+2023-10-16 16:24:19
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 56
+            [receiverData] => {"has_taxID":"0","name":"金城武","tel":null,"phone":"0911111111","remark":"wwww","addr":"台北市大安區wwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwww"}
+            [contactData] => {"secret":1,"name1":"wwww","relationship1":"www","tel1":"1231","phone1":"0900000001","name2":"www","relationship2":"www","tel2":"1231","phone2":"0900000001"}
+        )
+
+    [datetime] => 2023-10-16 16:24:19
+)
+
+========END========
+2023-10-16 16:24:46
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 56
+            [TWID_county] => 桃縣
+            [TWID_date] => 100/6/5
+            [TWID_type] => 2
+            [image] => {"front":"Order\/MAC231016WRC\/front_1697444686.png","back":"Order\/MAC231016WRC\/back_1697444686.png","secondfront":"Order\/MAC231016WRC\/secondfront_1697444686.png","secondback":"Order\/MAC231016WRC\/secondback_1697444686.png"}
+        )
+
+    [datetime] => 2023-10-16 16:24:46
+)
+
+========END========
+2023-10-16 16:24:54
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 56
+            [image] => {"back":"Order\/MAC231016WRC\/back_1697444686.png","front":"Order\/MAC231016WRC\/front_1697444686.png","secondback":"Order\/MAC231016WRC\/secondback_1697444686.png","secondfront":"Order\/MAC231016WRC\/secondfront_1697444686.png","signature":"Order\/MAC231016WRC\/sign_1697444694.png"}
+        )
+
+    [datetime] => 2023-10-16 16:24:54
+)
+
+========END========
+2023-10-16 17:49:51
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => AZJ231016MJ3
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 78
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15033
+            [down_payment] => 15034
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 78
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"}]
+            [price] => 45100
+            [price_review] => 45100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 78
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 17:49:51
+)
+
+========END========
+2023-10-16 17:50:58
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 嘉義縣梅山鄉eeee
+            [current_addr] => 彰化縣花壇鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 17:50:58
+)
+
+========END========
+2023-10-16 17:52:51
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 澎湖縣西嶼鄉eeee
+            [current_addr] => 澎湖縣西嶼鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 17:52:51
+)
+
+========END========
+2023-10-16 17:53:06
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 花蓮縣新城鄉eeee
+            [current_addr] => 澎湖縣西嶼鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 17:53:06
+)
+
+========END========
+2023-10-16 18:03:08
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 花蓮縣新城鄉eeee
+            [current_addr] => 花蓮縣新城鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 18:03:08
+)
+
+========END========
+2023-10-16 18:12:00
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 屏東縣鹽埔鄉eeee
+            [current_addr] => 屏東縣鹽埔鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":null,"company_district":null,"company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 18:12:00
+)
+
+========END========
+2023-10-16 18:12:09
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 57
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 屏東縣鹽埔鄉eeee
+            [current_addr] => 屏東縣鹽埔鄉eeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":null,"company_district":null,"company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 18:12:09
+)
+
+========END========
+2023-10-16 18:18:55
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => WMH2310162R8
+            [m_id] => 4
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 100000
+            [price_review] => 100000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 1000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 79
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 16833
+            [down_payment] => 16835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 79
+            [p_id] => 24
+            [pc_id] => 0
+            [product_no] => shop333
+            [name] => [{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1},{"name":"我是分期商品","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 101000
+            [price_review] => 101000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 79
+            [m_id] => 4
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0911111111
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-16 18:18:55
+)
+
+========END========
+2023-10-16 18:19:28
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 58
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 彰化縣彰化市wwww
+            [current_addr] => 彰化縣彰化市wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 18:19:28
+)
+
+========END========
+2023-10-16 18:19:42
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 58
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0911111111
+            [email] => 
+            [resident_addr] => 彰化縣彰化市wwww
+            [current_addr] => 彰化縣彰化市wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-16 18:19:42
+)
+
+========END========
+2023-10-16 18:20:07
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 58
+            [receiverData] => {"has_taxID":0,"name":"金城武","tel":null,"phone":"0911111111","addr":"彰化縣彰化市wwww","receiver_county":"彰化縣","receiver_district":"彰化市","receiver_addr":"wwww"}
+            [contactData] => {"secret":1,"name1":"sss","relationship1":"www","tel1":"123","phone1":"0900000001","name2":"www","relationship2":"www","tel2":"123","phone2":"0900000001"}
+        )
+
+    [datetime] => 2023-10-16 18:20:07
+)
+
+========END========
+2023-10-16 18:20:31
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 58
+            [TWID_county] => 北縣
+            [TWID_date] => 35/4/3
+            [TWID_type] => 2
+            [image] => {"front":"Order\/WMH2310162R8\/front_1697451631.png","back":"Order\/WMH2310162R8\/back_1697451631.png","secondfront":"Order\/WMH2310162R8\/secondfront_1697451631.png","secondback":"Order\/WMH2310162R8\/secondback_1697451631.png"}
+        )
+
+    [datetime] => 2023-10-16 18:20:31
+)
+
+========END========
+2023-10-16 18:20:40
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 58
+            [image] => {"back":"Order\/WMH2310162R8\/back_1697451631.png","front":"Order\/WMH2310162R8\/front_1697451631.png","secondback":"Order\/WMH2310162R8\/secondback_1697451631.png","secondfront":"Order\/WMH2310162R8\/secondfront_1697451631.png","signature":"Order\/WMH2310162R8\/sign_1697451640.png"}
+        )
+
+    [datetime] => 2023-10-16 18:20:40
+)
+
+========END========

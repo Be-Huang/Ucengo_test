@@ -1,0 +1,1189 @@
+2023-10-13 14:50:05
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => RNB231013F32
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 40000
+            [price_review] => 40000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 31
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 7000
+            [down_payment] => 7000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 31
+            [p_id] => 4
+            [pc_id] => 49
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 256G"},{"lang_id":2,"name":"綠色 + 256G"},{"lang_id":3,"name":"Green + 256G"},{"lang_id":4,"name":"緑 + 256G"}]
+            [price] => 42000
+            [price_review] => 42000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 31
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0988888888
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 14:50:05
+)
+
+========END========
+2023-10-13 14:50:56
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 31
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0988888888
+            [email] => 
+            [resident_addr] => 台中市北區test123
+            [current_addr] => 台北市大安區test123
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 14:50:56
+)
+
+========END========
+2023-10-13 14:52:13
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 31
+            [receiverData] => {"has_taxID":"0","name":"彭于晏","tel":null,"phone":"0988888888","addr":"台北市大安區test123","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"test123"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","phone1":"0900000000","name2":"www","relationship2":"www","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-13 14:52:13
+)
+
+========END========
+2023-10-13 14:59:00
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 31
+            [TWID_county] => 中市
+            [TWID_date] => 100/10/1
+            [TWID_type] => 3
+            [image] => {"front":"Order\/RNB231013F32\/front_1697180340.png","back":"Order\/RNB231013F32\/back_1697180340.png","document":"Order\/RNB231013F32\/document_1697180340.png"}
+        )
+
+    [datetime] => 2023-10-13 14:59:00
+)
+
+========END========
+2023-10-13 14:59:26
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 31
+            [image] => {"back":"Order\/RNB231013F32\/back_1697180340.png","front":"Order\/RNB231013F32\/front_1697180340.png","document":"Order\/RNB231013F32\/document_1697180340.png","signature":"Order\/RNB231013F32\/sign_1697180366.png"}
+        )
+
+    [datetime] => 2023-10-13 14:59:26
+)
+
+========END========
+2023-10-13 15:09:32
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => AWV231013W4Y
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 53000
+            [price_review] => 53000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 32
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 32
+            [p_id] => 18
+            [pc_id] => 126
+            [product_no] => HELMAS
+            [name] => [{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 甲等"},{"lang_id":2,"name":"綠色 + 甲等"},{"lang_id":3,"name":"Green + 甲等"},{"lang_id":4,"name":"緑 + 甲等"}]
+            [price] => 53000
+            [price_review] => 53000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 32
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 15:09:32
+)
+
+========END========
+2023-10-13 15:16:19
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 32
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 彰化縣彰化市和平路168號ㄐㄨㄛㄎㄩㄜ
+            [current_addr] => 台北市大安區和平路168號ㄐㄨㄛㄎㄩㄜ
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 15:16:19
+)
+
+========END========
+2023-10-13 15:21:35
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 32
+            [receiverData] => {"has_taxID":0,"name":"彭于晏","tel":null,"phone":"0975269161","addr":"台北市大安區和平路168號ㄐㄨㄛㄎㄩㄜ","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"和平路168號ㄐㄨㄛㄎㄩㄜ"}
+            [contactData] => {"secret":1,"name1":"皮可西","name2":"皮皮","relationship1":"親友","relationship2":"親友","phone1":"0934567812","phone2":"0966774433"}
+        )
+
+    [datetime] => 2023-10-13 15:21:35
+)
+
+========END========
+2023-10-13 15:21:59
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 32
+            [TWID_county] => 桃縣
+            [TWID_date] => 42/10/3
+            [TWID_type] => 1
+            [image] => {"front":"Order\/AWV231013W4Y\/front_1697181719.png","back":"Order\/AWV231013W4Y\/back_1697181719.png"}
+        )
+
+    [datetime] => 2023-10-13 15:21:59
+)
+
+========END========
+2023-10-13 15:22:53
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 32
+            [image] => {"back":"Order\/AWV231013W4Y\/back_1697181719.png","front":"Order\/AWV231013W4Y\/front_1697181719.png","signature":"Order\/AWV231013W4Y\/sign_1697181773.png"}
+        )
+
+    [datetime] => 2023-10-13 15:22:53
+)
+
+========END========
+2023-10-13 15:23:19
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ZGU231013GM8
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 53000
+            [price_review] => 53000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 33
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 33
+            [p_id] => 18
+            [pc_id] => 127
+            [product_no] => HELMAS
+            [name] => [{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 甲等"},{"lang_id":2,"name":"黑色 + 甲等"},{"lang_id":3,"name":"Black + 甲等"},{"lang_id":4,"name":"黒 + 甲等"}]
+            [price] => 53000
+            [price_review] => 53000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 33
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 15:23:19
+)
+
+========END========
+2023-10-13 15:23:52
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 33
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 新竹市北區林北三路四段168號
+            [current_addr] => 台北市大安區林北三路四段168號
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 15:23:52
+)
+
+========END========
+2023-10-13 15:25:55
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 33
+            [receiverData] => {"has_taxID":0,"name":"彭于晏","tel":null,"phone":"0975269161","addr":"高雄市鼓山區太鼓達人大道七段987號","receiver_county":"高雄市","receiver_district":"鼓山區","receiver_addr":"太鼓達人大道七段987號"}
+            [contactData] => {"secret":1,"name1":"地鼠","name2":"三地鼠","relationship1":"叔叔","relationship2":"舅舅","phone1":"0912345678","phone2":"0987654321"}
+        )
+
+    [datetime] => 2023-10-13 15:25:55
+)
+
+========END========
+2023-10-13 16:02:02
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JPX2310136BA
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 34
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 34
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 42000
+            [price_review] => 42000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 34
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 16:02:02
+)
+
+========END========
+2023-10-13 16:05:41
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => MCW231013A28
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 35
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15033
+            [down_payment] => 15034
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 35
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 45100
+            [price_review] => 45100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 35
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 16:05:41
+)
+
+========END========
+2023-10-13 16:19:08
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 35
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => test@gmail.com
+            [resident_addr] => 台北市大安區wwwww
+            [current_addr] => 台北市大安區wwwww
+            [resident_tel] => 048777777
+            [current_tel] => 048777777
+            [type] => 1
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"www","company_tel":"048777777","company_extension":null,"seniority_year":"2","seniority_month":"3","salary":"22222","company_county":"宜蘭縣","company_district":"宜蘭市","company_addr":"wwww"}
+            [bankData] => {"status":"99","card":"123123123","bank":"114","bankMonth":"12","bankYear":"26"}
+        )
+
+    [datetime] => 2023-10-13 16:19:08
+)
+
+========END========
+2023-10-13 16:20:17
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 35
+            [receiverData] => {"has_taxID":"1","name":"test","phone":"0900000000","tel":"048777777","taxID":"22222222","company":"test","remark":"123123","addr":"新北市板橋區wwwww","receiver_county":"新北市","receiver_district":"板橋區","receiver_addr":"wwwww"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","tel1":"048777777","phone1":"0900000000","name2":"www","relationship2":"www","tel2":"0900000000","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-13 16:20:17
+)
+
+========END========
+2023-10-13 16:20:38
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 35
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => test@gmail.com
+            [resident_addr] => 台北市大安區wwwww
+            [current_addr] => 台北市大安區wwwww
+            [resident_tel] => 048777777
+            [current_tel] => 048777777
+            [type] => 1
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"www","company_tel":"048777777","company_extension":null,"seniority_year":"2","seniority_month":"3","salary":"22222","company_county":"宜蘭縣","company_district":"宜蘭市","company_addr":"wwww"}
+            [bankData] => {"status":"99","card":"123123123","bank":"114","bankMonth":"12","bankYear":"26"}
+        )
+
+    [datetime] => 2023-10-13 16:20:38
+)
+
+========END========
+2023-10-13 16:24:12
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => QSU231013S2T
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 36
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 36
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 41000
+            [price_review] => 41000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 36
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 16:24:12
+)
+
+========END========
+2023-10-13 17:06:53
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => VWJ2310139X2
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 53000
+            [price_review] => 53000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 37
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 37
+            [p_id] => 18
+            [pc_id] => 126
+            [product_no] => HELMAS
+            [name] => [{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 甲等"},{"lang_id":2,"name":"綠色 + 甲等"},{"lang_id":3,"name":"Green + 甲等"},{"lang_id":4,"name":"緑 + 甲等"}]
+            [price] => 53000
+            [price_review] => 53000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 37
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 17:06:53
+)
+
+========END========
+2023-10-13 17:09:11
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 37
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 宜蘭縣宜蘭市rottt
+            [current_addr] => 台北市大安區rottt
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 17:09:11
+)
+
+========END========
+2023-10-13 17:14:24
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => MSW231013KDB
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 53000
+            [price_review] => 53000
+            [price_type] => 2
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 38
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 38
+            [p_id] => 18
+            [pc_id] => 127
+            [product_no] => HELMAS
+            [name] => [{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1},{"name":"海馬斯火箭彈","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 甲等"},{"lang_id":2,"name":"黑色 + 甲等"},{"lang_id":3,"name":"Black + 甲等"},{"lang_id":4,"name":"黒 + 甲等"}]
+            [price] => 53000
+            [price_review] => 53000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 38
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 17:14:24
+)
+
+========END========
+2023-10-13 17:15:16
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => EWG231013GKW
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 39
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15400
+            [down_payment] => 15400
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 39
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 46200
+            [price_review] => 46200
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 39
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 17:15:16
+)
+
+========END========
+2023-10-13 17:24:49
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => FKZ2310135EQ
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 40000
+            [price_review] => 40000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 40
+            [period] => 12
+            [period_review] => 12
+            [monthly_payment] => 3500
+            [down_payment] => 3500
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 40
+            [p_id] => 4
+            [pc_id] => 49
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 256G"},{"lang_id":2,"name":"綠色 + 256G"},{"lang_id":3,"name":"Green + 256G"},{"lang_id":4,"name":"緑 + 256G"}]
+            [price] => 42000
+            [price_review] => 42000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 40
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 17:24:49
+)
+
+========END========
+2023-10-13 17:41:28
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ARS231013STY
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 41000
+            [price_review] => 41000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 41
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15033
+            [down_payment] => 15034
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 41
+            [p_id] => 4
+            [pc_id] => 46
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 45100
+            [price_review] => 45100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 41
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 17:41:28
+)
+
+========END========
+2023-10-13 17:44:00
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 41
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 彰化縣彰化市test123123123
+            [current_addr] => 台北市大安區test123123123
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 3
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 17:44:00
+)
+
+========END========
+2023-10-13 18:36:58
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 38
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 新北市萬里區ㄍ
+            [current_addr] => 台北市大安區ㄍ
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 18:36:58
+)
+
+========END========
+2023-10-13 18:42:12
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => XKB23101371Z
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 42
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15400
+            [down_payment] => 15400
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 42
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 46200
+            [price_review] => 46200
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 42
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-13 18:42:12
+)
+
+========END========
+2023-10-13 18:42:42
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 42
+            [birth] => 1995-10-05
+            [TWID] => N126000000
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市大安區wwww
+            [current_addr] => 台北市大安區wwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-13 18:42:42
+)
+
+========END========

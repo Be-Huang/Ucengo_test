@@ -1,0 +1,33 @@
+2023-10-16 11:40:06
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 泰語
+            [code] => TH
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-16 11:40:06
+)
+
+========END========
+2023-10-16 13:49:42
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:49:42
+)
+
+========END========

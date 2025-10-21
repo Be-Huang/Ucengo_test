@@ -1,0 +1,84 @@
+2023-08-30 15:54:33
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-08-30 15:54:33
+)
+
+========END========
+2023-08-30 15:54:37
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-30 15:54:37
+)
+
+========END========
+2023-08-30 15:54:38
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-30 15:54:38
+)
+
+========END========
+2023-08-30 15:54:41
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-30 15:54:41
+)
+
+========END========
+2023-08-30 18:18:17
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-08-30 18:18:17
+)
+
+========END========
+2023-08-30 18:18:21
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-30 18:18:21
+)
+
+========END========

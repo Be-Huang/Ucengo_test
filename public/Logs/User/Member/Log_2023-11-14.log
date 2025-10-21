@@ -1,0 +1,115 @@
+2023-11-14 10:43:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 0
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-11-14 10:43:31
+)
+
+========END========
+2023-11-14 10:43:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 0
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-11-14 10:43:34
+)
+
+========END========
+2023-11-14 15:04:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 0
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-11-14 15:04:52
+)
+
+========END========
+2023-11-14 15:05:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 0
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-11-14 15:05:26
+)
+
+========END========
+2023-11-14 16:21:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 0
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-11-14 16:21:06
+)
+
+========END========

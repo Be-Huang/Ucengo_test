@@ -1,0 +1,21 @@
+2023-11-09 14:52:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 181
+            [payment_date] => 2023-11-09
+            [payment] => 191
+            [write_off_type] => 2
+            [write_off_Info] => {"period":1,"date":"2023-11-09","payment":191,"image":"Installment\/WRQ231109A52\/Installment_1699512740.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-11-09 14:52:20
+)
+
+========END========

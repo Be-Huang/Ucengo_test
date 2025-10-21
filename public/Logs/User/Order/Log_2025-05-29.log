@@ -1,0 +1,1029 @@
+2025-05-29 09:11:21
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => VJU250529867
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 1396
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 1386.1
+            [price_review] => 1386.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 206
+                    [p_id] => 7
+                    [pc_id] => 390
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"黑色 + 512G","lang_id":1},{"name":"黑色 + 512G","lang_id":2},{"name":"Black + 512G","lang_id":3},{"name":"黒 + 512G","lang_id":4},{"name":"黑色 + 512G","lang_id":5},{"name":"黑色 + 512G","lang_id":6},{"name":"黑色 + 512G","lang_id":7}]
+                    [price] => 698
+                    [price_review] => 698
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2025-05-29 09:11
+                    [updated_at] => 2025-05-29 09:11
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 206
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 1990-01-29
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 台中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 09:11:21
+)
+
+========END========
+2025-05-29 09:13:02
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => XVP250529V9T
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 1147
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 1137.1
+            [price_review] => 1137.1
+            [price_type] => 2
+            [fee] => 6
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 207
+                    [p_id] => 7
+                    [pc_id] => 390
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"黑色 + 512G","lang_id":1},{"name":"黑色 + 512G","lang_id":2},{"name":"Black + 512G","lang_id":3},{"name":"黒 + 512G","lang_id":4},{"name":"黑色 + 512G","lang_id":5},{"name":"黑色 + 512G","lang_id":6},{"name":"黑色 + 512G","lang_id":7}]
+                    [price] => 698
+                    [price_review] => 698
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 09:13
+                    [updated_at] => 2025-05-29 09:13
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 207
+                    [p_id] => 46
+                    [pc_id] => 384
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 128G","lang_id":1},{"name":"白色 + 128G","lang_id":2},{"name":"白色 + 128G","lang_id":3},{"name":"白色 + 128G","lang_id":4},{"name":"白色 + 128G","lang_id":5},{"name":"白色 + 128G","lang_id":6},{"name":"白色 + 128G","lang_id":7}]
+                    [price] => 8
+                    [price_review] => 8
+                    [symbol] => USDT
+                    [num] => 0
+                    [created_at] => 2025-05-29 09:13
+                    [updated_at] => 2025-05-29 09:13
+                )
+
+            [2] => Array
+                (
+                    [o_id] => 207
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 09:13
+                    [updated_at] => 2025-05-29 09:13
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 207
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 1990-01-29
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 台中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 09:13:02
+)
+
+========END========
+2025-05-29 09:16:35
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => AKP250529S4E
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 698
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 688.1
+            [price_review] => 688.1
+            [price_type] => 2
+            [fee] => 6
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 208
+                    [p_id] => 7
+                    [pc_id] => 390
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"黑色 + 512G","lang_id":1},{"name":"黑色 + 512G","lang_id":2},{"name":"Black + 512G","lang_id":3},{"name":"黒 + 512G","lang_id":4},{"name":"黑色 + 512G","lang_id":5},{"name":"黑色 + 512G","lang_id":6},{"name":"黑色 + 512G","lang_id":7}]
+                    [price] => 698
+                    [price_review] => 698
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 09:16
+                    [updated_at] => 2025-05-29 09:16
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 208
+                    [p_id] => 46
+                    [pc_id] => 384
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 128G","lang_id":1},{"name":"白色 + 128G","lang_id":2},{"name":"白色 + 128G","lang_id":3},{"name":"白色 + 128G","lang_id":4},{"name":"白色 + 128G","lang_id":5},{"name":"白色 + 128G","lang_id":6},{"name":"白色 + 128G","lang_id":7}]
+                    [price] => 8
+                    [price_review] => 8
+                    [symbol] => USDT
+                    [num] => 0
+                    [created_at] => 2025-05-29 09:16
+                    [updated_at] => 2025-05-29 09:16
+                )
+
+            [2] => Array
+                (
+                    [o_id] => 208
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 0
+                    [created_at] => 2025-05-29 09:16
+                    [updated_at] => 2025-05-29 09:16
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 208
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 1990-01-29
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 台中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 09:16:35
+)
+
+========END========
+2025-05-29 14:07:06
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => XNH250529U4Y
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 209
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:07
+                    [updated_at] => 2025-05-29 14:07
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 209
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 14:07:06
+)
+
+========END========
+2025-05-29 14:07:24
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => KNC250529DGE
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 210
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:07
+                    [updated_at] => 2025-05-29 14:07
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 210
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 14:07:24
+)
+
+========END========
+2025-05-29 14:09:17
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => JVF250529VF8
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 211
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:09
+                    [updated_at] => 2025-05-29 14:09
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 211
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 14:09:17
+)
+
+========END========
+2025-05-29 14:26:48
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => RDB25052984W
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 212
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:26
+                    [updated_at] => 2025-05-29 14:26
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 212
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 14:26:48
+)
+
+========END========
+2025-05-29 14:27:06
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => NYD250529KQF
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 213
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:27
+                    [updated_at] => 2025-05-29 14:27
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 213
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 14:27:06
+)
+
+========END========
+2025-05-29 14:57:18
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => HSR250529P90
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 1596
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 1586.1
+            [price_review] => 1586.1
+            [price_type] => 2
+            [fee] => 4
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 214
+                    [p_id] => 7
+                    [pc_id] => 390
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"黑色 + 512G","lang_id":1},{"name":"黑色 + 512G","lang_id":2},{"name":"Black + 512G","lang_id":3},{"name":"黒 + 512G","lang_id":4},{"name":"黑色 + 512G","lang_id":5},{"name":"黑色 + 512G","lang_id":6},{"name":"黑色 + 512G","lang_id":7}]
+                    [price] => 698
+                    [price_review] => 698
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:57
+                    [updated_at] => 2025-05-29 14:57
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 214
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2025-05-29 14:57
+                    [updated_at] => 2025-05-29 14:57
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 214
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 臺中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 14:57:18
+)
+
+========END========
+2025-05-29 14:58:10
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => VGY250529HKE
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 449
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 439.1
+            [price_review] => 439.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 215
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:58
+                    [updated_at] => 2025-05-29 14:58
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 215
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 臺中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 14:58:10
+)
+
+========END========
+2025-05-29 14:59:15
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => JTB250529EUC
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 449
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 439.1
+            [price_review] => 439.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 216
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:59
+                    [updated_at] => 2025-05-29 14:59
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 216
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 臺中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 14:59:15
+)
+
+========END========
+2025-05-29 14:59:59
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => JDR250529Z1Y
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 9
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 449
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 439.1
+            [price_review] => 439.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 217
+                    [p_id] => 46
+                    [pc_id] => 386
+                    [product_no] => momo13254298
+                    [name] => [{"name":"Apple iPhone 16 Pro","lang_id":1},{"name":"Apple iPhone 16 Pro","lang_id":2},{"name":"Apple iPhone 16 Pro","lang_id":3},{"name":"Apple iPhone 16 Pro","lang_id":4},{"name":"Apple iPhone 16 Pro","lang_id":5},{"name":"Apple iPhone 16 Pro","lang_id":6},{"name":"Apple iPhone 16 Pro","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 512G","lang_id":1},{"name":"白色 + 512G","lang_id":2},{"name":"白色 + 512G","lang_id":3},{"name":"白色 + 512G","lang_id":4},{"name":"白色 + 512G","lang_id":5},{"name":"白色 + 512G","lang_id":6},{"name":"白色 + 512G","lang_id":7}]
+                    [price] => 449
+                    [price_review] => 449
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 14:59
+                    [updated_at] => 2025-05-29 14:59
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 217
+            [m_id] => 9
+            [name] => 張明偉
+            [birth] => 
+            [email] => adam@8899.com.tw
+            [phone] => 0963120452
+            [current_addr] => 臺中市南區工學里5鄰德富路220之1號七樓之5
+        )
+
+    [datetime] => 2025-05-29 14:59:59
+)
+
+========END========
+2025-05-29 15:05:54
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => FYX250529DB1
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 10
+            [payment_status] => 0
+            [payment_type] => 2
+            [delivery] => 1
+            [type] => 0
+            [status] => 0
+            [products_total] => 499
+            [discount_total] => 9.9
+            [coupon_id] => 
+            [price] => 489.1
+            [price_review] => 489.1
+            [price_type] => 2
+            [fee] => 2
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 218
+                    [p_id] => 7
+                    [pc_id] => 391
+                    [product_no] => CFI2025P
+                    [name] => [{"name":"Play Stations 5 數位版","lang_id":1},{"name":"Play Stations 5 數位版","lang_id":2},{"name":"Play Stations 5 數位版","lang_id":3},{"name":"Play Stations 5 數位版","lang_id":4},{"name":"Play Stations 5 數位版","lang_id":5},{"name":"Play Stations 5 數位版","lang_id":6},{"name":"Play Stations 5 數位版","lang_id":7}]
+                    [attributeData] => [{"name":"白色 + 256G","lang_id":1},{"name":"白色 + 256G","lang_id":2},{"name":"白色 + 256G","lang_id":3},{"name":"白色 + 256G","lang_id":4},{"name":"白色 + 256G","lang_id":5},{"name":"白色 + 256G","lang_id":6},{"name":"白色 + 256G","lang_id":7}]
+                    [price] => 499
+                    [price_review] => 499
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-05-29 15:05
+                    [updated_at] => 2025-05-29 15:05
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 218
+            [m_id] => 10
+            [name] => 吳秉翰
+            [birth] => 2025-05-01
+            [email] => bing@8899.com.tw
+            [phone] => 0917279099
+            [current_addr] => 台中市西區公正里15鄰向上路一段516號
+        )
+
+    [datetime] => 2025-05-29 15:05:54
+)
+
+========END========

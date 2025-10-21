@@ -1,0 +1,40 @@
+2023-09-05 17:01:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 11
+            [name] => 24時間迅速な到着
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 13
+                    [name] => 24H快速到貨
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 11
+                    [name] => 24時間迅速な到着
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-09-05 17:01:18
+)
+
+========END========

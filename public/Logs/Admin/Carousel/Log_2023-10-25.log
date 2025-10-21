@@ -1,0 +1,62 @@
+2023-10-25 16:16:50
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => www
+            [link] => www
+            [is_life] => 1
+            [is_delete] => 0
+            [image] => "carousel\/MPY231025KGH\/MPY231025KGH_1698221810.png"
+            [customize_id] => MPY231025KGH
+        )
+
+    [datetime] => 2023-10-25 16:16:50
+)
+
+========END========
+2023-10-25 17:10:55
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:10:55
+)
+
+========END========
+2023-10-25 17:11:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [id] => 3
+                    [customize_id] => PZC231016X4T
+                    [title] => 輪播圖1
+                    [link] => google
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-10-16T07:01:02.000000Z
+                    [updated_at] => 2023-10-16T07:01:02.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:11:02
+)
+
+========END========

@@ -1,0 +1,373 @@
+2024-11-28 02:20:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 02:20:36
+)
+
+========END========
+2024-11-28 02:33:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 02:33:46
+)
+
+========END========
+2024-11-28 03:55:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 03:55:07
+)
+
+========END========
+2024-11-28 03:57:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 03:57:50
+)
+
+========END========
+2024-11-28 04:02:56
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 04:02:56
+)
+
+========END========
+2024-11-28 04:04:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 04:04:36
+)
+
+========END========
+2024-11-28 04:09:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 04:09:20
+)
+
+========END========
+2024-11-28 10:06:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 10:06:21
+)
+
+========END========
+2024-11-28 10:06:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => Japan
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 10:06:35
+)
+
+========END========
+2024-11-28 10:34:41
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [name] => Array
+                (
+                    [1] => COL
+                    [3] => COL
+                )
+
+            [updated_at] => 2024-11-28 10:34:41
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 10:34:41
+)
+
+========END========
+2024-11-28 10:34:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [name] => Array
+                (
+                    [1] => COL
+                    [3] => COL
+                )
+
+            [updated_at] => 2024-11-28 10:34:52
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2024-11-28 10:34:52
+)
+
+========END========

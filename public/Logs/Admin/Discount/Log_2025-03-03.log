@@ -1,0 +1,28 @@
+2025-03-03 11:46:45
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-03-03 11:46:45
+)
+
+========END========
+2025-03-03 14:19:07
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-03-03 14:19:07
+)
+
+========END========

@@ -1,0 +1,37 @@
+2025-01-21 09:39:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 3
+            [price_review] => 0.01
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+            [delivery_freight] => 1
+            [freight_no] => TES
+        )
+
+    [Detaildata] => Array
+        (
+        )
+
+    [OrderInsdata] => Array
+        (
+        )
+
+    [installment] => Array
+        (
+        )
+
+    [installment_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-21 09:39:10
+)
+
+========END========

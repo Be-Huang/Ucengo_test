@@ -1,0 +1,229 @@
+2023-10-19 15:45:47
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => CSF231019J2B
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1000
+            [price_review] => 1000
+            [price_type] => 1
+            [fee] => 200.55
+            [fee_type] => 2
+            [interest] => 0.00
+            [interest_type] => 1
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 102
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 333
+            [down_payment] => 334
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 102
+            [p_id] => 29
+            [pc_id] => 0
+            [product_no] => test12332111
+            [name] => [{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 1000
+            [price_review] => 1000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 102
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0944444444
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-19 15:45:47
+)
+
+========END========
+2023-10-19 15:46:32
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ZDS231019NPJ
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1000
+            [price_review] => 1000
+            [price_type] => 1
+            [fee] => 200.55
+            [fee_type] => 2
+            [interest] => 0.00
+            [interest_type] => 1
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 50000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 103
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 333
+            [down_payment] => 334
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 103
+            [p_id] => 29
+            [pc_id] => 0
+            [product_no] => test12332111
+            [name] => [{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1},{"name":"testww","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""}]
+            [price] => 1000
+            [price_review] => 1000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 103
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0944444444
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-19 15:46:32
+)
+
+========END========
+2023-10-19 15:46:51
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 82
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [phone] => 0944444444
+            [email] => ww
+            [resident_addr] => 台北市大安區www
+            [current_addr] => 台北市大安區www
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"3","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-19 15:46:51
+)
+
+========END========
+2023-10-19 15:47:13
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 82
+            [shipping_fee] => 0
+            [receiverData] => {"has_taxID":0,"name":"彭于晏","tel":null,"phone":"0944444444","addr":"台北市大安區www","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"www"}
+            [contactData] => {"secret":1,"name1":"www","relationship1":"www","tel1":"123","phone1":"0900000000","name2":"www","relationship2":"www","tel2":"123123","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-19 15:47:13
+)
+
+========END========
+2023-10-19 15:50:10
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 82
+            [receiverData] => {"has_taxID":0,"name":"彭于晏","tel":null,"phone":"0944444444","addr":"台北市大安區www","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"www"}
+            [contactData] => {"secret":1,"name1":"www","name2":"www","relationship1":"www","relationship2":"www","phone1":"0900000000","phone2":"0900000000","tel1":"123","tel2":"123123"}
+        )
+
+    [datetime] => 2023-10-19 15:50:10
+)
+
+========END========
+2023-10-19 15:50:46
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 82
+            [TWID_county] => 北縣
+            [TWID_date] => 33/5/4
+            [TWID_type] => 2
+            [image] => {"front":"Order\/ZDS231019NPJ\/front_1697701846.png","back":"Order\/ZDS231019NPJ\/back_1697701846.png","secondfront":"Order\/ZDS231019NPJ\/secondfront_1697701846.png","secondback":"Order\/ZDS231019NPJ\/secondback_1697701846.png"}
+        )
+
+    [datetime] => 2023-10-19 15:50:46
+)
+
+========END========
+2023-10-19 15:51:01
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 82
+            [image] => {"back":"Order\/ZDS231019NPJ\/back_1697701846.png","front":"Order\/ZDS231019NPJ\/front_1697701846.png","secondback":"Order\/ZDS231019NPJ\/secondback_1697701846.png","secondfront":"Order\/ZDS231019NPJ\/secondfront_1697701846.png","signature":"Order\/ZDS231019NPJ\/sign_1697701861.png"}
+        )
+
+    [datetime] => 2023-10-19 15:51:01
+)
+
+========END========

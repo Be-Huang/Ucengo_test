@@ -1,0 +1,434 @@
+2025-02-24 17:29:40
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => SMP25022440Y
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 11000
+            [price_review] => 11000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 34
+            [p_id] => 4
+            [pc_id] => 297
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 11
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 34
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 17:29:40
+)
+
+========END========
+2025-02-24 17:56:36
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => ZME2502242Y3
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1000
+            [price_review] => 1000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 35
+            [p_id] => 4
+            [pc_id] => 293
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 128G"},{"lang_id":2,"name":"綠色 + 128G"},{"lang_id":3,"name":"Green + 128G"},{"lang_id":4,"name":"緑 + 128G"},{"lang_id":5,"name":"綠色 + 128G"},{"lang_id":6,"name":"綠色 + 128G"},{"lang_id":7,"name":"綠色 + 128G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 35
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 17:56:36
+)
+
+========END========
+2025-02-24 18:14:39
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => AJU250224QF8
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 4000
+            [price_review] => 4000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 36
+            [p_id] => 4
+            [pc_id] => 297
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 4
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 36
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 18:14:39
+)
+
+========END========
+2025-02-24 18:15:21
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => YNJ250224965
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 4000
+            [price_review] => 4000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 37
+            [p_id] => 4
+            [pc_id] => 297
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 4
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 37
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 18:15:21
+)
+
+========END========
+2025-02-24 18:28:31
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => JKP2502241GH
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 4000
+            [price_review] => 4000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 38
+            [p_id] => 4
+            [pc_id] => 297
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 2
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 38
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 18:28:31
+)
+
+========END========
+2025-02-24 18:29:34
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => KRH250224HUJ
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 180
+            [price_review] => 180
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 39
+            [p_id] => 44
+            [pc_id] => 377
+            [product_no] => Yu11
+            [name] => [{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"Yu Darvish","lang_id":3},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"紅色 + 512G"},{"lang_id":2,"name":"紅色 + 512G"},{"lang_id":3,"name":"紅色 + 512G"},{"lang_id":4,"name":"赤 + 512G"},{"lang_id":5,"name":"紅色 + 512G"},{"lang_id":6,"name":"紅色 + 512G"},{"lang_id":7,"name":"紅色 + 512G"}]
+            [price] => 90
+            [price_review] => 90
+            [symbol] => USDT
+            [num] => 2
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 39
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 18:29:34
+)
+
+========END========
+2025-02-24 18:30:34
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => KGX2502243XF
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 80
+            [price_review] => 80
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 40
+            [p_id] => 44
+            [pc_id] => 377
+            [product_no] => Yu11
+            [name] => [{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"Yu Darvish","lang_id":3},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1},{"name":"達比修有","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"紅色 + 512G"},{"lang_id":2,"name":"紅色 + 512G"},{"lang_id":3,"name":"紅色 + 512G"},{"lang_id":4,"name":"赤 + 512G"},{"lang_id":5,"name":"紅色 + 512G"},{"lang_id":6,"name":"紅色 + 512G"},{"lang_id":7,"name":"紅色 + 512G"}]
+            [price] => 80
+            [price_review] => 80
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 40
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-24 18:30:34
+)
+
+========END========

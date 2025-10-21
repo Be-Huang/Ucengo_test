@@ -1,0 +1,107 @@
+2023-09-20 10:30:16
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [ecpay_info] => {"Barcode1":"1209236V1","Barcode2":"2176326680162535","Barcode3":"092358000001500","ExpireDate":"2023\/09\/23 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6sSTgC001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/20 10:30:15","TradeNo":"2309201030082687","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"1E071AE81B1BA05FA22EBF2BFF0A4C18064513D4D79AA21E5795D4ECD97F0D78"}
+        )
+
+    [datetime] => 2023-09-20 10:30:16
+)
+
+========END========
+2023-09-20 10:30:18
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [ecpay_info] => {"Barcode1":"1209236V1","Barcode2":"2176326680162535","Barcode3":"092358000001500","ExpireDate":"2023\/09\/23 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6sSTgC001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/20 10:30:15","TradeNo":"2309201030082687","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"1E071AE81B1BA05FA22EBF2BFF0A4C18064513D4D79AA21E5795D4ECD97F0D78"}
+        )
+
+    [datetime] => 2023-09-20 10:30:18
+)
+
+========END========
+2023-09-20 10:32:10
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [payment_date] => 2023-09-20
+            [payment] => 1500
+            [ecpay_return] => {"PaymentType":"BARCODE_BARCODE","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/09\/20 10:32:10","TradeNo":"2309201030082687","TradeAmt":"1500","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"TFR230918CQ6sSTgC001","CustomField4":null,"CheckMacValue":"4E7D8B6C20B6E1C044093C4A91F56804D5A7268B114E07E40F5DCB1BBD67A8F9","TradeDate":"2023\/09\/20 10:30:08","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-09-20 10:32:10
+)
+
+========END========
+2023-09-20 11:51:20
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 2
+            [id] => 17
+            [ecpay_info] => {"Barcode1":"1209236V1","Barcode2":"2176326656128398","Barcode3":"09233X000001500","ExpireDate":"2023\/09\/23 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6mX9uR002","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/20 11:51:19","TradeNo":"2309201151132878","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"6C1493D3A580819D76D28DE651880D3A5DEB63E7DF1DF8A716523AE3F63E95C7"}
+        )
+
+    [datetime] => 2023-09-20 11:51:20
+)
+
+========END========
+2023-09-20 11:51:23
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 2
+            [id] => 17
+            [ecpay_info] => {"Barcode1":"1209236V1","Barcode2":"2176326656128398","Barcode3":"09233X000001500","ExpireDate":"2023\/09\/23 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6mX9uR002","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/20 11:51:19","TradeNo":"2309201151132878","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"6C1493D3A580819D76D28DE651880D3A5DEB63E7DF1DF8A716523AE3F63E95C7"}
+        )
+
+    [datetime] => 2023-09-20 11:51:23
+)
+
+========END========
+2023-09-20 14:08:57
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 22
+            [ecpay_info] => {"BankCode":"822","ExpireDate":"2023\/09\/23","MerchantID":"2000132","MerchantTradeNo":"ZTH2309204VPSnTB9001","PaymentType":"ATM_CHINATRUST","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"835","TradeDate":"2023\/09\/20 14:08:56","TradeNo":"2309201408483203","vAccount":"9251232665308245","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"F3477B6B57F399145B32A673A14695A27C4CD707A3FA67C6C3653635AB8E5B58"}
+        )
+
+    [datetime] => 2023-09-20 14:08:57
+)
+
+========END========
+2023-09-20 14:09:01
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 22
+            [ecpay_info] => {"BankCode":"822","ExpireDate":"2023\/09\/23","MerchantID":"2000132","MerchantTradeNo":"ZTH2309204VPSnTB9001","PaymentType":"ATM_CHINATRUST","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"835","TradeDate":"2023\/09\/20 14:08:56","TradeNo":"2309201408483203","vAccount":"9251232665308245","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"F3477B6B57F399145B32A673A14695A27C4CD707A3FA67C6C3653635AB8E5B58"}
+        )
+
+    [datetime] => 2023-09-20 14:09:01
+)
+
+========END========

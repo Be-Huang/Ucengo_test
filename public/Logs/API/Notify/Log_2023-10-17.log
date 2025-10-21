@@ -1,0 +1,47 @@
+2023-10-17 18:40:59
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 4
+            [id] => 94
+            [ecpay_info] => {"BankCode":"005","ExpireDate":"2023\/10\/20","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCJ0Rw1004","PaymentType":"ATM_LAND","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"16833","TradeDate":"2023\/10\/17 18:40:58","TradeNo":"2310171840510519","vAccount":"5219229365084133","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"602BBD82DBA1AC27375512BD9D0C637E24E21A2DCE078A617B6166754C17848B"}
+        )
+
+    [datetime] => 2023-10-17 18:40:59
+)
+
+========END========
+2023-10-17 18:41:02
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 4
+            [id] => 94
+            [ecpay_info] => {"BankCode":"005","ExpireDate":"2023\/10\/20","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCJ0Rw1004","PaymentType":"ATM_LAND","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"16833","TradeDate":"2023\/10\/17 18:40:58","TradeNo":"2310171840510519","vAccount":"5219229365084133","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"602BBD82DBA1AC27375512BD9D0C637E24E21A2DCE078A617B6166754C17848B"}
+        )
+
+    [datetime] => 2023-10-17 18:41:02
+)
+
+========END========
+2023-10-17 18:45:10
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 4
+            [id] => 94
+            [payment_date] => 2023-10-17
+            [payment] => 16833
+            [ecpay_return] => {"PaymentType":"ATM_LAND","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/10\/17 18:45:10","TradeNo":"2310171840510519","TradeAmt":"16833","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"MAC231016WRCJ0Rw1004","CustomField4":null,"CheckMacValue":"5BEBA19257DFF5D7F09DAA03116991532FE54357E6AF2CA1513638E78D54D737","TradeDate":"2023\/10\/17 18:40:51","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-10-17 18:45:10
+)
+
+========END========

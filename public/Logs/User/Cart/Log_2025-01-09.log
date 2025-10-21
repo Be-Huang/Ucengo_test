@@ -1,0 +1,46 @@
+2025-01-09 08:18:35
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2025-01-09 08:18:35
+)
+
+========END========

@@ -1,0 +1,439 @@
+2025-03-12 10:50:57
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 6
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop02
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 11
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+                    [contents] => <p>wwwww</p>
+                    [shoppingGuidelines] => <p>wwwww</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T15:05:04.000000Z
+                    [updated_at] => 2025-01-15T02:32:20.000000Z
+                    [deleted_at] => 
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 2000
+                    [product_name] => 攜帶式水壺
+                    [category_name] => 快速到貨專區
+                    [pc_id] => 70
+                    [original_price] => 2000
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 33
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 4
+                            [name] => 等級
+                            [attrd_id] => 35
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-03-12 10:50:57
+)
+
+========END========
+2025-03-12 10:51:01
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 6
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop02
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 11
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+                    [contents] => <p>wwwww</p>
+                    [shoppingGuidelines] => <p>wwwww</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T15:05:04.000000Z
+                    [updated_at] => 2025-01-15T02:32:20.000000Z
+                    [deleted_at] => 
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 2000
+                    [product_name] => 攜帶式水壺
+                    [category_name] => 快速到貨專區
+                    [pc_id] => 70
+                    [original_price] => 2000
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 33
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 4
+                            [name] => 等級
+                            [attrd_id] => 35
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-03-12 10:51:01
+)
+
+========END========
+2025-03-12 14:46:07
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 6
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop02
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 11
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+                    [contents] => <p>wwwww</p>
+                    [shoppingGuidelines] => <p>wwwww</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T15:05:04.000000Z
+                    [updated_at] => 2025-01-15T02:32:20.000000Z
+                    [deleted_at] => 
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 2000
+                    [product_name] => 攜帶式水壺
+                    [category_name] => 快速到貨專區
+                    [pc_id] => 70
+                    [original_price] => 2000
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [quantity] => 1
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 33
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 4
+                            [name] => 等級
+                            [attrd_id] => 35
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-03-12 14:46:07
+)
+
+========END========
+2025-03-12 14:46:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 54
+            [m_id] => 1
+            [o_id] => 57
+            [p_id] => 6
+            [pc_id] => 70
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色 + 甲等", "lang_id": 1}, {"name": "綠色 + 甲等", "lang_id": 2}, {"name": "Green + 甲等", "lang_id": 3}, {"name": "緑 + 甲等", "lang_id": 4}, {"name": "綠色 + 甲等", "lang_id": 5}, {"name": "綠色 + 甲等", "lang_id": 6}, {"name": "綠色 + 甲等", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-03-12T02:50:57.000000Z
+            [updated_at] => 2025-03-12T06:46:07.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 6
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop02
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => [{"main": 1, "image": "products/shop02/shop02_1695625504_0.png"}]
+                    [contents] => <p>wwwww</p>
+                    [shoppingGuidelines] => <p>wwwww</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T15:05:04.000000Z
+                    [updated_at] => 2025-01-15T02:32:20.000000Z
+                    [deleted_at] => 
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+            [p_name] => 攜帶式水壺
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色 + 甲等
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 2000
+            [discounted_price] => 2000
+            [Combination] => Array
+                (
+                    [id] => 70
+                    [pa_id1] => 33
+                    [pa_id2] => 35
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                    [created_at] => 2023-09-25T15:05:00.000000Z
+                    [updated_at] => 2023-09-25T17:51:33.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 等級
+                    [attrd1_name] => 綠色
+                    [attrd2_name] => 甲等
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 2000
+            [price_total] => 4000
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-03-12 14:46:13
+)
+
+========END========
+2025-03-12 14:46:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 54
+            [m_id] => 1
+            [o_id] => 57
+            [p_id] => 6
+            [pc_id] => 70
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色 + 甲等", "lang_id": 1}, {"name": "綠色 + 甲等", "lang_id": 2}, {"name": "Green + 甲等", "lang_id": 3}, {"name": "緑 + 甲等", "lang_id": 4}, {"name": "綠色 + 甲等", "lang_id": 5}, {"name": "綠色 + 甲等", "lang_id": 6}, {"name": "綠色 + 甲等", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-03-12T02:50:57.000000Z
+            [updated_at] => 2025-03-12T06:46:13.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 6
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop02
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => [{"main": 1, "image": "products/shop02/shop02_1695625504_0.png"}]
+                    [contents] => <p>wwwww</p>
+                    [shoppingGuidelines] => <p>wwwww</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T15:05:04.000000Z
+                    [updated_at] => 2025-01-15T02:32:20.000000Z
+                    [deleted_at] => 
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+            [p_name] => 攜帶式水壺
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色 + 甲等
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 2000
+            [discounted_price] => 2000
+            [Combination] => Array
+                (
+                    [id] => 70
+                    [pa_id1] => 33
+                    [pa_id2] => 35
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                    [created_at] => 2023-09-25T15:05:00.000000Z
+                    [updated_at] => 2023-09-25T17:51:33.000000Z
+                    [attr1_name] => 顏色
+                    [attr2_name] => 等級
+                    [attrd1_name] => 綠色
+                    [attrd2_name] => 甲等
+                )
+
+            [isUpdating] => 1
+            [_interest] => 0
+            [price_review] => 2000
+            [price_total] => 2000
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-03-12 14:46:15
+)
+
+========END========

@@ -1,0 +1,81 @@
+2025-01-16 07:05:47
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 24
+            [customize_id] => TWZ250114RYC
+            [image] => http://192.168.18.244:18101/showCategory?category=TWZ250114RYC
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-14T03:46:32.000000Z
+            [updated_at] => 2025-01-14T03:46:32.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+            [is_update] => 
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:05:47
+)
+
+========END========
+2025-01-16 07:06:30
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 24
+            [customize_id] => TWZ250114RYC
+            [image] => http://192.168.18.244:18101/showCategory?category=TWZ250114RYC
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-14T03:46:32.000000Z
+            [updated_at] => 2025-01-14T03:46:32.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+            [is_update] => 1
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:06:30
+)
+
+========END========
+2025-01-16 07:07:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 24
+            [customize_id] => TWZ250114RYC
+            [image] => http://192.168.18.244:18101/showCategory?category=TWZ250114RYC
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-14T03:46:32.000000Z
+            [updated_at] => 2025-01-14T03:46:32.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+            [is_update] => 
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:07:26
+)
+
+========END========

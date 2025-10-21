@@ -1,0 +1,719 @@
+2025-04-25 13:59:25
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [code] => TEST002
+            [type] => 2
+            [category_id] => 2
+            [product_id] => -99
+            [redeemable_times] => 1
+            [redeemed_times] => 0
+            [amount] => 111
+            [symbol] => USDT
+            [date_start] => 2025-04-25
+            [date_end] => 2025-05-10 23:59:59
+        )
+
+    [datetime] => 2025-04-25 13:59:25
+)
+
+========END========
+2025-04-25 13:59:59
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [code] => TEST003
+            [type] => 1
+            [category_id] => 0
+            [product_id] => -99
+            [redeemable_times] => 2
+            [redeemed_times] => 0
+            [amount] => 12
+            [symbol] => USDT
+            [date_start] => 2025-04-25
+            [date_end] => 2025-05-03 23:59:59
+        )
+
+    [datetime] => 2025-04-25 13:59:59
+)
+
+========END========
+2025-04-25 14:57:08
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":8,"name":"MLB2023搖頭娃娃","product_no":"shop04"},{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-24T09:46:01.000000Z
+            [deleted_at] => 2025-04-24 17:46:01
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 8
+                            [name] => MLB2023搖頭娃娃
+                            [product_no] => shop04
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 14:57:08
+)
+
+========END========
+2025-04-25 14:58:21
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":8,"name":"MLB2023搖頭娃娃","product_no":"shop04"},{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T06:57:08.000000Z
+            [deleted_at] => 2025-04-25 14:57:08
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 8
+                            [name] => MLB2023搖頭娃娃
+                            [product_no] => shop04
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 14:58:21
+)
+
+========END========
+2025-04-25 15:00:40
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"},{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T06:58:21.000000Z
+            [deleted_at] => 2025-04-25 14:58:21
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:00:40
+)
+
+========END========
+2025-04-25 15:40:15
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"},{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:00:40.000000Z
+            [deleted_at] => 2025-04-25 15:00:40
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:40:15
+)
+
+========END========
+2025-04-25 15:40:24
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"},{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:40:15.000000Z
+            [deleted_at] => 2025-04-25 15:40:15
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:40:24
+)
+
+========END========
+2025-04-25 15:40:26
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:40:15.000000Z
+            [deleted_at] => 2025-04-25 15:40:15
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:40:26
+)
+
+========END========
+2025-04-25 15:49:37
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:40:26.000000Z
+            [deleted_at] => 2025-04-25 15:40:26
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:49:37
+)
+
+========END========
+2025-04-25 15:50:00
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => []
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:49:37.000000Z
+            [deleted_at] => 2025-04-25 15:49:37
+            [ary_exception] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:50:00
+)
+
+========END========
+2025-04-25 15:50:12
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":8,"product_no":"shop04","name":"MLB2023搖頭娃娃"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:50:00.000000Z
+            [deleted_at] => 2025-04-25 15:50:00
+            [ary_exception] => Array
+                (
+                )
+
+            [ary_exception_info] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 8
+                            [product_no] => shop04
+                            [name] => MLB2023搖頭娃娃
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:50:12
+)
+
+========END========
+2025-04-25 15:50:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":8,"name":"MLB2023搖頭娃娃","product_no":"shop04"},{"id":40,"product_no":"TEST10012","name":"商品"},{"id":6,"product_no":"shop02","name":"攜帶式水壺"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:50:12.000000Z
+            [deleted_at] => 2025-04-25 15:50:12
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 8
+                            [name] => MLB2023搖頭娃娃
+                            [product_no] => shop04
+                        )
+
+                )
+
+            [ary_exception_info] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 40
+                            [product_no] => TEST10012
+                            [name] => 商品
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 6
+                            [product_no] => shop02
+                            [name] => 攜帶式水壺
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:50:25
+)
+
+========END========
+2025-04-25 15:50:32
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":40,"name":"商品","product_no":"TEST10012"},{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:50:25.000000Z
+            [deleted_at] => 2025-04-25 15:50:25
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 40
+                            [name] => 商品
+                            [product_no] => TEST10012
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:50:32
+)
+
+========END========
+2025-04-25 15:50:47
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:50:32.000000Z
+            [deleted_at] => 2025-04-25 15:50:32
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:50:47
+)
+
+========END========
+2025-04-25 15:51:24
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => []
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:50:47.000000Z
+            [deleted_at] => 2025-04-25 15:50:47
+            [ary_exception] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:51:24
+)
+
+========END========
+2025-04-25 15:55:23
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"product_no":"shop01","name":"Iphone 15pro"},{"id":11,"product_no":"test01","name":"Iphone 6s"},{"id":6,"product_no":"shop02","name":"攜帶式水壺"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:51:24.000000Z
+            [deleted_at] => 2025-04-25 15:51:24
+            [ary_exception] => Array
+                (
+                )
+
+            [ary_exception_info] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [product_no] => shop01
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 11
+                            [product_no] => test01
+                            [name] => Iphone 6s
+                        )
+
+                    [2] => Array
+                        (
+                            [id] => 6
+                            [product_no] => shop02
+                            [name] => 攜帶式水壺
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:55:23
+)
+
+========END========
+2025-04-25 15:55:29
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"},{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:55:23.000000Z
+            [deleted_at] => 2025-04-25 15:55:23
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-25 15:55:29
+)
+
+========END========

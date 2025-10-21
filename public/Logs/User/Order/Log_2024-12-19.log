@@ -1,0 +1,304 @@
+2024-12-19 02:15:24
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => BXC241219HYT
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.01
+            [price_review] => 0.01
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 6
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1},{"name":"MIT筆記本","lang_id":1}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-19 02:15
+                    [updated_at] => 2024-12-19 02:15
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 6
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-19 02:15:24
+)
+
+========END========
+2024-12-19 02:49:45
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 6
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 台北市大安區wwwww
+            [current_addr] => 台北市大安區wwwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-12-19 02:49:45
+)
+
+========END========
+2024-12-19 02:50:12
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 6
+            [receiverData] => {"has_taxID":0,"name":"Erasmo Ramirez","tel":null,"phone":"0900000001","addr":"台北市大安區wwwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwwww"}
+            [contactData] => {"secret":1,"name1":"ㄅ","relationship1":"ㄅ","name2":"ㄉ","relationship2":"ㄉ","phone1":"0912121212","phone2":"0912121212"}
+        )
+
+    [datetime] => 2024-12-19 02:50:12
+)
+
+========END========
+2024-12-19 03:05:49
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 6
+            [TWID_county] => 北市
+            [TWID_date] => 31/2/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/BXC241219HYT\/front_1734577549.png","back":"Order\/BXC241219HYT\/back_1734577549.png"}
+        )
+
+    [datetime] => 2024-12-19 03:05:49
+)
+
+========END========
+2024-12-19 03:10:00
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 6
+            [image] => {"back":"Order\/BXC241219HYT\/back_1734577549.png","front":"Order\/BXC241219HYT\/front_1734577549.png","signature":"Order\/BXC241219HYT\/sign_1734577800.png"}
+        )
+
+    [datetime] => 2024-12-19 03:10:00
+)
+
+========END========
+2024-12-19 03:18:14
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => RHS2412190KH
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2.02
+            [price_review] => 2.02
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 7
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2024-12-19 03:18
+                    [updated_at] => 2024-12-19 03:18
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 7
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1},{"name":"test123123","lang_id":1}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-19 03:18
+                    [updated_at] => 2024-12-19 03:18
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 7
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-19 03:18:14
+)
+
+========END========
+2024-12-19 03:18:34
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 7
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 台北市大安區222
+            [current_addr] => 台北市大安區222
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-12-19 03:18:34
+)
+
+========END========
+2024-12-19 03:19:10
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 7
+            [receiverData] => {"has_taxID":0,"name":"Erasmo Ramirez","tel":null,"phone":"0900000001","addr":"台北市大安區222","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"222"}
+            [contactData] => {"secret":1,"name1":"3333","relationship1":"3333","name2":"1111","relationship2":"1111","phone1":"0912121212","phone2":"0912121212"}
+        )
+
+    [datetime] => 2024-12-19 03:19:10
+)
+
+========END========
+2024-12-19 03:19:28
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 7
+            [TWID_county] => 北市
+            [TWID_date] => 33/3/1
+            [TWID_type] => 1
+            [image] => {"front":"Order\/RHS2412190KH\/front_1734578368.png","back":"Order\/RHS2412190KH\/back_1734578368.png"}
+        )
+
+    [datetime] => 2024-12-19 03:19:28
+)
+
+========END========
+2024-12-19 03:19:50
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 7
+            [image] => {"back":"Order\/RHS2412190KH\/back_1734578368.png","front":"Order\/RHS2412190KH\/front_1734578368.png","signature":"Order\/RHS2412190KH\/sign_1734578390.png"}
+        )
+
+    [datetime] => 2024-12-19 03:19:50
+)
+
+========END========

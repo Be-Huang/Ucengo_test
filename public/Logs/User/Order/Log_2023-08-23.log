@@ -1,0 +1,569 @@
+2023-08-23 02:29:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [receiverData] => {"has_taxID":"1","name":"Erasmo Ramirez","tel":"2222","phone":"0912345678","taxID":"12345","company":"TEST","remark":"33333333","addr":"台北市大安區新竹"}
+            [contactData] => {"secret":"1","name1":"1111","name2":"2222","tel1":"3333","tel2":"4444","phone2":"33333","relationshop2":"22222","phone1":"1111","relationshop1":"2222"}
+        )
+
+    [datetime] => 2023-08-23 02:29:02
+)
+
+========END========
+2023-08-23 02:31:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [receiverData] => {"has_taxID":"1","name":"Erasmo Ramirez","tel":"2222","phone":"0912345678","taxID":"wwww","company":"TBR.Co","remark":"RAYSWIN","addr":"台北市大安區新竹"}
+            [contactData] => {"secret":"1","name1":"TEST1","name2":"TEST2","tel1":"22222","phone1":"33333","relationshop1":"111","relationshop2":"222","phone2":"333345","tel2":"5534234"}
+        )
+
+    [datetime] => 2023-08-23 02:31:31
+)
+
+========END========
+2023-08-23 03:07:06
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 1
+            [receiverData] => {"has_taxID":-99,"addr":"台北市大安區"}
+            [contactData] => {"secret":-99}
+        )
+
+    [datetime] => 2023-08-23 03:07:06
+)
+
+========END========
+2023-08-23 03:07:30
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 1
+            [image] => {"front":"Order\/DEW230822S1M\/front_1692760050.png","back":"Order\/DEW230822S1M\/back_1692760050.png","secondfront":"Order\/DEW230822S1M\/secondfront_1692760050.png","secondback":"Order\/DEW230822S1M\/secondback_1692760050.png","document":"Order\/DEW230822S1M\/document_1692760050.png"}
+        )
+
+    [datetime] => 2023-08-23 03:07:30
+)
+
+========END========
+2023-08-23 03:36:55
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => BQT230823J84
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3500
+            [price_review] => 3500
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 6
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1166
+            [down_payment] => 1168
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 6
+            [p_id] => 2
+            [pc_id] => 7
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + M"},{"lang_id":2,"name":"綠色 + M"},{"lang_id":3,"name":"Green + M"}]
+            [price] => 3500
+            [price_review] => 3500
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 6
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-23 03:36:55
+)
+
+========END========
+2023-08-23 03:37:53
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 3
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 
+            [TWID_date] => -99/-99/-99
+            [TWID_type] => 
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 台北市大安區
+            [current_addr] => 台北市大安區
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+            [companyData] => {"status":-99,"company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null}
+            [bankData] => {"status":-99,"card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-08-23 03:37:53
+)
+
+========END========
+2023-08-23 03:38:41
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 3
+            [receiverData] => {"has_taxID":-99,"addr":"台北市大安區"}
+            [contactData] => {"secret":-99}
+        )
+
+    [datetime] => 2023-08-23 03:38:41
+)
+
+========END========
+2023-08-23 05:35:40
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 1
+        )
+
+    [datetime] => 2023-08-23 05:35:40
+)
+
+========END========
+2023-08-23 06:17:54
+Array
+(
+    [function] => updateData
+    [status] => 6
+    [data] => Array
+        (
+            [id] => 1
+        )
+
+    [datetime] => 2023-08-23 06:17:54
+)
+
+========END========
+2023-08-23 06:21:16
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => TCE230823EK5
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 7
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 7
+            [p_id] => 2
+            [pc_id] => 8
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + XL"},{"lang_id":2,"name":"綠色 + XL"},{"lang_id":3,"name":"Green + XL"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 7
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-23 06:21:16
+)
+
+========END========
+2023-08-23 07:08:54
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => GSZ23082356V
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 8
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 8
+            [p_id] => 2
+            [pc_id] => 8
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + XL"},{"lang_id":2,"name":"綠色 + XL"},{"lang_id":3,"name":"Green + XL"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 8
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-23 07:08:54
+)
+
+========END========
+2023-08-23 07:10:00
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => VJF230823BQD
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 1
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 1
+            [p_id] => 2
+            [pc_id] => 8
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + XL"},{"lang_id":2,"name":"綠色 + XL"},{"lang_id":3,"name":"Green + XL"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 1
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-23 07:10:00
+)
+
+========END========
+2023-08-23 07:11:55
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 1
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 雲縣
+            [TWID_date] => 36/8/11
+            [TWID_type] => 2
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 彰化縣線西鄉台新路21號
+            [current_addr] => 台北市大安區台新路21號
+            [resident_tel] => 0422334455
+            [current_tel] => 0922113344
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"status":"4","company_name":"TBR","company_tel":"0233334444","company_extension":null,"seniority_year":"11","seniority_month":"2","salary":"3.4","extension":"123"}
+            [bankData] => {"status":"2","card":"111222333444555","bank":"822","bankMonth":"11","bankYear":"24"}
+        )
+
+    [datetime] => 2023-08-23 07:11:55
+)
+
+========END========
+2023-08-23 08:18:49
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 1
+            [receiverData] => {"has_taxID":"1","name":"Erasmo Ramirez","tel":"0922113344","phone":"0912345678","taxID":"1234512345","company":"www公司","remark":"哈囉","addr":"台北市大安區台新路21號"}
+            [contactData] => {"secret":"1","name1":"name1","name2":"name2","tel2":"123","tel1":"321","phone1":"1122","phone2":"3344","relationshop2":"烏魚子","relationshop1":"父與子"}
+        )
+
+    [datetime] => 2023-08-23 08:18:49
+)
+
+========END========
+2023-08-23 08:19:23
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 1
+            [image] => {"front":"Order\/VJF230823BQD\/front_1692778763.png","back":"Order\/VJF230823BQD\/back_1692778763.png","secondfront":"Order\/VJF230823BQD\/secondfront_1692778763.png","secondback":"Order\/VJF230823BQD\/secondback_1692778763.png","document":"Order\/VJF230823BQD\/document_1692778763.png"}
+        )
+
+    [datetime] => 2023-08-23 08:19:23
+)
+
+========END========
+2023-08-23 08:19:26
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 1
+        )
+
+    [datetime] => 2023-08-23 08:19:26
+)
+
+========END========
+2023-08-23 08:19:29
+Array
+(
+    [function] => updateData
+    [status] => 6
+    [data] => Array
+        (
+            [id] => 1
+        )
+
+    [datetime] => 2023-08-23 08:19:29
+)
+
+========END========
+2023-08-23 09:45:11
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => EGU2308239F7
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 2
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 2
+            [p_id] => 2
+            [pc_id] => 8
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + XL"},{"lang_id":2,"name":"綠色 + XL"},{"lang_id":3,"name":"Green + XL"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 2
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-23 09:45:11
+)
+
+========END========

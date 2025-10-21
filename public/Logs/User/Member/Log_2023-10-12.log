@@ -1,0 +1,96 @@
+2023-10-12 15:45:02
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 826435
+        )
+
+    [datetime] => 2023-10-12 15:45:02
+)
+
+========END========
+2023-10-12 15:54:47
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 735445
+        )
+
+    [datetime] => 2023-10-12 15:54:47
+)
+
+========END========
+2023-10-12 15:58:06
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [member_no] => MYS2310121A6
+            [name] => 金城武
+            [birth] => 2023-10-01
+            [TWID] => N111111111
+            [phone] => 0975673906
+            [phone_verified] => 1
+            [type] => 1
+            [account] => chang123456
+            [password] => 12345678
+            [passwd_hash] => $2y$10$GnKX1JtWxgWKcg7kXoMpA.eTTROdza.6OiOq2Zy7Of1aVudf1J/ru
+        )
+
+    [datetime] => 2023-10-12 15:58:06
+)
+
+========END========
+2023-10-12 16:04:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-12 16:04:20
+)
+
+========END========
+2023-10-12 16:04:55
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-12 16:04:55
+)
+
+========END========

@@ -1,0 +1,20 @@
+2025-02-04 09:39:20
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 7
+            [product_id] => 43
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [date_start] => 2025-02-04
+            [date_end] => 2025-03-08 23:59:59
+        )
+
+    [datetime] => 2025-02-04 09:39:20
+)
+
+========END========

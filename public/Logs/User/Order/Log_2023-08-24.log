@@ -1,0 +1,234 @@
+2023-08-24 07:41:02
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 2
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 竹縣
+            [TWID_date] => 46/9/11
+            [TWID_type] => 2
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 苗栗縣南庄鄉TEST
+            [current_addr] => 台北市大安區TEst
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"Manny Ramirez Co","company_tel":"0999222","company_extension":null,"seniority_year":"11","seniority_month":"2","salary":"3.4","company_county":"高雄市","company_district":"東沙群島","company_addr":"哈囉路"}
+            [bankData] => {"status":-99,"card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-08-24 07:41:02
+)
+
+========END========
+2023-08-24 07:48:54
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 2
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 竹縣
+            [TWID_date] => 34/4/7
+            [TWID_type] => 2
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 台中市西區西北路31號
+            [current_addr] => 台北市大安區西北路31號
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"Manny Ramirez Co.Ltd","company_tel":"12344","company_extension":null,"seniority_year":"11","seniority_month":"2","salary":"3.5","company_county":"南投縣","company_district":"中寮鄉","company_addr":"中寮路11號","extension":"123"}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-08-24 07:48:54
+)
+
+========END========
+2023-08-24 08:25:51
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 2
+            [receiverData] => {"has_taxID":"1","name":"Erasmo Ramirez","tel":null,"phone":"0912345678","addr":"台北市大安區西北路31號","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"西北路31號","taxID":"12312312","company":"2222222"}
+            [contactData] => {"secret":"1","name1":"TEST1","name2":"TEST2","relationship1":"TT","relationship2":"RR","phone1":"0912341234","phone2":"0922334455"}
+        )
+
+    [datetime] => 2023-08-24 08:25:51
+)
+
+========END========
+2023-08-24 08:37:15
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => DEF230824MD7
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5500
+            [price_review] => 5500
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 3
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 916
+            [down_payment] => 920
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 3
+            [p_id] => 2
+            [pc_id] => 7
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + M"},{"lang_id":2,"name":"綠色 + M"},{"lang_id":3,"name":"Green + M"}]
+            [price] => 5500
+            [price_review] => 5500
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 3
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-24 08:37:15
+)
+
+========END========
+2023-08-24 08:40:06
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 3
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 北市
+            [TWID_date] => 31/3/2
+            [TWID_type] => 1
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 桃園市中壢區hhhhhh
+            [current_addr] => 台北市大安區fffff
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-08-24 08:40:06
+)
+
+========END========
+2023-08-24 08:41:44
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 3
+            [receiverData] => {"has_taxID":"0","name":"Erasmo Ramirez","tel":null,"phone":"0912345678","addr":"台北市大安區fffff","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"fffff"}
+            [contactData] => {"secret":"0","name1":"TT","name2":"EE","relationship1":"rrr","phone1":"0911223344","relationship2":"123","phone2":"0922334455"}
+        )
+
+    [datetime] => 2023-08-24 08:41:44
+)
+
+========END========
+2023-08-24 08:42:18
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 3
+            [image] => {"front":"Order\/DEF230824MD7\/front_1692866538.png","back":"Order\/DEF230824MD7\/back_1692866538.png","secondfront":"Order\/DEF230824MD7\/secondfront_1692866538.png","secondback":"Order\/DEF230824MD7\/secondback_1692866538.png","document":"Order\/DEF230824MD7\/document_1692866538.png"}
+        )
+
+    [datetime] => 2023-08-24 08:42:18
+)
+
+========END========
+2023-08-24 08:43:46
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 3
+        )
+
+    [datetime] => 2023-08-24 08:43:46
+)
+
+========END========
+2023-08-24 08:44:11
+Array
+(
+    [function] => updateData
+    [status] => 6
+    [data] => Array
+        (
+            [id] => 3
+        )
+
+    [datetime] => 2023-08-24 08:44:11
+)
+
+========END========

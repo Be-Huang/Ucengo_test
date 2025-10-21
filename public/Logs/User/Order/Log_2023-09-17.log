@@ -1,0 +1,68 @@
+2023-09-17 18:15:46
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => KCR230917H49
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6500
+            [price_review] => 6500
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 6
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 1083
+            [down_payment] => 1085
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 6
+            [p_id] => 2
+            [pc_id] => 25
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 128G"},{"lang_id":2,"name":"黑色 + 128G"},{"lang_id":3,"name":"Black + 128G"},{"lang_id":4,"name":"黒 + 128G"}]
+            [price] => 6500
+            [price_review] => 6500
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 6
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K123456789
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => -99
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-17 18:15:46
+)
+
+========END========

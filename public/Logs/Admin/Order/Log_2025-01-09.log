@@ -1,0 +1,94 @@
+2025-01-09 02:41:49
+Array
+(
+    [function] => updateData
+    [data] => 
+    [Detaildata] => Array
+        (
+        )
+
+    [Insdata] => Array
+        (
+        )
+
+    [datetime] => 2025-01-09 02:41:49
+)
+
+========END========
+2025-01-09 02:43:03
+Array
+(
+    [function] => updateData
+    [data] => 
+    [Detaildata] => Array
+        (
+        )
+
+    [Insdata] => Array
+        (
+        )
+
+    [datetime] => 2025-01-09 02:43:03
+)
+
+========END========
+2025-01-09 03:01:46
+Array
+(
+    [function] => updateData
+    [data] => 
+    [Detaildata] => Array
+        (
+        )
+
+    [OrderInsdata] => Array
+        (
+        )
+
+    [installment] => Array
+        (
+        )
+
+    [installment_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-09 03:01:46
+)
+
+========END========
+2025-01-09 03:02:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 1
+            [price_review] => 2.01
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+        )
+
+    [OrderInsdata] => Array
+        (
+        )
+
+    [installment] => Array
+        (
+        )
+
+    [installment_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-09 03:02:15
+)
+
+========END========

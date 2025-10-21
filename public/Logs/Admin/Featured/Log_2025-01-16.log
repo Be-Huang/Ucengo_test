@@ -1,0 +1,164 @@
+2025-01-16 07:03:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST12345
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 47
+                    [p_id] => 7
+                    [f_id] => 38
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:03:54
+)
+
+========END========
+2025-01-16 07:04:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST12345
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 47
+                    [p_id] => 7
+                    [f_id] => 38
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:04:24
+)
+
+========END========
+2025-01-16 07:04:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST12345
+                )
+
+            [1] => Array
+                (
+                    [id] => 44
+                    [f_id] => 38
+                    [lang_id] => 2
+                    [name] => TEST12345
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 47
+                    [p_id] => 7
+                    [f_id] => 38
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:04:32
+)
+
+========END========
+2025-01-16 07:04:44
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST123451
+                )
+
+            [1] => Array
+                (
+                    [id] => 44
+                    [f_id] => 38
+                    [lang_id] => 2
+                    [name] => TEST12345
+                )
+
+            [2] => Array
+                (
+                    [id] => 45
+                    [f_id] => 38
+                    [lang_id] => 3
+                    [name] => FR
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 47
+                    [p_id] => 7
+                    [f_id] => 38
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-16 07:04:44
+)
+
+========END========

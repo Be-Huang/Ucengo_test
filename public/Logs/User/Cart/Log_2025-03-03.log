@@ -1,0 +1,385 @@
+2025-03-03 11:05:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T10:21:17.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.57
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-03-03 11:05:32
+)
+
+========END========
+2025-03-03 11:05:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T10:21:17.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.57
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-03-03 11:05:32
+)
+
+========END========
+2025-03-03 11:05:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 0
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T10:21:17.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-03-03 11:05:33
+)
+
+========END========
+2025-03-03 11:05:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 01
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T10:21:17.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.19
+            [choose] => 1
+            [checked] => 
+        )
+
+    [datetime] => 2025-03-03 11:05:33
+)
+
+========END========
+2025-03-03 13:47:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 48
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-03-03T03:13:44.000000Z
+            [deleted_at] => 2025-03-03 11:05:33
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.57
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-03-03 13:47:32
+)
+
+========END========

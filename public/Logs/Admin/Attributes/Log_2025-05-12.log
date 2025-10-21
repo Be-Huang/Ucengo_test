@@ -1,0 +1,238 @@
+2025-05-12 16:36:34
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:34
+)
+
+========END========
+2025-05-12 16:36:36
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:36
+)
+
+========END========
+2025-05-12 16:36:37
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:37
+)
+
+========END========
+2025-05-12 16:36:38
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 4
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:38
+)
+
+========END========
+2025-05-12 16:36:40
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:40
+)
+
+========END========
+2025-05-12 16:36:41
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:36:41
+)
+
+========END========
+2025-05-12 16:36:42
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:42
+)
+
+========END========
+2025-05-12 16:36:43
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:43
+)
+
+========END========
+2025-05-12 16:36:43
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 4
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:43
+)
+
+========END========
+2025-05-12 16:36:43
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:43
+)
+
+========END========
+2025-05-12 16:36:44
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:44
+)
+
+========END========
+2025-05-12 16:36:44
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:36:44
+)
+
+========END========
+2025-05-12 16:37:48
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:37:48
+)
+
+========END========
+2025-05-12 16:52:10
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:52:10
+)
+
+========END========
+2025-05-12 16:52:12
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:52:12
+)
+
+========END========
+2025-05-12 16:52:12
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-12 16:52:12
+)
+
+========END========
+2025-05-12 16:52:13
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-05-12 16:52:13
+)
+
+========END========

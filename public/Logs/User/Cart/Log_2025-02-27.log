@@ -1,0 +1,536 @@
+2025-02-27 10:46:05
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => 10
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 0.19
+                    [product_name] => SAN ORIGIN
+                    [category_name] => JAPAN日本進口
+                    [pc_id] => 376
+                    [quantity] => 1
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [original_price] => 0.2
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 2
+                            [name] => 尺寸
+                            [attrd_id] => 193
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-02-27 10:46:05
+)
+
+========END========
+2025-02-27 11:52:35
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => 3
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => http://192.168.18.244:18101/show?product=shop04&key=0
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2024-11-10T21:46:53.000000Z
+                    [deleted_at] => 
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 1000
+                    [product_name] => MLB2023搖頭娃娃
+                    [category_name] => 快速到貨專區
+                    [pc_id] => 91
+                    [quantity] => 1
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [original_price] => 1000
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => 43
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-02-27 11:52:35
+)
+
+========END========
+2025-02-27 17:36:42
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [info] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => 10
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                    [has_period] => 0
+                    [has_attr] => 1
+                    [attr_id] => -99
+                    [_price] => 0.19
+                    [product_name] => SAN ORIGIN
+                    [category_name] => JAPAN日本進口
+                    [pc_id] => 376
+                    [quantity] => 1
+                    [firstAttr] => 1
+                    [direct_purchase] => 1
+                    [original_price] => 0.2
+                    [chain] => tron
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 2
+                            [name] => 尺寸
+                            [attrd_id] => 193
+                        )
+
+                )
+
+            [periodData] => Array
+                (
+                    [period] => 0
+                    [down_payment] => 0
+                    [monthly_pay] => 0
+                    [total] => 0
+                    [interest] => 0
+                    [interest_type] => 1
+                )
+
+            [m_id] => 1
+        )
+
+    [datetime] => 2025-02-27 17:36:42
+)
+
+========END========
+2025-02-27 18:21:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T09:36:42.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.38
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-02-27 18:21:15
+)
+
+========END========
+2025-02-27 18:21:17
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 37
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 43
+            [pc_id] => 376
+            [quantity] => 3
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "XL", "lang_id": 1}, {"name": "XL", "lang_id": 2}, {"name": "XL", "lang_id": 3}, {"name": "XL", "lang_id": 4}, {"name": "XL", "lang_id": 5}, {"name": "XL", "lang_id": 6}, {"name": "XL", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T09:36:42.000000Z
+            [updated_at] => 2025-02-27T09:36:42.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 43
+                    [status] => 2
+                    [category_id] => 7
+                    [category_detail_id] => 4
+                    [category_detail_info_id] => 1
+                    [product_no] => SANO
+                    [price] => 0.100000
+                    [discounted_price] => 0.090000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 0.000000
+                    [fee_type] => 1
+                    [insurance] => 0.000000
+                    [shipping_fee] => 0.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => []
+                    [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+                    [contents] => 
+                    [shoppingGuidelines] => 
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-17T00:09:38.000000Z
+                    [updated_at] => 2025-01-20T00:23:48.000000Z
+                    [deleted_at] => 2025-01-20 03:45:01
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+            [p_name] => SAN ORIGIN
+            [c_name] => JAPAN日本進口
+            [attr_name] => XL
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 0.2
+            [discounted_price] => 0.19
+            [_interest] => 0
+            [price_review] => 0.19
+            [price_total] => 0.57
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-02-27 18:21:17
+)
+
+========END========
+2025-02-27 18:22:17
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 36
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T03:52:35.000000Z
+            [updated_at] => 2025-02-27T03:52:35.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2024-11-10T21:46:53.000000Z
+                    [deleted_at] => 
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 1000
+            [discounted_price] => 1000
+            [_interest] => 0
+            [price_review] => 1000
+            [price_total] => 2000
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-02-27 18:22:17
+)
+
+========END========
+2025-02-27 18:22:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 36
+            [m_id] => 1
+            [o_id] => 
+            [p_id] => 8
+            [pc_id] => 91
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"name": "綠色", "lang_id": 1}, {"name": "綠色", "lang_id": 2}, {"name": "Green", "lang_id": 3}, {"name": "緑", "lang_id": 4}, {"name": "綠色", "lang_id": 5}, {"name": "綠色", "lang_id": 6}, {"name": "綠色", "lang_id": 7}]
+            [periodData] => {"total": 0, "period": 0, "interest": 0, "monthly_pay": 0, "down_payment": 0, "interest_type": 1}
+            [created_at] => 2025-02-27T03:52:35.000000Z
+            [updated_at] => 2025-02-27T03:52:35.000000Z
+            [deleted_at] => 
+            [productData] => Array
+                (
+                    [id] => 8
+                    [status] => 2
+                    [category_id] => 1
+                    [category_detail_id] => -99
+                    [category_detail_info_id] => -99
+                    [product_no] => shop04
+                    [price] => 1000.000000
+                    [discounted_price] => 1000.000000
+                    [symbol] => USDT
+                    [can_coupon] => 0
+                    [fee] => 1000.000000
+                    [fee_type] => 1
+                    [insurance] => 1000.000000
+                    [shipping_fee] => 120.000000
+                    [stock] => -99
+                    [payment_type] => ["2"]
+                    [shipping] => ["1"]
+                    [tag] => 
+                    [image] => [{"main": 1, "image": "products/shop04/shop04_1695636589_0.png"}]
+                    [contents] => <p>test</p>
+                    [shoppingGuidelines] => <p>test</p>
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-09-25T18:09:49.000000Z
+                    [updated_at] => 2024-11-10T21:46:53.000000Z
+                    [deleted_at] => 
+                )
+
+            [image] => http://192.168.18.244:18101/show?product=shop04&key=0
+            [p_name] => MLB2023搖頭娃娃
+            [c_name] => 快速到貨專區
+            [attr_name] => 綠色
+            [ary_period] => Array
+                (
+                    [total] => 0
+                    [period] => 0
+                    [interest] => 0
+                    [monthly_pay] => 0
+                    [down_payment] => 0
+                    [interest_type] => 1
+                )
+
+            [period_type] => 0
+            [original_price] => 1000
+            [discounted_price] => 1000
+            [_interest] => 0
+            [price_review] => 1000
+            [price_total] => 1000
+            [choose] => 1
+            [checked] => 1
+        )
+
+    [datetime] => 2025-02-27 18:22:20
+)
+
+========END========

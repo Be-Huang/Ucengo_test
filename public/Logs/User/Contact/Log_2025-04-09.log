@@ -1,0 +1,17 @@
+2025-04-09 13:59:11
+Array
+(
+    [function] => saveData
+    [status] => 1
+    [data] => Array
+        (
+            [name] => 川普
+            [phone] => 0912121212
+            [email] => trump@111.com
+            [contact] => eeeeee
+        )
+
+    [datetime] => 2025-04-09 13:59:11
+)
+
+========END========

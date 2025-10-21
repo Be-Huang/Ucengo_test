@@ -1,0 +1,141 @@
+2025-01-10 10:07:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 6
+            [name] => COL
+            [updated_at] => 2025-01-10 10:07:21
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 7
+                    [name] => JAPAN日本進口
+                    [lang_id] => 1
+                    [created_at] => 2025-01-10 10:07
+                    [updated_at] => 2025-01-10 10:07
+                )
+
+            [1] => Array
+                (
+                    [category_id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                    [created_at] => 2025-01-10 10:07
+                    [updated_at] => 2025-01-10 10:07
+                )
+
+        )
+
+    [datetime] => 2025-01-10 10:07:21
+)
+
+========END========
+2025-01-10 10:08:23
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [customize_id] => jqwnShU8fJ
+            [image] => http://192.168.18.244:18101/showCategory?category=jqwnShU8fJ
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-01T14:43:54.000000Z
+            [updated_at] => 2024-11-29T02:46:41.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 10:08:23
+)
+
+========END========
+2025-01-10 10:08:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [customize_id] => jqwnShU8fJ
+            [image] => http://192.168.18.244:18101/showCategory?category=jqwnShU8fJ
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-01T14:43:54.000000Z
+            [updated_at] => 2024-11-29T02:46:41.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 10:08:31
+)
+
+========END========
+2025-01-10 10:10:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [customize_id] => jqwnShU8fJ
+            [image] => http://192.168.18.244:18101/showCategory?category=jqwnShU8fJ
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-01T14:43:54.000000Z
+            [updated_at] => 2024-11-29T02:46:41.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 10:10:21
+)
+
+========END========
+2025-01-10 10:10:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [customize_id] => jqwnShU8fJ
+            [image] => http://192.168.18.244:18101/showCategory?category=jqwnShU8fJ
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-08-01T14:43:54.000000Z
+            [updated_at] => 2024-11-29T02:46:41.000000Z
+            [deleted_at] => 
+            [has_upload] => 0
+        )
+
+    [ary_name] => 
+    [ary_new_category_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 10:10:33
+)
+
+========END========

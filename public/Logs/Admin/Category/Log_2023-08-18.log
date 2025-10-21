@@ -1,0 +1,140 @@
+2023-08-18 08:30:55
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-18 08:30:55
+)
+
+========END========
+2023-08-18 08:30:56
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-18 08:30:56
+)
+
+========END========
+2023-08-18 08:30:56
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-18 08:30:56
+)
+
+========END========
+2023-08-18 08:30:57
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-18 08:30:57
+)
+
+========END========
+2023-08-18 08:30:57
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-18 08:30:57
+)
+
+========END========
+2023-08-18 08:30:58
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-18 08:30:58
+)
+
+========END========
+2023-08-18 08:30:59
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-18 08:30:59
+)
+
+========END========
+2023-08-18 08:30:59
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-18 08:30:59
+)
+
+========END========
+2023-08-18 08:31:01
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 
+        )
+
+    [datetime] => 2023-08-18 08:31:01
+)
+
+========END========
+2023-08-18 08:31:01
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-18 08:31:01
+)
+
+========END========

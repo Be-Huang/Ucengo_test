@@ -1,0 +1,14 @@
+2025-04-11 11:24:36
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-04-11 11:24:36
+)
+
+========END========

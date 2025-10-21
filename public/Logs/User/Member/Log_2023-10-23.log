@@ -1,0 +1,23 @@
+2023-10-23 17:20:38
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏wwww
+                    [birth] => 1968-07-10
+                    [TWID] => M120000000
+                    [phone] => 0944444444
+                    [phone_verified] => 0
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-10-23 17:20:38
+)
+
+========END========

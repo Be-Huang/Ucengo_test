@@ -1,0 +1,44 @@
+2023-11-16 15:42:04
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [id] => 5
+            [ecpay_info] => {"Barcode1":"1211196V1","Barcode2":"2176332367928045","Barcode3":"11199X000001000","ExpireDate":"2023\/11\/19 23:59:59","MerchantID":"2000132","MerchantTradeNo":"EHT231116WVEvJwm92Mn","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1000","TradeDate":"2023\/11\/16 15:42:03","TradeNo":"2311161541545182","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"AA733EC65EFC60E378DADA9E450556D6B3D582AF2F386403FAA51A601951BE25"}
+        )
+
+    [datetime] => 2023-11-16 15:42:04
+)
+
+========END========
+2023-11-16 15:42:06
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [id] => 5
+            [ecpay_info] => {"Barcode1":"1211196V1","Barcode2":"2176332367928045","Barcode3":"11199X000001000","ExpireDate":"2023\/11\/19 23:59:59","MerchantID":"2000132","MerchantTradeNo":"EHT231116WVEvJwm92Mn","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1000","TradeDate":"2023\/11\/16 15:42:03","TradeNo":"2311161541545182","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"AA733EC65EFC60E378DADA9E450556D6B3D582AF2F386403FAA51A601951BE25"}
+        )
+
+    [datetime] => 2023-11-16 15:42:06
+)
+
+========END========
+2023-11-16 15:45:19
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [id] => 5
+            [payment_date] => 2023-11-16
+            [payment] => 1000
+            [ecpay_return] => {"PaymentType":"BARCODE_BARCODE","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/11\/16 15:45:19","TradeNo":"2311161541545182","TradeAmt":"1000","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"EHT231116WVEvJwm92Mn","CustomField4":null,"CheckMacValue":"34118EBD91B02FA127A69A6EEA60D0F8B074B3DEF876650C836B2F22AD54FABC","TradeDate":"2023\/11\/16 15:41:54","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-11-16 15:45:19
+)
+
+========END========

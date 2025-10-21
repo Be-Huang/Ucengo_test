@@ -1,0 +1,45 @@
+2023-09-19 16:36:44
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [ecpay_info] => {"Barcode1":"1209226V1","Barcode2":"2176326538659241","Barcode3":"092225000001500","ExpireDate":"2023\/09\/22 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6cGSv4001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/19 16:25:20","TradeNo":"2309191625061926","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"2DA681ABBE94C9E9EB01D24DA852AC0CE79EE5C42CB24B748E1C0DD721A1267C"}
+        )
+
+    [datetime] => 2023-09-19 16:36:44
+)
+
+========END========
+2023-09-19 16:37:07
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [ecpay_info] => {"Barcode1":"1209226V1","Barcode2":"2176326538659241","Barcode3":"092225000001500","ExpireDate":"2023\/09\/22 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6cGSv4001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/19 16:25:20","TradeNo":"2309191625061926","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"2DA681ABBE94C9E9EB01D24DA852AC0CE79EE5C42CB24B748E1C0DD721A1267C"}
+        )
+
+    [datetime] => 2023-09-19 16:37:07
+)
+
+========END========
+2023-09-19 16:40:24
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 16
+            [ecpay_info] => {"Barcode1":"1209226V1","Barcode2":"2176326538659241","Barcode3":"092225000001500","ExpireDate":"2023\/09\/22 23:59:59","MerchantID":"2000132","MerchantTradeNo":"TFR230918CQ6cGSv4001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1500","TradeDate":"2023\/09\/19 16:25:20","TradeNo":"2309191625061926","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"2DA681ABBE94C9E9EB01D24DA852AC0CE79EE5C42CB24B748E1C0DD721A1267C"}
+        )
+
+    [datetime] => 2023-09-19 16:40:24
+)
+
+========END========

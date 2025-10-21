@@ -1,0 +1,220 @@
+2023-08-22 03:52:11
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => DEW230822S1M
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => -99
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5500
+            [price_review] => 5500
+            [price_type] => 2
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 1
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 916
+            [down_payment] => 920
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 1
+            [p_id] => 2
+            [pc_id] => 7
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + M"},{"lang_id":2,"name":"綠色 + M"},{"lang_id":3,"name":"Green + M"}]
+            [price] => 5500
+            [price_review] => 5500
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 1
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [job_type] => 2
+        )
+
+    [datetime] => 2023-08-22 03:52:11
+)
+
+========END========
+2023-08-22 10:12:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_date] => -99/-99/-99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 台北市大安區
+            [current_addr] => 新竹市大安區
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 2
+            [house_type] => 
+            [can_apply] => 0
+            [companyData] => {"status":-99,"company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null}
+            [bankData] => {"status":-99,"card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-08-22 10:12:21
+)
+
+========END========
+2023-08-22 10:16:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 中市
+            [TWID_date] => 32/2/3
+            [TWID_type] => 3
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 台北市大安區台北市大安區
+            [current_addr] => 台北市大安區新竹市大安區
+            [resident_tel] => 1111
+            [current_tel] => 2222
+            [type] => 2
+            [house_type] => 2
+            [can_apply] => 1
+            [companyData] => {"status":"1","company_name":"222","company_tel":"222","company_extension":null,"seniority_year":"11","seniority_month":"2","salary":"3.2","extension":"222"}
+            [bankData] => {"status":"1","card":"12333","bank":"114","bankMonth":"1","bankYear":"12"}
+        )
+
+    [datetime] => 2023-08-22 10:16:07
+)
+
+========END========
+2023-08-22 14:10:32
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => UWN230822CFE
+            [c_id] => 1
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 5
+            [period] => 9
+            [period_review] => 9
+            [monthly_payment] => 222
+            [down_payment] => 224
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 5
+            [p_id] => 2
+            [pc_id] => 8
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + XL"},{"lang_id":2,"name":"綠色 + XL"},{"lang_id":3,"name":"Green + XL"}]
+            [price] => 2000
+            [price_review] => 2000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 5
+            [c_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-08-22 14:10:32
+)
+
+========END========
+2023-08-22 14:15:14
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => 高縣
+            [TWID_date] => 109/11/13
+            [TWID_type] => 1
+            [phone] => 0912345678
+            [email] => erasmo1123@gmail.com
+            [resident_addr] => 澎湖縣西嶼鄉sssss
+            [current_addr] => 新竹市東區wwwww
+            [resident_tel] => 0212345678
+            [current_tel] => 049638527
+            [type] => 3
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"status":"3","company_name":"QWE","company_tel":"0741852963","company_extension":null,"seniority_year":"10","seniority_month":"3","salary":"2.6","extension":"854"}
+            [bankData] => {"status":"99","card":"7896541230","bank":"606","bankMonth":"11","bankYear":"25"}
+        )
+
+    [datetime] => 2023-08-22 14:15:14
+)
+
+========END========

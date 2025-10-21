@@ -1,0 +1,108 @@
+2023-06-27 06:47:30
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 尺寸
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 尺寸
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 2
+                    [lang_id] => 1
+                    [name] => 尺寸
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+            [2] => Array
+                (
+                    [attr_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 6
+                    [lang_id] => 1
+                    [name] => M
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 7
+                    [lang_id] => 1
+                    [name] => L
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 8
+                    [lang_id] => 1
+                    [name] => XL
+                    [created_at] => 2023-06-27 06:47
+                    [updated_at] => 2023-06-27 06:47
+                )
+
+        )
+
+    [datetime] => 2023-06-27 06:47:30
+)
+
+========END========

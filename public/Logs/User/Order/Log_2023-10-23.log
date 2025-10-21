@@ -1,0 +1,280 @@
+2023-10-23 10:23:37
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => NMF231023TU2
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 30000
+            [price_review] => 30000
+            [price_type] => 1
+            [fee] => 1.44
+            [fee_type] => 2
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 5
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 106
+            [period] => 9
+            [period_review] => 9
+            [monthly_payment] => 3555
+            [down_payment] => 3560
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 106
+            [p_id] => 4
+            [pc_id] => 264
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5}]
+            [attributeData] => [{"lang_id":1,"name":"白色 + 128G"},{"lang_id":2,"name":"白色 + 128G"},{"lang_id":3,"name":"白色 + 128G"},{"lang_id":4,"name":"白色 + 128G"},{"lang_id":5,"name":"白色 + 128G"}]
+            [price] => 32000
+            [price_review] => 32000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 106
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0944444444
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-23 10:23:37
+)
+
+========END========
+2023-10-23 10:30:39
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 85
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [phone] => 0944444444
+            [email] => test123123@gmail.com
+            [resident_addr] => 台中市北區台灣大道一段123號18樓之3
+            [current_addr] => 台中市北區台灣大道一段123號18樓之3
+            [resident_tel] => 048376767
+            [current_tel] => 048309098
+            [type] => 2
+            [house_type] => 1
+            [can_apply] => 3
+            [companyData] => {"jobtype":"4","company_name":"測試科技股份有限公司","company_tel":"0999999999","company_extension":null,"seniority_year":"10","seniority_month":"6","salary":"50000","company_county":"台中市","company_district":"北區","company_addr":"公司地址888號10樓之1"}
+            [bankData] => {"status":"4","card":"123123123123","bank":"147","bankMonth":"8","bankYear":"29"}
+        )
+
+    [datetime] => 2023-10-23 10:30:39
+)
+
+========END========
+2023-10-23 10:33:08
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 85
+            [receiverData] => {"has_taxID":"1","name":"彭于晏","tel":"048309098","phone":"0944444444","taxID":"88888888","company":"我的統編公司","remark":"這是收貨備註這是收貨備註這是收貨備註這是收貨備註","addr":"台北市大安區台灣大道一段123號18樓之3","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"台灣大道一段123號18樓之3"}
+            [contactData] => {"secret":1,"name1":"張大銀","relationship1":"朋友","tel1":"048888888","phone1":"0966666666","name2":"王大偉","relationship2":"哥哥","tel2":"045555555","phone2":"0900000000"}
+        )
+
+    [datetime] => 2023-10-23 10:33:08
+)
+
+========END========
+2023-10-23 10:33:50
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 85
+            [TWID_county] => 中市
+            [TWID_date] => 100/10/10
+            [TWID_type] => 1
+            [image] => {"front":"Order\/NMF231023TU2\/front_1698028430.png","back":"Order\/NMF231023TU2\/back_1698028430.png","secondfront":"Order\/NMF231023TU2\/secondfront_1698028430.png","secondback":"Order\/NMF231023TU2\/secondback_1698028430.png","document":"Order\/NMF231023TU2\/document_1698028430.png"}
+        )
+
+    [datetime] => 2023-10-23 10:33:50
+)
+
+========END========
+2023-10-23 10:34:17
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 85
+            [image] => {"back":"Order\/NMF231023TU2\/back_1698028430.png","front":"Order\/NMF231023TU2\/front_1698028430.png","document":"Order\/NMF231023TU2\/document_1698028430.png","secondback":"Order\/NMF231023TU2\/secondback_1698028430.png","secondfront":"Order\/NMF231023TU2\/secondfront_1698028430.png","signature":"Order\/NMF231023TU2\/sign_1698028457.png"}
+        )
+
+    [datetime] => 2023-10-23 10:34:17
+)
+
+========END========
+2023-10-23 14:15:03
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => VYX231023VD8
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 30000
+            [price_review] => 30000
+            [price_type] => 1
+            [fee] => 1.44
+            [fee_type] => 2
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 5
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 107
+            [period] => 21
+            [period_review] => 21
+            [monthly_payment] => 1523
+            [down_payment] => 1540
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 107
+            [p_id] => 4
+            [pc_id] => 263
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 128G"},{"lang_id":2,"name":"綠色 + 128G"},{"lang_id":3,"name":"Green + 128G"},{"lang_id":4,"name":"緑 + 128G"},{"lang_id":5,"name":"綠色 + 128G"}]
+            [price] => 32000
+            [price_review] => 32000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 107
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0944444444
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-23 14:15:03
+)
+
+========END========
+2023-10-23 17:16:44
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => TVJ231023P6F
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 31000
+            [price_review] => 31000
+            [price_type] => 1
+            [fee] => 1.44
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 5
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 108
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 11366
+            [down_payment] => 11368
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 108
+            [p_id] => 4
+            [pc_id] => 293
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 128G"},{"lang_id":2,"name":"綠色 + 128G"},{"lang_id":3,"name":"Green + 128G"},{"lang_id":4,"name":"緑 + 128G"},{"lang_id":5,"name":"綠色 + 128G"}]
+            [price] => 34100
+            [price_review] => 34100
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 108
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1968-07-10
+            [TWID] => M120000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0944444444
+            [type] => 2
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-23 17:16:44
+)
+
+========END========

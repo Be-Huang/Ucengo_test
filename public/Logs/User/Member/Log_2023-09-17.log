@@ -1,0 +1,21 @@
+2023-09-17 01:39:16
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K123456789
+            [phone] => 0975269161
+            [phone_verified] => 1
+            [type] => 3
+            [account] => kim12345
+            [password] => kim1234
+            [passwd_hash] => $2y$10$GbZkD.aebFXwZC2pWOg7ROyXvzejmtIYvBcg8uPJ7w9QMStOSfQ6G
+        )
+
+    [datetime] => 2023-09-17 01:39:16
+)
+
+========END========

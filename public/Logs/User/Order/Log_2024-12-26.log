@@ -1,0 +1,65 @@
+2024-12-26 08:52:39
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => ZMT241226NR6
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.03
+            [price_review] => 0.03
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 14
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"TEST241203","lang_id":1},{"name":"TEST241203","lang_id":2},{"name":"TEST241203","lang_id":3},{"name":"TEST241203","lang_id":4},{"name":"TEST241203","lang_id":5},{"name":"TEST241203","lang_id":6},{"name":"TEST241203","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-26 08:52
+                    [updated_at] => 2024-12-26 08:52
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 14
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2024-12-26 08:52:39
+)
+
+========END========

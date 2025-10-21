@@ -1,0 +1,129 @@
+2023-08-01 06:41:37
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [mall_id] => 6
+                    [name] => 日本進口
+                    [lang_id] => 1
+                    [created_at] => 2023-08-01 06:41
+                    [updated_at] => 2023-08-01 06:41
+                )
+
+            [1] => Array
+                (
+                    [mall_id] => 6
+                    [name] => Japan
+                    [lang_id] => 2
+                    [created_at] => 2023-08-01 06:41
+                    [updated_at] => 2023-08-01 06:41
+                )
+
+        )
+
+    [datetime] => 2023-08-01 06:41:37
+)
+
+========END========
+2023-08-01 06:43:54
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [mall_id] => 7
+                    [name] => 日本進口
+                    [lang_id] => 1
+                    [created_at] => 2023-08-01 06:43
+                    [updated_at] => 2023-08-01 06:43
+                )
+
+        )
+
+    [datetime] => 2023-08-01 06:43:54
+)
+
+========END========
+2023-08-01 07:01:38
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [name] => 日本進口
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 日本進口
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [mall_id] => 7
+                    [name] => Japan
+                    [lang_id] => 2
+                    [created_at] => 2023-08-01 07:01
+                    [updated_at] => 2023-08-01 07:01
+                )
+
+        )
+
+    [datetime] => 2023-08-01 07:01:38
+)
+
+========END========
+2023-08-01 07:04:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => 
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-01 07:04:25
+)
+
+========END========

@@ -1,0 +1,115 @@
+2025-01-21 05:51:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [shipping_fee] => 1.000000
+            [symbol] => USDT
+        )
+
+    [datetime] => 2025-01-21 05:51:32
+)
+
+========END========
+2025-01-21 05:51:42
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [shipping_fee] => 3.000000
+            [symbol] => USDT
+        )
+
+    [datetime] => 2025-01-21 05:51:42
+)
+
+========END========
+2025-01-21 07:58:08
+Array
+(
+    [function] => updateService
+    [data] => Array
+        (
+            [id] => 1
+            [freight_carrier] => 大榮
+            [api] => https://www.test.com/api
+        )
+
+    [datetime] => 2025-01-21 07:58:08
+)
+
+========END========
+2025-01-21 08:03:30
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-21 08:03:30
+)
+
+========END========
+2025-01-21 08:03:32
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-21 08:03:32
+)
+
+========END========
+2025-01-21 08:03:33
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-21 08:03:33
+)
+
+========END========
+2025-01-21 08:03:38
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-21 08:03:38
+)
+
+========END========
+2025-01-21 08:04:03
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 1
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-01-21 08:04:03
+)
+
+========END========

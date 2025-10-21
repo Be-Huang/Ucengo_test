@@ -1,0 +1,3046 @@
+2023-10-03 15:30:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>1111111</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <p>1111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-09-27T02:20:45.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 15:30:33
+)
+
+========END========
+2023-10-03 15:30:39
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>1111111</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <p>1111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:30:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 15:30:39
+)
+
+========END========
+2023-10-03 15:32:37
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p><br><br></p>
+<h3><strong>付款與配送方式</strong></h3>
+<p>A.&nbsp; 轉帳付款&nbsp;─ 配送到府、超商取貨</p>
+<p>B.&nbsp; 信用卡付款 ─ 配送到府、超商取貨</p>
+<p>C. 貨到付款 ─ 超商取貨</p>
+<p>D. 海外賣場 ─ 僅支援線上付款。</p>
+<p><br><br></p>
+<h3><strong>商品配送須知</strong></h3>
+<p>1. 訂購與配送：完成訂購流程後，商品將依訂單順序於 3-5 日工作天內出貨（預購品除外），出貨後的 1-2 日工作天可送達指定地址。出貨工作日為週一至週五，週末不出貨，若遇缺貨、瑕疵等商品狀況，會以電話或 email 聯繫。</p>
+<p>2. 週末與國定假日訂購及配送：週四晚間 6 點後至週日全天之間完成訂購之訂單，我們會在下個星期一起依訂購順序為您處理包裝出貨。如遇國定假日，則會順延至正常上班日依序出貨，敬請見諒。</p>
+<p>3. 臺灣配送時程：臺北市地區於出貨後 1-3 日內送達；臺灣其他地區（不含偏遠與離島）則於出貨後的 3-5 日內送達；臺灣本島偏遠地區與離島則需視投遞狀況調整配送時間。</p>
+<p>4. 其他延遲狀況：因特定活動、節慶假日可能導致出貨量增加，我們會另行公告通知，並盡可能於正常配送日完成出貨。如因訂單較多，則可能會延遲 1-2 日完成出貨，尚請見諒。若是因商品於準備出貨時發現庫存不足、瑕疵等狀況，我們將會有專人與您通知，確認出貨事宜。</p>
+<p>5. 特殊時程出貨需求：如遇特定節日，例如農曆過年、情人節、聖誕節，以及重大活動時，物流業務量較大造成配送時程延誤，則請見諒，並請隨時告知我們您的需求及詢問配送狀況。<br><br>6. 若待確認訂單超過1個月無法與顧客完成聯繫，系統將會自動取消訂單，並使用EMAIL信件通知訂單已取消，並會為已付款訂單進入退款流程(貨到付款除外)。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:30:39.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 15:32:37
+)
+
+========END========
+2023-10-03 15:32:40
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p><br><br></p>
+<h3><strong>付款與配送方式</strong></h3>
+<p>A.&nbsp; 轉帳付款&nbsp;─ 配送到府、超商取貨</p>
+<p>B.&nbsp; 信用卡付款 ─ 配送到府、超商取貨</p>
+<p>C. 貨到付款 ─ 超商取貨</p>
+<p>D. 海外賣場 ─ 僅支援線上付款。</p>
+<p><br><br></p>
+<h3><strong>商品配送須知</strong></h3>
+<p>1. 訂購與配送：完成訂購流程後，商品將依訂單順序於 3-5 日工作天內出貨（預購品除外），出貨後的 1-2 日工作天可送達指定地址。出貨工作日為週一至週五，週末不出貨，若遇缺貨、瑕疵等商品狀況，會以電話或 email 聯繫。</p>
+<p>2. 週末與國定假日訂購及配送：週四晚間 6 點後至週日全天之間完成訂購之訂單，我們會在下個星期一起依訂購順序為您處理包裝出貨。如遇國定假日，則會順延至正常上班日依序出貨，敬請見諒。</p>
+<p>3. 臺灣配送時程：臺北市地區於出貨後 1-3 日內送達；臺灣其他地區（不含偏遠與離島）則於出貨後的 3-5 日內送達；臺灣本島偏遠地區與離島則需視投遞狀況調整配送時間。</p>
+<p>4. 其他延遲狀況：因特定活動、節慶假日可能導致出貨量增加，我們會另行公告通知，並盡可能於正常配送日完成出貨。如因訂單較多，則可能會延遲 1-2 日完成出貨，尚請見諒。若是因商品於準備出貨時發現庫存不足、瑕疵等狀況，我們將會有專人與您通知，確認出貨事宜。</p>
+<p>5. 特殊時程出貨需求：如遇特定節日，例如農曆過年、情人節、聖誕節，以及重大活動時，物流業務量較大造成配送時程延誤，則請見諒，並請隨時告知我們您的需求及詢問配送狀況。<br><br>6. 若待確認訂單超過1個月無法與顧客完成聯繫，系統將會自動取消訂單，並使用EMAIL信件通知訂單已取消，並會為已付款訂單進入退款流程(貨到付款除外)。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:32:37.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 15:32:40
+)
+
+========END========
+2023-10-03 15:33:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:32:40.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 15:33:18
+)
+
+========END========
+2023-10-03 15:33:20
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:33:18.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 15:33:20
+)
+
+========END========
+2023-10-03 16:37:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T07:33:20.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 16:37:50
+)
+
+========END========
+2023-10-03 18:28:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T08:37:50.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 18:28:46
+)
+
+========END========
+2023-10-03 18:28:50
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:28:45.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 18:28:50
+)
+
+========END========
+2023-10-03 18:29:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:28:50.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 18:29:06
+)
+
+========END========
+2023-10-03 18:29:31
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:29:06.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 18:29:31
+)
+
+========END========
+2023-10-03 18:30:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:29:31.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 18:30:03
+)
+
+========END========
+2023-10-03 18:30:12
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2", "3"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:30:02.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [difference] => 2000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [1] => Array
+                (
+                    [id] => 46
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [2] => Array
+                (
+                    [id] => 49
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 100
+                )
+
+            [3] => Array
+                (
+                    [id] => 89
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0100
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 14
+                    [p_id] => 4
+                    [period] => 3
+                    [interest] => 10.00
+                    [interest_type] => 2
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":15400,\"monthly_pay\":15400,\"_interest\":4200,\"total\":46200}","{\"combination\":46,\"down_payment\":15034,\"monthly_pay\":15033,\"_interest\":4100,\"total\":45100}","{\"combination\":49,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}","{\"combination\":89,\"down_payment\":14668,\"monthly_pay\":14666,\"_interest\":4000,\"total\":44000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 15
+                    [p_id] => 4
+                    [period] => 6
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":7335,\"monthly_pay\":7333,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":7170,\"monthly_pay\":7166,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":7000,\"monthly_pay\":7000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 16
+                    [p_id] => 4
+                    [period] => 9
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":4896,\"monthly_pay\":4888,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":4784,\"monthly_pay\":4777,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":4672,\"monthly_pay\":4666,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 17
+                    [p_id] => 4
+                    [period] => 12
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":3674,\"monthly_pay\":3666,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":3587,\"monthly_pay\":3583,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":3500,\"monthly_pay\":3500,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [4] => Array
+                (
+                    [id] => 18
+                    [p_id] => 4
+                    [period] => 15
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2938,\"monthly_pay\":2933,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2876,\"monthly_pay\":2866,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2800,\"monthly_pay\":2800,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [5] => Array
+                (
+                    [id] => 19
+                    [p_id] => 4
+                    [period] => 18
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2452,\"monthly_pay\":2444,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2404,\"monthly_pay\":2388,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2339,\"monthly_pay\":2333,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [6] => Array
+                (
+                    [id] => 20
+                    [p_id] => 4
+                    [period] => 21
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":2100,\"monthly_pay\":2095,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":2060,\"monthly_pay\":2047,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":2000,\"monthly_pay\":2000,\"_interest\":2000,\"total\":42000}"]
+                )
+
+            [7] => Array
+                (
+                    [id] => 21
+                    [p_id] => 4
+                    [period] => 24
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":43,\"down_payment\":1841,\"monthly_pay\":1833,\"_interest\":2000,\"total\":44000}","{\"combination\":46,\"down_payment\":1807,\"monthly_pay\":1791,\"_interest\":2000,\"total\":43000}","{\"combination\":49,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}","{\"combination\":89,\"down_payment\":1750,\"monthly_pay\":1750,\"_interest\":2000,\"total\":42000}"]
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 8
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-03 18:30:12
+)
+
+========END========
+2023-10-03 18:30:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>鈦金屬，A17&nbsp;<em class="TNT2l t55VCb">Pro</em>&nbsp;晶片，動作按鈕，4800 萬像素主相機，進一步了解。 精心設計，成就種種不一樣。了解&nbsp;<em class="TNT2l t55VCb">iPhone 15 Pro</em>。&nbsp;<em class="TNT2l t55VCb">Pro</em> 相機系統。5 倍光學變焦。</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<h3><strong>運費計算</strong></h3>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-10-03T10:30:11.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-03 18:30:48
+)
+
+========END========

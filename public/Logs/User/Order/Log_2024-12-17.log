@@ -1,0 +1,725 @@
+2024-12-17 07:25:14
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => WXK24121702D
+            [chain] => tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2002
+            [price_review] => 2002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 168
+                    [p_id] => 1
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 2
+                    [created_at] => 2024-12-17 07:25
+                    [updated_at] => 2024-12-17 07:25
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 168
+                    [p_id] => 2
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 07:25
+                    [updated_at] => 2024-12-17 07:25
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 168
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 07:25:14
+)
+
+========END========
+2024-12-17 07:44:09
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ZYG241217TME
+            [chain] => tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2002
+            [price_review] => 2002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 1
+                    [p_id] => 1
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-17 07:44
+                    [updated_at] => 2024-12-17 07:44
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 1
+                    [p_id] => 2
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 07:44
+                    [updated_at] => 2024-12-17 07:44
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 1
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 07:44:09
+)
+
+========END========
+2024-12-17 09:37:27
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => MFE241217NVA
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6002
+            [price_review] => 6002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 1
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-17 09:37
+                    [updated_at] => 2024-12-17 09:37
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 1
+                    [p_id] => 6
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => {"6":{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}}
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 09:37
+                    [updated_at] => 2024-12-17 09:37
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 1
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 09:37:27
+)
+
+========END========
+2024-12-17 09:41:30
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ABE241217S9Q
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6002
+            [price_review] => 6002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 2
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => [{"lang_id":1,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":2,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":3,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":4,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":5,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":6,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-17 09:41
+                    [updated_at] => 2024-12-17 09:41
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 2
+                    [p_id] => 6
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => [{"lang_id":1,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":2,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":3,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":4,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":5,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":6,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}]
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 09:41
+                    [updated_at] => 2024-12-17 09:41
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 2
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 09:41:30
+)
+
+========END========
+2024-12-17 09:51:08
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => YQE241217FQH
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6002
+            [price_review] => 6002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 3
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => [{"lang_id":1,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":2,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":3,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":4,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":5,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":6,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-17 09:51
+                    [updated_at] => 2024-12-17 09:51
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 3
+                    [p_id] => 6
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => [{"lang_id":1,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":2,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":3,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":4,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":5,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":6,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]},{"lang_id":7,"name":[{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]}]
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 09:51
+                    [updated_at] => 2024-12-17 09:51
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 3
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 09:51:08
+)
+
+========END========
+2024-12-17 09:55:31
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ERY241217U7R
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6002
+            [price_review] => 6002
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 6
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-17 09:55
+                    [updated_at] => 2024-12-17 09:55
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 6
+                    [p_id] => 6
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => [{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 09:55
+                    [updated_at] => 2024-12-17 09:55
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 6
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 09:55:31
+)
+
+========END========
+2024-12-17 10:11:23
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 4
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 台北市大安區eee
+            [current_addr] => 台北市大安區eee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-12-17 10:11:23
+)
+
+========END========
+2024-12-17 10:18:47
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 4
+            [receiverData] => {"has_taxID":0,"name":"Erasmo Ramirez","tel":null,"phone":"0900000001","addr":"台北市大安區eee","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"eee"}
+            [contactData] => {"secret":1,"name1":"333","relationship1":"222","name2":"111","relationship2":"222","phone2":"0911223344","phone1":"0911223344"}
+        )
+
+    [datetime] => 2024-12-17 10:18:47
+)
+
+========END========
+2024-12-17 10:21:06
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 4
+            [TWID_county] => 新北市
+            [TWID_date] => 34/2/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/ERY241217U7R\/front_1734430866.png","back":"Order\/ERY241217U7R\/back_1734430866.png"}
+        )
+
+    [datetime] => 2024-12-17 10:21:06
+)
+
+========END========
+2024-12-17 10:29:46
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 4
+            [image] => {"back":"Order\/ERY241217U7R\/back_1734430866.png","front":"Order\/ERY241217U7R\/front_1734430866.png","signature":"Order\/ERY241217U7R\/sign_1734431386.png"}
+        )
+
+    [datetime] => 2024-12-17 10:29:46
+)
+
+========END========
+2024-12-17 10:30:24
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => FPQ241217HQ5
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 6006
+            [price_review] => 6006
+            [price_type] => 2
+            [fee] => 1000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 7
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"山道猴子的一生","lang_id":1},{"name":"吱吱吱","lang_id":2},{"name":"山道猴子的一生","lang_id":1},{"name":"MONKEY","lang_id":4},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1},{"name":"山道猴子的一生","lang_id":1}]
+                    [attributeData] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 10:30
+                    [updated_at] => 2024-12-17 10:30
+                )
+
+            [1] => Array
+                (
+                    [o_id] => 7
+                    [p_id] => 6
+                    [pc_id] => 73
+                    [product_no] => shop02
+                    [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+                    [attributeData] => [{"name":"白色 + 乙等","lang_id":1},{"name":"白色 + 乙等","lang_id":2},{"name":"白色 + 乙等","lang_id":3},{"name":"白色 + 乙等","lang_id":4},{"name":"白色 + 乙等","lang_id":5},{"name":"白色 + 乙等","lang_id":6},{"name":"白色 + 乙等","lang_id":7}]
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 3
+                    [created_at] => 2024-12-17 10:30
+                    [updated_at] => 2024-12-17 10:30
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 7
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-17 10:30:24
+)
+
+========END========
+2024-12-17 10:30:45
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 5
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [resident_addr] => 台北市大安區RAYS
+            [current_addr] => 台北市大安區RAYS
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => 0
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-12-17 10:30:45
+)
+
+========END========
+2024-12-17 10:31:08
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 5
+            [receiverData] => {"has_taxID":0,"name":"Erasmo Ramirez","tel":null,"phone":"0900000001","addr":"台北市大安區RAYS","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"RAYS"}
+            [contactData] => {"secret":1,"name1":"111","relationship1":"111","name2":"222","relationship2":"333","phone1":"0912212111","phone2":"0912212111"}
+        )
+
+    [datetime] => 2024-12-17 10:31:08
+)
+
+========END========
+2024-12-17 10:31:26
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 5
+            [TWID_county] => 北市
+            [TWID_date] => 30/2/2
+            [TWID_type] => 1
+            [image] => {"front":"Order\/FPQ241217HQ5\/front_1734431486.png","back":"Order\/FPQ241217HQ5\/back_1734431486.png"}
+        )
+
+    [datetime] => 2024-12-17 10:31:26
+)
+
+========END========

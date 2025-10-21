@@ -1,0 +1,434 @@
+2023-10-25 14:39:28
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 9
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-25 14:39:28
+)
+
+========END========
+2023-10-25 14:39:54
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 9
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 14:39:54
+)
+
+========END========
+2023-10-25 15:34:25
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 36
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-10-25 15:34:25
+)
+
+========END========
+2023-10-25 15:34:30
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 36
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-10-25 15:34:30
+)
+
+========END========
+2023-10-25 15:34:34
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 36
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-10-25 15:34:34
+)
+
+========END========
+2023-10-25 15:34:43
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 36
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 15:34:43
+)
+
+========END========
+2023-10-25 15:35:01
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 38
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 15:35:01
+)
+
+========END========
+2023-10-25 15:35:16
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 37
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 15:35:16
+)
+
+========END========
+2023-10-25 16:06:40
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 32
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:06:40
+)
+
+========END========
+2023-10-25 16:40:21
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => wwww2
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => wwww2
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [6] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [7] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 33
+                    [p_id] => 4
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-10-25 16:40
+                    [updated_at] => 2023-10-25 16:40
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:40:21
+)
+
+========END========
+2023-10-25 16:40:33
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 33
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:40:33
+)
+
+========END========
+2023-10-25 16:40:40
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 40
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:40:40
+)
+
+========END========
+2023-10-25 16:42:26
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => qqqqq1
+            [is_life] => 0
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => qqqqq1
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [6] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [7] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [datetime] => 2023-10-25 16:42:26
+)
+
+========END========
+2023-10-25 16:42:33
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 34
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:42:33
+)
+
+========END========
+2023-10-25 16:42:46
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => wwww1
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => wwww1
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [6] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [7] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 35
+                    [p_id] => 4
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-10-25 16:42
+                    [updated_at] => 2023-10-25 16:42
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:42:46
+)
+
+========END========
+2023-10-25 16:42:51
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 35
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:42:51
+)
+
+========END========
+2023-10-25 16:43:03
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => sss123
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => sss123
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [6] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [7] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 36
+                    [p_id] => 4
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-10-25 16:43
+                    [updated_at] => 2023-10-25 16:43
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:43:03
+)
+
+========END========
+2023-10-25 16:43:06
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 36
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-10-25 16:43:06
+)
+
+========END========

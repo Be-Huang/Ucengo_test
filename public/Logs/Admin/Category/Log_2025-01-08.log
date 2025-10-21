@@ -1,0 +1,54 @@
+2025-01-08 05:24:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 25
+            [name] => 24H快速到貨
+            [lang_id] => 5
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 快速到貨專區
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 13
+                    [name] => 24H快速到貨
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 24
+                    [name] => 24H快速到貨
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 11
+                    [name] => 24時間迅速な到着
+                    [lang_id] => 4
+                )
+
+            [4] => Array
+                (
+                    [id] => 25
+                    [name] => 24H快速到貨
+                    [lang_id] => 5
+                )
+
+        )
+
+    [datetime] => 2025-01-08 05:24:54
+)
+
+========END========

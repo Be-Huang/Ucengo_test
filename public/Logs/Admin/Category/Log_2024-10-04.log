@@ -1,0 +1,126 @@
+2024-10-04 10:26:15
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:15
+)
+
+========END========
+2024-10-04 10:26:15
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:15
+)
+
+========END========
+2024-10-04 10:26:16
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:16
+)
+
+========END========
+2024-10-04 10:26:17
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:17
+)
+
+========END========
+2024-10-04 10:26:17
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 7
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:17
+)
+
+========END========
+2024-10-04 10:26:18
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 10
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:18
+)
+
+========END========
+2024-10-04 10:26:19
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 11
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2024-10-04 10:26:19
+)
+
+========END========

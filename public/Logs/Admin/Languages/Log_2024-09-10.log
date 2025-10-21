@@ -1,0 +1,36 @@
+2024-09-10 13:51:05
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2024-09-10 13:51:05
+)
+
+========END========
+2024-09-10 13:51:06
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 5
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2024-09-10 13:51:06
+)
+
+========END========

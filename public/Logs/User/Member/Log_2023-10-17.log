@@ -1,0 +1,147 @@
+2023-10-17 13:55:14
+Array
+(
+    [function] => setForget
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [password] => JEN5H4G2
+                    [passwd_hash] => $2y$10$XSF7hFdznWArE9qOMK3qP.5BVewCVgduezde43ndNSl5XjPhlfuU.
+                )
+
+        )
+
+    [datetime] => 2023-10-17 13:55:14
+)
+
+========END========
+2023-10-17 13:56:15
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$lfq0ES73Medjd1kJ5GnA4e70ZHyaQvBeDjAA2M7lR7eU1p6wJU/4S
+                )
+
+        )
+
+    [datetime] => 2023-10-17 13:56:15
+)
+
+========END========
+2023-10-17 14:03:07
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 317810
+        )
+
+    [datetime] => 2023-10-17 14:03:07
+)
+
+========END========
+2023-10-17 14:04:49
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [member_no] => KZY2310178SV
+            [name] => 劉德華
+            [birth] => 2023-10-17
+            [TWID] => Q126000000
+            [phone] => 0975673906
+            [phone_verified] => 1
+            [type] => 3
+            [account] => test123456
+            [password] => 12345678
+            [passwd_hash] => $2y$10$z1iL0miyyvHXSUowbvFr8OniXWLzDtMcYMc5W/EEUtuH7KbYdsNyO
+        )
+
+    [datetime] => 2023-10-17 14:04:49
+)
+
+========END========
+2023-10-17 14:06:44
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 317810
+        )
+
+    [datetime] => 2023-10-17 14:06:44
+)
+
+========END========
+2023-10-17 14:08:00
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 240357
+        )
+
+    [datetime] => 2023-10-17 14:08:00
+)
+
+========END========
+2023-10-17 14:10:13
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [member_no] => SHW2310179T4
+            [name] => 測試長度測試長度測試長度
+            [birth] => 1980-10-01
+            [TWID] => M100000000
+            [phone] => 0975673906
+            [phone_verified] => 1
+            [type] => 1
+            [account] => test123123
+            [password] => 12345678
+            [passwd_hash] => $2y$10$kO1o9/hUNtOZj52jIncmeOufE5KdndjS//3Itb..syLlna.Dur1RS
+        )
+
+    [datetime] => 2023-10-17 14:10:13
+)
+
+========END========
+2023-10-17 14:11:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 6
+            [info] => Array
+                (
+                    [name] => 測試長度測試長度測試長度
+                    [birth] => 1980-10-01
+                    [TWID] => M100000000
+                    [phone] => 0975673906
+                    [phone_verified] => 0
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-10-17 14:11:06
+)
+
+========END========

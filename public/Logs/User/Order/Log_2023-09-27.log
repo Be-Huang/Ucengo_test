@@ -1,0 +1,212 @@
+2023-09-27 10:11:36
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => SGY230927J80
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 4
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15400
+            [down_payment] => 15400
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 4
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 46200
+            [price_review] => 46200
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 4
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0968042783
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-27 10:11:36
+)
+
+========END========
+2023-09-27 10:13:46
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 4
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [phone] => 0968042783
+            [email] => email@gmail.com
+            [resident_addr] => 台中市中區防火巷123號19樓之2
+            [current_addr] => 台北市大安區防火巷123號19樓之2
+            [resident_tel] => 048378787
+            [current_tel] => 048378787
+            [type] => 1
+            [house_type] => 0
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"自由公司","company_tel":"048787879","company_extension":null,"seniority_year":"12","seniority_month":"3","salary":"40000","company_county":"台中市","company_district":"北區","company_addr":"台灣大道七段123號"}
+            [bankData] => {"status":"99","card":"888888888888","bank":"700","bankMonth":"12","bankYear":"26"}
+        )
+
+    [datetime] => 2023-09-27 10:13:46
+)
+
+========END========
+2023-09-27 10:15:14
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 4
+            [receiverData] => {"has_taxID":"1","name":"彭于晏","tel":"048378787","phone":"0968042783","taxID":"77777777","company":"我的公司名稱","remark":"送到警衛室","addr":"台北市大安區防火巷123號19樓之2","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"防火巷123號19樓之2"}
+            [contactData] => {"secret":1,"name1":"測試一","relationship1":"關係1","tel1":"047878787","phone1":"0900000001","name2":"測試二","relationship2":"關係2","tel2":"047878787","phone2":"0900000001"}
+        )
+
+    [datetime] => 2023-09-27 10:15:14
+)
+
+========END========
+2023-09-27 10:15:50
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 4
+            [TWID_county] => 中市
+            [TWID_date] => 100/10/1
+            [TWID_type] => 1
+            [image] => {"front":"Order\/SGY230927J80\/front_1695780949.png","back":"Order\/SGY230927J80\/back_1695780950.png","document":"Order\/SGY230927J80\/document_1695780950.png"}
+        )
+
+    [datetime] => 2023-09-27 10:15:50
+)
+
+========END========
+2023-09-27 10:15:59
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 4
+            [image] => {"back":"Order\/SGY230927J80\/back_1695780950.png","front":"Order\/SGY230927J80\/front_1695780949.png","document":"Order\/SGY230927J80\/document_1695780950.png","signature":"Order\/SGY230927J80\/sign_1695780959.png"}
+        )
+
+    [datetime] => 2023-09-27 10:15:59
+)
+
+========END========
+2023-09-27 10:22:52
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => BFG230927WK9
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 42000
+            [price_review] => 42000
+            [price_type] => 1
+            [fee] => 10.00
+            [fee_type] => 2
+            [interest] => 10.00
+            [interest_type] => 2
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 5
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 15400
+            [down_payment] => 15400
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 5
+            [p_id] => 4
+            [pc_id] => 43
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 256G"},{"lang_id":2,"name":"黑色 + 256G"},{"lang_id":3,"name":"Black + 256G"},{"lang_id":4,"name":"黒 + 256G"}]
+            [price] => 46200
+            [price_review] => 46200
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 5
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0968042783
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-27 10:22:52
+)
+
+========END========

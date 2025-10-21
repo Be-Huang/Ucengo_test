@@ -1,0 +1,759 @@
+2023-08-11 02:39:27
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 17666
+                    [down_payment] => 17668
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 3000.00
+                    [_fee] => 5000
+                    [total] => 77000
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 17666
+            [down_payment] => 17668
+        )
+
+    [datetime] => 2023-08-11 02:39:27
+)
+
+========END========
+2023-08-11 05:53:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T02:39:27.000000Z
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 17666
+                    [down_payment] => 17668
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 17666
+            [down_payment] => 17668
+        )
+
+    [datetime] => 2023-08-11 05:53:06
+)
+
+========END========
+2023-08-11 05:54:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T05:53:06.000000Z
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 17666
+                    [down_payment] => 17668
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                    [monthly_pay] => 
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 17666
+            [down_payment] => 17668
+        )
+
+    [datetime] => 2023-08-11 05:54:02
+)
+
+========END========
+2023-08-11 05:56:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T05:54:02.000000Z
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 17666
+                    [down_payment] => 8560
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                    [monthly_pay] => 8555
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 17666
+            [down_payment] => 8560
+        )
+
+    [datetime] => 2023-08-11 05:56:36
+)
+
+========END========
+2023-08-11 05:57:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T05:56:36.000000Z
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 17666
+                    [down_payment] => 8560
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                    [monthly_pay] => 8555
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 17666
+            [down_payment] => 8560
+        )
+
+    [datetime] => 2023-08-11 05:57:26
+)
+
+========END========
+2023-08-11 06:01:51
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 0
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T05:57:26.000000Z
+                    [deleted_at] => 
+                    [period] => 3
+                    [period_review] => 9
+                    [monthly_payment] => 8555
+                    [down_payment] => 8560
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 8555
+            [down_payment] => 8560
+        )
+
+    [datetime] => 2023-08-11 06:01:51
+)
+
+========END========
+2023-08-11 06:17:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [order_no] => 2N9FOKPFDSEVIRNT
+                    [c_Id] => 1
+                    [payment_status] => 1
+                    [payment_type] => 1
+                    [delivery] => 1
+                    [type] => 2
+                    [status] => 1
+                    [price] => 50000
+                    [price_review] => 70000
+                    [price_type] => 1
+                    [fee] => 10.00
+                    [fee_type] => 2
+                    [interest] => 3000.00
+                    [interest_type] => 1
+                    [interest_review] => 10.00
+                    [interest_type_review] => 2
+                    [insurance] => 0
+                    [reply] => 
+                    [is_delete] => 0
+                    [return_goods] => 0
+                    [created_at] => 2023-08-08T06:32:35.000000Z
+                    [updated_at] => 2023-08-11T06:01:51.000000Z
+                    [deleted_at] => 
+                    [period] => 9
+                    [period_review] => 9
+                    [monthly_payment] => 8555
+                    [down_payment] => 8560
+                    [period_info] => 
+                    [member_name] => Erasmo Ramirez
+                    [birth] => 1993-11-30
+                    [TWID] => M223355663
+                    [TWID_county] => 中縣
+                    [TWID_date] => 930803
+                    [TWID_type] => 1
+                    [phone] => 0976332123
+                    [resident_addr] => 台中市北區臺灣大道二段360號
+                    [current_addr] => 台中市北區臺灣大道二段360號
+                    [email] => Eras1011@gmail.com
+                    [job_type] => 2
+                    [companyData] => 
+                    [bankData] => 
+                    [contactData] => 
+                    [receiverData] => 
+                    [image] => null
+                    [company] => -
+                    [company_phone] => -
+                    [seniority_year] => 0
+                    [seniority_month] => 0
+                    [salary] => 0
+                    [bank_type] => -
+                    [bank_card] => -
+                    [bankCode] => -
+                    [bankName] => -
+                    [receiver_name] => -
+                    [receiver_phone] => -
+                    [receiver_tel] => -
+                    [receiver_addr] => -
+                    [receiver_has_taxID] => -
+                    [receiver_taxID] => -
+                    [receiver_company] => -
+                    [receiver_remark] => -
+                    [contact1_name] => -
+                    [contact1_relationship] => -
+                    [contact1_phone] => -
+                    [contact1_tel] => -
+                    [contact1_extension] => -
+                    [contact1_addr] => -
+                    [contact2_name] => -
+                    [contact2_relationship] => -
+                    [contact2_phone] => -
+                    [contact2_tel] => -
+                    [contact2_extension] => -
+                    [contact2_addr] => -
+                    [_interest] => 7000
+                    [_fee] => 7000
+                    [total] => 77000
+                )
+
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 1
+            [price_review] => 77000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 1
+            [period_review] => 9
+            [monthly_payment] => 8555
+            [down_payment] => 8560
+        )
+
+    [datetime] => 2023-08-11 06:17:34
+)
+
+========END========

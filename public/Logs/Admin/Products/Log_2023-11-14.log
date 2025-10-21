@@ -1,0 +1,40 @@
+2023-11-14 10:57:07
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 7
+            [is_life] => 
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 35
+            [is_life] => 
+        )
+
+    [datetime] => 2023-11-14 10:57:07
+)
+
+========END========
+2023-11-14 10:57:09
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 7
+            [is_life] => 1
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 35
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-11-14 10:57:09
+)
+
+========END========

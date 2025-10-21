@@ -1,0 +1,14 @@
+2023-09-22 18:17:59
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 5
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-09-22 18:17:59
+)
+
+========END========

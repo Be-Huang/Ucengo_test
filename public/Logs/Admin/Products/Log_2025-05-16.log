@@ -1,0 +1,347 @@
+2025-05-16 15:53:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 6
+            [status] => 2
+            [category_id] => 1
+            [category_detail_id] => -99
+            [category_detail_info_id] => -99
+            [product_no] => shop02
+            [price] => 1000.000000
+            [discounted_price] => 1000.000000
+            [symbol] => USDT
+            [fee] => 1000.000000
+            [fee_type] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 120.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 1, "image": "products/shop02/shop02_1695625504_0.png"}]
+            [contents] => <p>wwwww</p>
+            [shoppingGuidelines] => <p>wwwww</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T15:05:04.000000Z
+            [updated_at] => 2025-01-15T02:32:20.000000Z
+            [deleted_at] => 
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 攜帶式水壺
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 携带式水壶
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => portable kettle
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => ポータブルケトル
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                    [5] => Array
+                        (
+                            [lang] => 6
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=shop02&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 33
+                                    [p_id] => 6
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T15:05:00.000000Z
+                                    [updated_at] => 2023-09-25T15:05:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 34
+                                    [p_id] => 6
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T15:05:00.000000Z
+                                    [updated_at] => 2023-09-25T15:05:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 37
+                                    [p_id] => 6
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T16:49:00.000000Z
+                                    [updated_at] => 2023-09-25T16:49:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 35
+                                    [p_id] => 6
+                                    [attr_id] => 4
+                                    [attrd_id] => 13
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T15:05:00.000000Z
+                                    [updated_at] => 2023-09-25T15:05:00.000000Z
+                                    [attr_name] => 等級
+                                    [attrd_name] => 甲等
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 36
+                                    [p_id] => 6
+                                    [attr_id] => 4
+                                    [attrd_id] => 14
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T15:05:00.000000Z
+                                    [updated_at] => 2023-09-25T15:05:00.000000Z
+                                    [attr_name] => 等級
+                                    [attrd_name] => 乙等
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 11
+                    [name] => 攜帶式水壺
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 12
+                    [name] => 携带式水壶
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 13
+                    [name] => portable kettle
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 14
+                    [name] => ポータブルケトル
+                    [lang_id] => 4
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 45
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-16 15:53:03
+)
+
+========END========
+2025-05-16 15:53:13
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 6
+            [status] => 1
+            [category_id] => 1
+            [category_detail_id] => -99
+            [category_detail_info_id] => -99
+            [product_no] => shop02
+            [price] => 1000.000000
+            [discounted_price] => 1000.000000
+            [symbol] => USDT
+            [fee] => 1000.000000
+            [fee_type] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 120.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 1, "image": "products/shop02/shop02_1695625504_0.png"}]
+            [contents] => <p>wwwww</p>
+            [shoppingGuidelines] => <p>wwwww</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T15:05:04.000000Z
+            [updated_at] => 2025-05-16T07:53:03.000000Z
+            [deleted_at] => 2025-05-16 15:53:03
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 70
+                    [difference] => -999
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [1] => Array
+                (
+                    [id] => 71
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [2] => Array
+                (
+                    [id] => 72
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [3] => Array
+                (
+                    [id] => 73
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [4] => Array
+                (
+                    [id] => 84
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [5] => Array
+                (
+                    [id] => 85
+                    [difference] => 1000.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 45
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-05-16 15:53:13
+)
+
+========END========

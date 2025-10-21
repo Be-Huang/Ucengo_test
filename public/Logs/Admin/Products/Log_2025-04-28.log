@@ -1,0 +1,713 @@
+2025-04-28 17:25:55
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [category_detail_id] => -99
+            [category_detail_info_id] => -99
+            [product_no] => shop01
+            [price] => 0.1
+            [discounted_price] => 0.1
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 2
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => aaa
+                    [1] => sss
+                    [2] => www
+                )
+
+            [image] => [{"main": 1, "image": "products/shop01/shop01_1700017819_3.png"}, {"main": 0, "image": "products/shop01/shop01_1700017819_4.png"}]
+            [contents] => <p class="p1"><span class="s1"><strong>☀</strong></span><span class="s2"><strong>&nbsp;</strong></span><strong>神社小市集</strong><span class="s2"><strong>&nbsp;</strong></span><strong>報名始める</strong><span class="s2"><strong>&nbsp;</strong></span><span class="s1"><strong>☀</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p2"><span class="s3"><strong>｜開放報名｜</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p3">11 / 01</p>
+<p class="p2"><span class="s3"><strong>｜報名截止｜</strong></span></p>
+<p class="p3">11&nbsp;/ 11&nbsp; 12:00</p>
+<p class="p2"><span class="s3"><strong>｜錄取通知｜</strong></span><span class="s2"><strong>&nbsp;&nbsp;</strong></span></p>
+<p class="p3">11 / 11&nbsp; <span class="s3">晚間</span></p>
+<p class="p2"><span class="s3"><strong>｜匯款截止｜</strong></span></p>
+<p class="p3">11 / 15&nbsp;&nbsp;<span class="s3"><strong>請於</strong></span><strong> 11/15&nbsp; &nbsp;23</strong><span class="s3"><strong>：</strong></span><strong>59 </strong><span class="s3"><strong>前繳費完畢！</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>不開放現場<span class="s2">&amp;</span>臨時報名。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>若有候補機會將會增開報名，請留意官方<span class="s2">line</span>相關資訊。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜市集時間｜</strong></span></p>
+<p class="p3"><span class="s4"><strong>◆</strong></span><strong>&nbsp;12/31</strong><span class="s3"><strong>晚場</strong></span></p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">報到｜</span>18:30-19:00</p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">設攤｜</span>19:00-01:00</p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">簽退｜</span>01:00-01:30</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜報名費用｜</strong></span></p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s3"><strong>攤位費用</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<span class="s3"><strong>一般攤位</strong>｜</span><strong>1500</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>天</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<span class="s3"><strong>三輪攤位</strong>｜</span><strong>1600</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>天</strong></span></p>
+<p class="p1"><span class="s2">( </span>三輪攤位僅提供椅子<span class="s2">2</span>張、陽傘<span class="s2">1</span>支，攤座或餐車長度需在<span class="s2">180cm</span>內，不接受胖卡及大型特殊造型餐車，並請於報名時主動提供攤位大小相關資訊。<span class="s2">)</span></p>
+<p class="p4">&nbsp;</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><span class="s2"><strong>&nbsp;</strong></span><strong>電力租借（須審核，電壓</strong><span class="s2"><strong>110V</strong></span><strong>，請自備</strong><span class="s2"><strong>10M</strong></span><strong>延長線）</strong></p>
+<p class="p3">&nbsp;&nbsp;<strong>1000</strong><span class="s3"><strong>瓦以下</strong>｜</span><strong>100</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>日。</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<strong>1001</strong><span class="s3"><strong>瓦</strong></span><strong>-1500</strong><span class="s3"><strong>瓦</strong>｜</span><strong>150</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>日。</strong></span></p>
+<p class="p1">市集可使用 『 靜音發電機 』，如有使用需求，請於申請時留言告知並提供照片供參，未經核可不得裝設；發電機會集中放置固定地點，請自備<span class="s2">10-20M</span>延長線，敬請配合。</p>
+<p class="p1"><span class="s2">※ </span>發電機發出之聲音不得超過噪音管制標準第八條第一項規定，如聲響過大將影響日後報名權益<span class="s2">!</span></p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜現場設備｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span><span class="s2">&nbsp;</span><strong>每個攤位提供桌子</strong><span class="s2"><strong>1</strong></span><strong>張、椅子</strong><span class="s2"><strong>2</strong></span><strong>張、陽傘</strong><span class="s2"><strong>1</strong></span><strong>支。</strong></p>
+<p class="p3">&nbsp; &nbsp; &nbsp; &nbsp;<span class="s3">提供的桌子：</span>152&nbsp;&times; 62&nbsp;&times; 74&nbsp;cm</p>
+<p class="p3">&nbsp; &nbsp; &nbsp; &nbsp;<span class="s3">提供的陽傘：直徑</span>200 cm <span class="s3">頂高</span>300 cm</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp;</span>為營造神社整體視覺，只能使用神社小市集的陽傘哦！</p>
+<p class="p2"><span class="s4">◆</span><span class="s2">&nbsp;</span><span class="s3"><strong>提供方式｜</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>服務台報到時需自助領取，簽退時清點繳回。</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p1"><strong>週日｜</strong><span class="s2"><strong> </strong></span><strong>至報到處搬傘桌椅、週一｜撤傘桌椅至報到處。</strong><span class="s2"><strong>&nbsp; </strong></span><strong>如需沙包可自行領取，使用完畢請自行搬回。</strong></p>
+<p class="p4"><strong><span class="Apple-converted-space">&nbsp;</span></strong></p>
+<p class="p2"><span class="s3"><strong>｜評選機制｜</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp;</span>神社小市集想邀<span class="s2">--</span>用充滿溫度的手創小物及彷如春日來臨般多采多姿的各式品項，小食、首飾、小物、文創品、手作器皿、自創品牌或植栽花藝等，讓神社的庭園百花齊放、熱鬧歡騰。</p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>審核依據</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>品牌理念<span class="s2">-</span>商品獨特性、構想原創性、佈置完整性、設計風格、陳列美感。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>商品品質<span class="s2">-</span>符合商品相關法規標準。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>社群經營<span class="s2">-</span>品牌完整度、社群互動性。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>友善態度<span class="s2">-</span>遵從市集公約、尊重工作人員且配合現場執行。</p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>注意事項</strong></span></p>
+<p class="p2"><span class="s2"><strong>&nbsp; </strong></span><span class="s3"><strong>以下內容請自行評估後再進行報名申請，感謝您的配合</strong></span><span class="s2"><strong>!!</strong></span></p>
+<ul class="ul1">
+<li class="li5"><span class="s5"><strong>桃園神社文化園區內目前有進駐店家</strong></span><span class="s6"><strong> - </strong></span><span class="s5"><strong>井上豆花、</strong></span><span class="s6"><strong>No Worries Cafe </strong></span><span class="s5"><strong>、花筏亭。</strong></span></li>
+<li class="li5"><span class="s5"><strong>依照文化資產保存法，本場域不得點燃任何明火設備及商品</strong></span><span class="s6"><strong>&nbsp;(ex:</strong></span><span class="s5"><strong>噴槍、瓦斯、卡式瓦斯爐、蚊香、線香、蠟燭、打火機等</strong></span><span class="s6"><strong>)</strong></span><span class="s5"><strong>。</strong></span></li>
+<li class="li5"><span class="s5"><strong>因場域空間限制不提供『</strong></span><span class="s6"><strong> </strong></span><span class="s5"><strong>寄物服務</strong></span><span class="s6"><strong> </strong></span><span class="s5"><strong>』。</strong></span></li>
+</ul>
+<p class="p2"><span class="s3"><strong>依照各場次報名情形進行篩選，執行單位秉持公平公正，以發揮市集活動效益最大為原則進行審核，執行單位保留修改、終止、變更活動內容細節之權利。</strong></span></p>
+<p class="p2"><span class="s3"><strong>以上皆為審核依據，報名不代表入選，品牌招募方向以自行設計開發製作之作品為主；若同場次有相似質性與設計之作品，將會酌量取捨；由於品牌挑選方式相對主觀，較無法一一說明原由，如未入選主辦方不會告知未入選的原因且不另行通知。</strong></span></p>
+<p class="p4">&nbsp;</p>
+<p class="p4"><strong><span class="Apple-converted-space">&nbsp;</span></strong></p>
+<p class="p2"><span class="s3"><strong>｜請假機制｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span> 品牌若無法參加市集活動，請務必盡早告知；<strong>攤位嚴禁私下轉讓、併</strong><span class="s2"><strong>/</strong></span><strong>合攤</strong>。</p>
+<p class="p1"><span class="s4">◆</span> 為維護市集品質，無故未到次數多寡將列為往後錄取審核依據。</p>
+<p class="p1"><span class="s4">◆</span> 除天氣因素（由主辦單位評估）外，早退需提前告知主辦單位，勿擅自撤離。</p>
+<p class="p2"><span class="s4">◆</span><span class="s2">&nbsp;</span><span class="s3"><strong>請假方法</strong></span></p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>凡請假退費皆需扣除</strong></span><span class="s2"><strong> 30 %</strong></span><span class="s3"><strong>手續費，加購電</strong></span><span class="s2"><strong>/</strong></span><span class="s3"><strong>傘</strong></span><span class="s2"><strong>/</strong></span><span class="s3"><strong>桌等費用全退，退款時依不同銀行可能產生之銀行手續費，也將直接內扣。</strong></span></p>
+<p class="p1"><span class="s2">- </span>品牌請假請至<span class="s2"><strong>LINE@(@showa.13)</strong></span><strong>通知主辦方並於熱血市集官網「官網&rarr;登入會員頁面&rarr;請假申請」填寫請假申請</strong>，不接受其他方式請假。</p>
+<p class="p1"><span class="s2">&nbsp;- </span>品牌接獲錄取通知後並完成匯款後，如因個人因素需取消設攤，請於<strong>活動</strong><span class="s2"><strong>7</strong></span><strong>天前（請假日</strong><span class="s2"><strong>-</strong></span><strong>申請日</strong><span class="s2"><strong> &ge;&nbsp;7</strong></span><strong>）</strong>向主辦單位申請。</p>
+<p class="p1"><span class="s2">&nbsp;- </span>品牌接獲錄取通知後並完成匯款後，<strong>於活動</strong><span class="s2"><strong>7</strong></span><strong>天內提出請假申請</strong>，因現場已協助位置保留，故不退費也不遞延，<strong>如因特殊健康狀況或不可抗力因素，可至官方</strong><span class="s2"><strong>LINE@</strong></span><strong>訊息告知，由主辦評估後會以退點數的方式退至該品牌帳號，點數等同現金</strong><span class="s2"><strong>(</strong></span><strong>折抵比例</strong><span class="s2"><strong>1:1)</strong></span><strong>，可於後續報名場次使用。</strong></p>
+<p class="p2"><span class="s2">-&nbsp;&nbsp;</span><span class="s3"><strong>活動當日臨時請假或無故不到者，費用不得遞延或退費。</strong></span></p>
+<p class="p2"><span class="s2">-&nbsp; </span><span class="s3">為維持公平性，<strong>本市集無延期機制，請假無法直接更改報名天數哦！</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp; </span>為維護市集品質，請假次數多寡將列為往後錄取審核依據。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜雨天備案｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span> 若貴品牌之商品較為貴重無法碰水，<strong>也覺得當周會下雨選擇放棄擺攤，請於活動</strong><span class="s2"><strong>7</strong></span><strong>天前（請假日</strong><span class="s2"><strong>-</strong></span><strong>申請日</strong><span class="s2"><strong> &ge;&nbsp;7</strong></span><strong>）</strong><span class="s2"><strong>23:59</strong></span><strong>前進行請假申請，需扣除</strong><span class="s2"><strong> 30 %</strong></span><strong>手續費，加購電</strong><span class="s2"><strong>/</strong></span><strong>傘</strong><span class="s2"><strong>/</strong></span><strong>桌等費用全退，退款時依不同銀行可能產生之銀行手續費，也將直接內扣。</strong></p>
+<p class="p1"><span class="s4">◆</span> 如當天天氣預報顯示有陣雨機會，<strong>請貴品牌提前準備簡易防雨設備，主辦單位則協助提供傘座</strong>，共同保護貴品牌商品。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜取消辦法｜</strong></span></p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動前兩日不可抗力之因素</strong><span class="s2"><strong>/</strong></span><strong>退還場次費用</strong><span class="s2"><strong> 100 %</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; </span>①若因不可抗力之因素（天災、疫情、戰爭等<span class="s2">)</span>，政府下令終止本集會活動，我方將取消活動。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; </span>②依照機關「中央氣象局<span class="s2">&mdash;</span>中度颱風、豪大雨特報<span class="s2">&mdash;</span>活動地點所處縣市」滿足條件「中度颱風、豪大雨特報」達停班停課標準，我方將取消活動。</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動當日遇雨取消</strong><span class="s2"><strong>/</strong></span><strong>遞延場次不退費</strong><span class="s2"><strong>&nbsp;&nbsp;</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>活動因應當日雨勢，如取消將於當日上午<span class="s2"> 09:30</span>前於<span class="s2">LINE</span>官方公告，該場次攤主可延遞場次報名， 後續欲報名場次請最少於<span class="s2">3</span>天前告知官方<span class="s2">LINE@</span>訊息告知。</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動辦理中遇雨</strong><span class="s2"><strong>/</strong></span><strong>退還場次點數</strong><span class="s2"><strong> 50 %&nbsp;</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>①當天<span class="s2">4</span>小時前雨勢過大，依照機關「中央氣象局<span class="s2">&mdash;</span>鄉鎮預報<span class="s2">&mdash;</span>活動地點所處鄉鎮<span class="s2">&mdash;</span>逐三小時預報」，滿足條件「活動日<span class="s2"> 11</span>：<span class="s2">00 &mdash; 18</span>：<span class="s2">00 </span>之平均降雨機率大於<span class="s2"> 80% </span>」。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>②點數說明：點數等同現金<span class="s2">(</span><strong>折抵比例</strong><span class="s2"><strong>1:1</strong>)</span>無使用期限，可用於折抵熱血市集平台任何場次報名費之使用 ，此為帳號綁定，不得轉讓、兌換現金、亦不得做償付債務及擔保之用，如有未盡事宜，主辦方保有調整及最終解釋之權利。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s2"><strong>&nbsp;</strong></span><span class="s3"><strong>｜交通資訊｜</strong></span></p>
+<p class="p4"><span class="s7"><span class="Apple-converted-space">&nbsp;</span></span><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p4"><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p6"><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p2"><span class="s3"><strong>｜報名流程｜</strong></span></p>
+<p class="p1">① 於此頁右側選取欲報名之日期、攤位類別及加購選項，確認無誤即可送出，報名成功後會收到<span class="s2">E-mail</span>確認信。</p>
+<p class="p1">② 等待神社小市集團隊審核及公告錄取名單。<span class="s2"><strong>(</strong></span><strong>請一定要加我們</strong><span class="s2"><strong>line</strong></span><strong>官方</strong><span class="s2"><strong>@</strong></span><strong>（</strong><span class="s2"><strong>ID</strong></span><strong>：</strong><span class="s2"><strong>@showa.13</strong></span><strong>），發佈錄取通知時會有公告唷！</strong><span class="s2"><strong>)</strong></span></p>
+<p class="p2"><span class="s3"><strong>③</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>錄取者會收到</strong></span><span class="s2"><strong>E-mail</strong></span><span class="s3"><strong>的繳款通知，未通過恕不另行通知。（建議登入網站查看報名資料狀態，切勿依賴</strong></span><span class="s2"><strong>E-mail</strong></span><span class="s3"><strong>，依官網顯示為準。）</strong></span></p>
+<p class="p2"><span class="s3">④</span> <span class="s3">於規定時間內進行匯款，逾期視同放棄錄取資格，<strong>請以報名頁面上繳費期限為準，勿看領取之匯款帳號上的繳費期限，若超過繳費期限照樣進行繳款，匯款金額將扣除</strong></span><span class="s2"><strong>30%</strong></span><span class="s3"><strong>（作為退費處理費</strong></span><span class="s2"><strong>)</strong></span><span class="s3"><strong>再做退回。</strong></span></p>
+<p class="p1">⑤ 若有任何疑問歡迎使用官方<span class="s2">LINE@ </span>（<span class="s2">ID</span>：<span class="s2">@showa.13</span>）聯絡我們哦！</p>
+<p class="p1">⑥ 設攤位置由團隊於後台系統安排，至「熱血市集」「會員頁面&rarr;報名資料」查看，關於攤位位置，請在活動的前一日<span class="s2">20:00</span>後至官網，再次確認當日的攤位位置<span class="s2"> !</span></p>
+<p class="p1"><span class="s2">(</span>若非不可抗力之因素，一概不提供換位，請同意後再報名。<span class="s2">)</span></p>
+<p class="p1">⑦ 昭告天下你要來神社小市集<span class="s2">!</span></p>
+<p class="p2"><span class="s2"><strong>※</strong></span><span class="s3"><strong>請務必詳閱，並接受上述各點流程，再進行報名</strong></span><span class="s2"><strong>!!</strong></span></p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜點數使用須知｜</strong></span></p>
+<p class="p1"><span class="s2">1.&nbsp;</span>點數可用於折抵熱血市集平台任何場次報名費之使用<span class="s2"> (</span>折抵比例<span class="s2">1:1)</span>。</p>
+<p class="p1"><span class="s2">2. </span>點數餘額如高於所報名場次之費用，可全數折抵攤位費<span class="s2"> (</span>無開立發票<span class="s2">)</span>。</p>
+<p class="p1"><span class="s2">3. </span>點數餘額如低於所報名場次之費用，需補差額<span class="s2"> (</span>發票開立為差額之金額）。</p>
+<p class="p1"><span class="s2">4. </span>使用點數折抵場次費用時，需於繳費期限前完成繳費<span class="s2"> (</span>除點數足夠無差額者<span class="s2">)</span></p>
+<p class="p1"><span class="s2">5. </span>續第<span class="s2">4</span>點，如繳費逾期或未完成繳費者，恕不退還已使用於該場報名折抵之點數。</p>
+<p class="p1"><span class="s2">6. </span>點數為帳號綁定，不得轉讓、兌換現金、亦不得做償付債務及擔保之用。</p>
+<p class="p1"><span class="s2">7. </span>點數無使用期限。</p>
+<p class="p1"><span class="s2">8. </span>如有未盡事宜，熱血市集保有調整及最終解釋之權利。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜注意事項｜</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>市集為落實防疫措施，請攤主活動全程盡量配戴口罩，除有飲食需求，盡量避免拿下口罩<span class="s2">!</span></p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3">品牌須配合報到與簽退之時間，<strong>不得提早設攤或自行早退，報到後請勿擅自更換位置</strong>。</span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>超過報到時間<span class="s2">30</span>分鐘後，主辦若未收到品牌未報到通知，主辦有權視為缺席不予保留<span class="s2">/</span>退款及配合現場調動。</p>
+<p class="p1"><span class="s2">-&nbsp;</span>攤位復原及器材歸還，經由主辦方確認無誤後即可撤離。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>嚴禁販售：批貨商品、侵權疑慮品、宣稱療效商品及仿冒品，若於設攤期間經主辦方查證，將直接取消日後資格並且不退費。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>因應防疫措施，食品<span class="s2">/</span>飲品類包裝禁止裸露販售須以蛋糕櫃 、加蓋等不裸露桌面的形式販售，且不得主動試吃試飲。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>請勿自行增添申請之外商品，活動當天經主辦方發現將請您現場撤除，嚴重將直接請離現場。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>營業人參加市集活動，進駐活動區域設置臨時性攤位以銷售貨物或勞務，因該地點與原登記營業地址不同，攤位之銷售額應併同原有門市銷售額，向其登記之主管稽徵機關辦理申報納稅。</p>
+<p class="p1"><span class="s2">-&nbsp;</span>如營業人係使用統一發票，則應攜带統一發票至臨時擺攤地點，於銷售貸物或勞務時開立統一發票予消費者，並應先行注意當期統一發票購買數量 ，避免活動期 間數量不足使用，發生漏開統一發票違章情事。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>嚴重違反市集規範者、屢次於錄取後取消報名者、不尊重主辦方，以上屢勸不聽者，將影響其退費及日後錄取資格權益，請務必遵守流程規範。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>於活動期間引發糾紛或爭議事件影響者，主辦方將採取法律行動。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>本場域全面禁菸（含電子煙）、嚼食檳榔，違者將罰新台幣</strong></span><span class="s2"><strong>20,000</strong></span><span class="s3"><strong>元。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>報名即授權第三次創業及協辦單位所擁有之網路平台公開播放及傳送與活動相關之平面或影音內容，包括但不限於現場照片、攝影、海報等，並應擔保無不法侵害他人權利或著作權之情事。</p>
+<ul>
+<li><span class="s3"><strong><img title="1662202266_iY3fa.jpg" src="../../showEditerImg?img=img_67b6fcee07f7d8.09551982_1662202266_iY3fa.jpg" alt="" width="559" height="373"></strong></span></li>
+<li><span class="s3"><strong>如有未盡事宜，第三次創業股份有限公司保有最終解釋權。</strong></span></li>
+</ul>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T11:09:51.000000Z
+            [updated_at] => 2025-02-24T09:03:44.000000Z
+            [deleted_at] => 2025-02-24 17:03:40
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => Iphone 15pro
+                        )
+
+                    [5] => Array
+                        (
+                            [lang] => 6
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 169
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 170
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 171
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 172
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 173
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 174
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 175
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 11
+                                    [is_life] => 1
+                                    [created_at] => 2023-10-23T15:17:00.000000Z
+                                    [updated_at] => 2023-10-23T15:17:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 512G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+            [4] => Array
+                (
+                    [id] => 37
+                    [name] => Iphone 15pro
+                    [lang_id] => 5
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 43
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-28 17:25:55
+)
+
+========END========
+2025-04-28 17:26:19
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 1
+            [category_id] => 1
+            [category_detail_id] => -99
+            [category_detail_info_id] => -99
+            [product_no] => shop01
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 2
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["aaa", "sss", "www"]
+            [image] => [{"main": 1, "image": "products/shop01/shop01_1700017819_3.png"}, {"main": 0, "image": "products/shop01/shop01_1700017819_4.png"}]
+            [contents] => <p class="p1"><span class="s1"><strong>☀</strong></span><span class="s2"><strong>&nbsp;</strong></span><strong>神社小市集</strong><span class="s2"><strong>&nbsp;</strong></span><strong>報名始める</strong><span class="s2"><strong>&nbsp;</strong></span><span class="s1"><strong>☀</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p2"><span class="s3"><strong>｜開放報名｜</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p3">11 / 01</p>
+<p class="p2"><span class="s3"><strong>｜報名截止｜</strong></span></p>
+<p class="p3">11&nbsp;/ 11&nbsp; 12:00</p>
+<p class="p2"><span class="s3"><strong>｜錄取通知｜</strong></span><span class="s2"><strong>&nbsp;&nbsp;</strong></span></p>
+<p class="p3">11 / 11&nbsp; <span class="s3">晚間</span></p>
+<p class="p2"><span class="s3"><strong>｜匯款截止｜</strong></span></p>
+<p class="p3">11 / 15&nbsp;&nbsp;<span class="s3"><strong>請於</strong></span><strong> 11/15&nbsp; &nbsp;23</strong><span class="s3"><strong>：</strong></span><strong>59 </strong><span class="s3"><strong>前繳費完畢！</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>不開放現場<span class="s2">&amp;</span>臨時報名。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>若有候補機會將會增開報名，請留意官方<span class="s2">line</span>相關資訊。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜市集時間｜</strong></span></p>
+<p class="p3"><span class="s4"><strong>◆</strong></span><strong>&nbsp;12/31</strong><span class="s3"><strong>晚場</strong></span></p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">報到｜</span>18:30-19:00</p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">設攤｜</span>19:00-01:00</p>
+<p class="p3">&nbsp; &nbsp;<span class="s3">簽退｜</span>01:00-01:30</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜報名費用｜</strong></span></p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s3"><strong>攤位費用</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<span class="s3"><strong>一般攤位</strong>｜</span><strong>1500</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>天</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<span class="s3"><strong>三輪攤位</strong>｜</span><strong>1600</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>天</strong></span></p>
+<p class="p1"><span class="s2">( </span>三輪攤位僅提供椅子<span class="s2">2</span>張、陽傘<span class="s2">1</span>支，攤座或餐車長度需在<span class="s2">180cm</span>內，不接受胖卡及大型特殊造型餐車，並請於報名時主動提供攤位大小相關資訊。<span class="s2">)</span></p>
+<p class="p4">&nbsp;</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><span class="s2"><strong>&nbsp;</strong></span><strong>電力租借（須審核，電壓</strong><span class="s2"><strong>110V</strong></span><strong>，請自備</strong><span class="s2"><strong>10M</strong></span><strong>延長線）</strong></p>
+<p class="p3">&nbsp;&nbsp;<strong>1000</strong><span class="s3"><strong>瓦以下</strong>｜</span><strong>100</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>日。</strong></span></p>
+<p class="p3">&nbsp;&nbsp;<strong>1001</strong><span class="s3"><strong>瓦</strong></span><strong>-1500</strong><span class="s3"><strong>瓦</strong>｜</span><strong>150</strong><span class="s3"><strong>元</strong></span><strong>/</strong><span class="s3"><strong>日。</strong></span></p>
+<p class="p1">市集可使用 『 靜音發電機 』，如有使用需求，請於申請時留言告知並提供照片供參，未經核可不得裝設；發電機會集中放置固定地點，請自備<span class="s2">10-20M</span>延長線，敬請配合。</p>
+<p class="p1"><span class="s2">※ </span>發電機發出之聲音不得超過噪音管制標準第八條第一項規定，如聲響過大將影響日後報名權益<span class="s2">!</span></p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜現場設備｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span><span class="s2">&nbsp;</span><strong>每個攤位提供桌子</strong><span class="s2"><strong>1</strong></span><strong>張、椅子</strong><span class="s2"><strong>2</strong></span><strong>張、陽傘</strong><span class="s2"><strong>1</strong></span><strong>支。</strong></p>
+<p class="p3">&nbsp; &nbsp; &nbsp; &nbsp;<span class="s3">提供的桌子：</span>152&nbsp;&times; 62&nbsp;&times; 74&nbsp;cm</p>
+<p class="p3">&nbsp; &nbsp; &nbsp; &nbsp;<span class="s3">提供的陽傘：直徑</span>200 cm <span class="s3">頂高</span>300 cm</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp;</span>為營造神社整體視覺，只能使用神社小市集的陽傘哦！</p>
+<p class="p2"><span class="s4">◆</span><span class="s2">&nbsp;</span><span class="s3"><strong>提供方式｜</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>服務台報到時需自助領取，簽退時清點繳回。</strong></span><span class="s2"><strong>&nbsp;</strong></span></p>
+<p class="p1"><strong>週日｜</strong><span class="s2"><strong> </strong></span><strong>至報到處搬傘桌椅、週一｜撤傘桌椅至報到處。</strong><span class="s2"><strong>&nbsp; </strong></span><strong>如需沙包可自行領取，使用完畢請自行搬回。</strong></p>
+<p class="p4"><strong><span class="Apple-converted-space">&nbsp;</span></strong></p>
+<p class="p2"><span class="s3"><strong>｜評選機制｜</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp;</span>神社小市集想邀<span class="s2">--</span>用充滿溫度的手創小物及彷如春日來臨般多采多姿的各式品項，小食、首飾、小物、文創品、手作器皿、自創品牌或植栽花藝等，讓神社的庭園百花齊放、熱鬧歡騰。</p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>審核依據</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>品牌理念<span class="s2">-</span>商品獨特性、構想原創性、佈置完整性、設計風格、陳列美感。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>商品品質<span class="s2">-</span>符合商品相關法規標準。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>社群經營<span class="s2">-</span>品牌完整度、社群互動性。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; &nbsp; &nbsp; </span>友善態度<span class="s2">-</span>遵從市集公約、尊重工作人員且配合現場執行。</p>
+<p class="p2"><span class="s4"><strong>◆</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>注意事項</strong></span></p>
+<p class="p2"><span class="s2"><strong>&nbsp; </strong></span><span class="s3"><strong>以下內容請自行評估後再進行報名申請，感謝您的配合</strong></span><span class="s2"><strong>!!</strong></span></p>
+<ul class="ul1">
+<li class="li5"><span class="s5"><strong>桃園神社文化園區內目前有進駐店家</strong></span><span class="s6"><strong> - </strong></span><span class="s5"><strong>井上豆花、</strong></span><span class="s6"><strong>No Worries Cafe </strong></span><span class="s5"><strong>、花筏亭。</strong></span></li>
+<li class="li5"><span class="s5"><strong>依照文化資產保存法，本場域不得點燃任何明火設備及商品</strong></span><span class="s6"><strong>&nbsp;(ex:</strong></span><span class="s5"><strong>噴槍、瓦斯、卡式瓦斯爐、蚊香、線香、蠟燭、打火機等</strong></span><span class="s6"><strong>)</strong></span><span class="s5"><strong>。</strong></span></li>
+<li class="li5"><span class="s5"><strong>因場域空間限制不提供『</strong></span><span class="s6"><strong> </strong></span><span class="s5"><strong>寄物服務</strong></span><span class="s6"><strong> </strong></span><span class="s5"><strong>』。</strong></span></li>
+</ul>
+<p class="p2"><span class="s3"><strong>依照各場次報名情形進行篩選，執行單位秉持公平公正，以發揮市集活動效益最大為原則進行審核，執行單位保留修改、終止、變更活動內容細節之權利。</strong></span></p>
+<p class="p2"><span class="s3"><strong>以上皆為審核依據，報名不代表入選，品牌招募方向以自行設計開發製作之作品為主；若同場次有相似質性與設計之作品，將會酌量取捨；由於品牌挑選方式相對主觀，較無法一一說明原由，如未入選主辦方不會告知未入選的原因且不另行通知。</strong></span></p>
+<p class="p4">&nbsp;</p>
+<p class="p4"><strong><span class="Apple-converted-space">&nbsp;</span></strong></p>
+<p class="p2"><span class="s3"><strong>｜請假機制｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span> 品牌若無法參加市集活動，請務必盡早告知；<strong>攤位嚴禁私下轉讓、併</strong><span class="s2"><strong>/</strong></span><strong>合攤</strong>。</p>
+<p class="p1"><span class="s4">◆</span> 為維護市集品質，無故未到次數多寡將列為往後錄取審核依據。</p>
+<p class="p1"><span class="s4">◆</span> 除天氣因素（由主辦單位評估）外，早退需提前告知主辦單位，勿擅自撤離。</p>
+<p class="p2"><span class="s4">◆</span><span class="s2">&nbsp;</span><span class="s3"><strong>請假方法</strong></span></p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>凡請假退費皆需扣除</strong></span><span class="s2"><strong> 30 %</strong></span><span class="s3"><strong>手續費，加購電</strong></span><span class="s2"><strong>/</strong></span><span class="s3"><strong>傘</strong></span><span class="s2"><strong>/</strong></span><span class="s3"><strong>桌等費用全退，退款時依不同銀行可能產生之銀行手續費，也將直接內扣。</strong></span></p>
+<p class="p1"><span class="s2">- </span>品牌請假請至<span class="s2"><strong>LINE@(@showa.13)</strong></span><strong>通知主辦方並於熱血市集官網「官網&rarr;登入會員頁面&rarr;請假申請」填寫請假申請</strong>，不接受其他方式請假。</p>
+<p class="p1"><span class="s2">&nbsp;- </span>品牌接獲錄取通知後並完成匯款後，如因個人因素需取消設攤，請於<strong>活動</strong><span class="s2"><strong>7</strong></span><strong>天前（請假日</strong><span class="s2"><strong>-</strong></span><strong>申請日</strong><span class="s2"><strong> &ge;&nbsp;7</strong></span><strong>）</strong>向主辦單位申請。</p>
+<p class="p1"><span class="s2">&nbsp;- </span>品牌接獲錄取通知後並完成匯款後，<strong>於活動</strong><span class="s2"><strong>7</strong></span><strong>天內提出請假申請</strong>，因現場已協助位置保留，故不退費也不遞延，<strong>如因特殊健康狀況或不可抗力因素，可至官方</strong><span class="s2"><strong>LINE@</strong></span><strong>訊息告知，由主辦評估後會以退點數的方式退至該品牌帳號，點數等同現金</strong><span class="s2"><strong>(</strong></span><strong>折抵比例</strong><span class="s2"><strong>1:1)</strong></span><strong>，可於後續報名場次使用。</strong></p>
+<p class="p2"><span class="s2">-&nbsp;&nbsp;</span><span class="s3"><strong>活動當日臨時請假或無故不到者，費用不得遞延或退費。</strong></span></p>
+<p class="p2"><span class="s2">-&nbsp; </span><span class="s3">為維持公平性，<strong>本市集無延期機制，請假無法直接更改報名天數哦！</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp; </span>為維護市集品質，請假次數多寡將列為往後錄取審核依據。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜雨天備案｜</strong></span></p>
+<p class="p1"><span class="s4">◆</span> 若貴品牌之商品較為貴重無法碰水，<strong>也覺得當周會下雨選擇放棄擺攤，請於活動</strong><span class="s2"><strong>7</strong></span><strong>天前（請假日</strong><span class="s2"><strong>-</strong></span><strong>申請日</strong><span class="s2"><strong> &ge;&nbsp;7</strong></span><strong>）</strong><span class="s2"><strong>23:59</strong></span><strong>前進行請假申請，需扣除</strong><span class="s2"><strong> 30 %</strong></span><strong>手續費，加購電</strong><span class="s2"><strong>/</strong></span><strong>傘</strong><span class="s2"><strong>/</strong></span><strong>桌等費用全退，退款時依不同銀行可能產生之銀行手續費，也將直接內扣。</strong></p>
+<p class="p1"><span class="s4">◆</span> 如當天天氣預報顯示有陣雨機會，<strong>請貴品牌提前準備簡易防雨設備，主辦單位則協助提供傘座</strong>，共同保護貴品牌商品。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜取消辦法｜</strong></span></p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動前兩日不可抗力之因素</strong><span class="s2"><strong>/</strong></span><strong>退還場次費用</strong><span class="s2"><strong> 100 %</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; </span>①若因不可抗力之因素（天災、疫情、戰爭等<span class="s2">)</span>，政府下令終止本集會活動，我方將取消活動。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp; </span>②依照機關「中央氣象局<span class="s2">&mdash;</span>中度颱風、豪大雨特報<span class="s2">&mdash;</span>活動地點所處縣市」滿足條件「中度颱風、豪大雨特報」達停班停課標準，我方將取消活動。</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動當日遇雨取消</strong><span class="s2"><strong>/</strong></span><strong>遞延場次不退費</strong><span class="s2"><strong>&nbsp;&nbsp;</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>活動因應當日雨勢，如取消將於當日上午<span class="s2"> 09:30</span>前於<span class="s2">LINE</span>官方公告，該場次攤主可延遞場次報名， 後續欲報名場次請最少於<span class="s2">3</span>天前告知官方<span class="s2">LINE@</span>訊息告知。</p>
+<p class="p1"><span class="s4"><strong>◆</strong></span><strong>活動辦理中遇雨</strong><span class="s2"><strong>/</strong></span><strong>退還場次點數</strong><span class="s2"><strong> 50 %&nbsp;</strong></span></p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>①當天<span class="s2">4</span>小時前雨勢過大，依照機關「中央氣象局<span class="s2">&mdash;</span>鄉鎮預報<span class="s2">&mdash;</span>活動地點所處鄉鎮<span class="s2">&mdash;</span>逐三小時預報」，滿足條件「活動日<span class="s2"> 11</span>：<span class="s2">00 &mdash; 18</span>：<span class="s2">00 </span>之平均降雨機率大於<span class="s2"> 80% </span>」。</p>
+<p class="p1"><span class="s2">&nbsp; &nbsp;</span>②點數說明：點數等同現金<span class="s2">(</span><strong>折抵比例</strong><span class="s2"><strong>1:1</strong>)</span>無使用期限，可用於折抵熱血市集平台任何場次報名費之使用 ，此為帳號綁定，不得轉讓、兌換現金、亦不得做償付債務及擔保之用，如有未盡事宜，主辦方保有調整及最終解釋之權利。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s2"><strong>&nbsp;</strong></span><span class="s3"><strong>｜交通資訊｜</strong></span></p>
+<p class="p4"><span class="s7"><span class="Apple-converted-space">&nbsp;</span></span><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p4"><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p6"><span class="Apple-converted-space">&nbsp;</span></p>
+<p class="p2"><span class="s3"><strong>｜報名流程｜</strong></span></p>
+<p class="p1">① 於此頁右側選取欲報名之日期、攤位類別及加購選項，確認無誤即可送出，報名成功後會收到<span class="s2">E-mail</span>確認信。</p>
+<p class="p1">② 等待神社小市集團隊審核及公告錄取名單。<span class="s2"><strong>(</strong></span><strong>請一定要加我們</strong><span class="s2"><strong>line</strong></span><strong>官方</strong><span class="s2"><strong>@</strong></span><strong>（</strong><span class="s2"><strong>ID</strong></span><strong>：</strong><span class="s2"><strong>@showa.13</strong></span><strong>），發佈錄取通知時會有公告唷！</strong><span class="s2"><strong>)</strong></span></p>
+<p class="p2"><span class="s3"><strong>③</strong></span><span class="s2"><strong> </strong></span><span class="s3"><strong>錄取者會收到</strong></span><span class="s2"><strong>E-mail</strong></span><span class="s3"><strong>的繳款通知，未通過恕不另行通知。（建議登入網站查看報名資料狀態，切勿依賴</strong></span><span class="s2"><strong>E-mail</strong></span><span class="s3"><strong>，依官網顯示為準。）</strong></span></p>
+<p class="p2"><span class="s3">④</span> <span class="s3">於規定時間內進行匯款，逾期視同放棄錄取資格，<strong>請以報名頁面上繳費期限為準，勿看領取之匯款帳號上的繳費期限，若超過繳費期限照樣進行繳款，匯款金額將扣除</strong></span><span class="s2"><strong>30%</strong></span><span class="s3"><strong>（作為退費處理費</strong></span><span class="s2"><strong>)</strong></span><span class="s3"><strong>再做退回。</strong></span></p>
+<p class="p1">⑤ 若有任何疑問歡迎使用官方<span class="s2">LINE@ </span>（<span class="s2">ID</span>：<span class="s2">@showa.13</span>）聯絡我們哦！</p>
+<p class="p1">⑥ 設攤位置由團隊於後台系統安排，至「熱血市集」「會員頁面&rarr;報名資料」查看，關於攤位位置，請在活動的前一日<span class="s2">20:00</span>後至官網，再次確認當日的攤位位置<span class="s2"> !</span></p>
+<p class="p1"><span class="s2">(</span>若非不可抗力之因素，一概不提供換位，請同意後再報名。<span class="s2">)</span></p>
+<p class="p1">⑦ 昭告天下你要來神社小市集<span class="s2">!</span></p>
+<p class="p2"><span class="s2"><strong>※</strong></span><span class="s3"><strong>請務必詳閱，並接受上述各點流程，再進行報名</strong></span><span class="s2"><strong>!!</strong></span></p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜點數使用須知｜</strong></span></p>
+<p class="p1"><span class="s2">1.&nbsp;</span>點數可用於折抵熱血市集平台任何場次報名費之使用<span class="s2"> (</span>折抵比例<span class="s2">1:1)</span>。</p>
+<p class="p1"><span class="s2">2. </span>點數餘額如高於所報名場次之費用，可全數折抵攤位費<span class="s2"> (</span>無開立發票<span class="s2">)</span>。</p>
+<p class="p1"><span class="s2">3. </span>點數餘額如低於所報名場次之費用，需補差額<span class="s2"> (</span>發票開立為差額之金額）。</p>
+<p class="p1"><span class="s2">4. </span>使用點數折抵場次費用時，需於繳費期限前完成繳費<span class="s2"> (</span>除點數足夠無差額者<span class="s2">)</span></p>
+<p class="p1"><span class="s2">5. </span>續第<span class="s2">4</span>點，如繳費逾期或未完成繳費者，恕不退還已使用於該場報名折抵之點數。</p>
+<p class="p1"><span class="s2">6. </span>點數為帳號綁定，不得轉讓、兌換現金、亦不得做償付債務及擔保之用。</p>
+<p class="p1"><span class="s2">7. </span>點數無使用期限。</p>
+<p class="p1"><span class="s2">8. </span>如有未盡事宜，熱血市集保有調整及最終解釋之權利。</p>
+<p class="p4">&nbsp;</p>
+<p class="p2"><span class="s3"><strong>｜注意事項｜</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>市集為落實防疫措施，請攤主活動全程盡量配戴口罩，除有飲食需求，盡量避免拿下口罩<span class="s2">!</span></p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3">品牌須配合報到與簽退之時間，<strong>不得提早設攤或自行早退，報到後請勿擅自更換位置</strong>。</span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>超過報到時間<span class="s2">30</span>分鐘後，主辦若未收到品牌未報到通知，主辦有權視為缺席不予保留<span class="s2">/</span>退款及配合現場調動。</p>
+<p class="p1"><span class="s2">-&nbsp;</span>攤位復原及器材歸還，經由主辦方確認無誤後即可撤離。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>嚴禁販售：批貨商品、侵權疑慮品、宣稱療效商品及仿冒品，若於設攤期間經主辦方查證，將直接取消日後資格並且不退費。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>因應防疫措施，食品<span class="s2">/</span>飲品類包裝禁止裸露販售須以蛋糕櫃 、加蓋等不裸露桌面的形式販售，且不得主動試吃試飲。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>請勿自行增添申請之外商品，活動當天經主辦方發現將請您現場撤除，嚴重將直接請離現場。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>營業人參加市集活動，進駐活動區域設置臨時性攤位以銷售貨物或勞務，因該地點與原登記營業地址不同，攤位之銷售額應併同原有門市銷售額，向其登記之主管稽徵機關辦理申報納稅。</p>
+<p class="p1"><span class="s2">-&nbsp;</span>如營業人係使用統一發票，則應攜带統一發票至臨時擺攤地點，於銷售貸物或勞務時開立統一發票予消費者，並應先行注意當期統一發票購買數量 ，避免活動期 間數量不足使用，發生漏開統一發票違章情事。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>嚴重違反市集規範者、屢次於錄取後取消報名者、不尊重主辦方，以上屢勸不聽者，將影響其退費及日後錄取資格權益，請務必遵守流程規範。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>於活動期間引發糾紛或爭議事件影響者，主辦方將採取法律行動。</p>
+<p class="p2"><span class="s2">-&nbsp;</span><span class="s3"><strong>本場域全面禁菸（含電子煙）、嚼食檳榔，違者將罰新台幣</strong></span><span class="s2"><strong>20,000</strong></span><span class="s3"><strong>元。</strong></span></p>
+<p class="p1"><span class="s2">-&nbsp;</span>報名即授權第三次創業及協辦單位所擁有之網路平台公開播放及傳送與活動相關之平面或影音內容，包括但不限於現場照片、攝影、海報等，並應擔保無不法侵害他人權利或著作權之情事。</p>
+<ul>
+<li><span class="s3"><strong><img title="1662202266_iY3fa.jpg" src="../../showEditerImg?img=img_67b6fcee07f7d8.09551982_1662202266_iY3fa.jpg" alt="" width="559" height="373"></strong></span></li>
+<li><span class="s3"><strong>如有未盡事宜，第三次創業股份有限公司保有最終解釋權。</strong></span></li>
+</ul>
+            [shoppingGuidelines] => <h2><strong>購物須知</strong></h2>
+<ul>
+<li>訂單總計金額滿&nbsp;<strong>NT$1200元</strong>&nbsp;以上免運費（不包含海外地區）</li>
+</ul>
+<ul>
+<li>國內超商 &ndash; 取貨65元、郵寄65元</li>
+</ul>
+<ul>
+<li>海外賣場 &ndash; 採累計秤重的方式計算，並不適用國內滿1200元免運活動</li>
+</ul>
+<p>&nbsp;</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T11:09:51.000000Z
+            [updated_at] => 2025-04-28T09:25:55.000000Z
+            [deleted_at] => 2025-04-28 17:25:55
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 293
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [1] => Array
+                (
+                    [id] => 294
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [2] => Array
+                (
+                    [id] => 295
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [3] => Array
+                (
+                    [id] => 296
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [4] => Array
+                (
+                    [id] => 297
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [5] => Array
+                (
+                    [id] => 298
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [6] => Array
+                (
+                    [id] => 299
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [7] => Array
+                (
+                    [id] => 300
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [8] => Array
+                (
+                    [id] => 301
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [9] => Array
+                (
+                    [id] => 302
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [10] => Array
+                (
+                    [id] => 303
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [11] => Array
+                (
+                    [id] => 304
+                    [difference] => 0
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 43
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-28 17:26:19
+)
+
+========END========

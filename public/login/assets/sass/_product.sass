@@ -1,0 +1,103 @@
+.product
+  &-lists
+  &-list
+    &__img
+      width: 300px
+      height: 300px
+      display: flex
+      align-items: center
+      img
+        max-height: 100%
+        max-width: 100%
+    &__title
+      color: $main
+      font-weight: 600
+      font-size: 25px
+    &__btn
+      border: none
+      color: white
+      background: $main
+      width: 130px
+      padding: 5px 0px
+      display: block
+      margin: auto
+      transition: .3s
+      &:hover
+        opacity: .7
+        color: white
+  &-info
+    &__title
+      font-size: 35px
+      font-weight: 600
+      color: $main
+    &__label
+      font-size: 20px
+      font-weight: 600
+      color: $main
+  .color-options
+    input[type='radio']
+      transform: scale(1.2)
+      margin: 5px 0px
+  .color-option
+    color: black
+  .color-option.active
+    background: white
+    color: black
+  &-images
+  &-image
+    height: 400px
+    width: 400px
+    overflow: hidden
+    margin: auto
+    img
+      position: relative
+      top: 50%
+      left: 50%
+      transform: translate(-50%,-50%)
+      max-height: 100%
+      max-width: 100%
+    // min-height: 500px
+    // text-align: center
+
+@media screen and ( max-width: 1200px )
+  .product
+    &-list
+      &__img
+        height: 300px
+        width: 300px
+@media screen and ( max-width: 992px )
+  .product
+    &-image
+      height: 300px
+      width: 300px
+    &-list
+      &__img
+        height: 180px
+        width: 180px
+
+@media screen and ( max-width: 768px )
+  .product
+    &-image
+      height: 250px
+      width: 250px
+    &-list
+      &__img
+        height: 170px
+        width: 170px
+
+
+
+input[type='radio']
+  appearance: none
+  padding: 0
+  width: 20px
+  height: 20px
+  border: 1px solid black
+  border-radius: 50%
+  cursor: pointer
+  transition: 0.5s
+  &:checked
+    background: radial-gradient(ellipse at center,
+    #000000 0%, #000000 50%,
+    #ffffff 50%, #ffffff 100%)
+    border-color: black

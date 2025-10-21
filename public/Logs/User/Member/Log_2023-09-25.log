@@ -1,0 +1,425 @@
+2023-09-25 10:28:10
+Array
+(
+    [function] => setForget
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [password] => YVWGKR5T
+                    [passwd_hash] => $2y$10$fkLbSAeSRV7qP/4Nko0dpe1/TassQxZtoxou6nJPK5Ymm8D5vsKz2
+                )
+
+        )
+
+    [datetime] => 2023-09-25 10:28:10
+)
+
+========END========
+2023-09-25 10:29:57
+Array
+(
+    [function] => setForget
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [password] => VFCKY37T
+                    [passwd_hash] => $2y$10$NCU0L6Wqv11rO87vQgVxquAE3HeBks8XEsjJm0tnzZcNInCDWF/sG
+                )
+
+        )
+
+    [datetime] => 2023-09-25 10:29:57
+)
+
+========END========
+2023-09-25 10:31:42
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$D6pbKyc8cm0/bub6MT.Le.gA0nhWhyWNbh3EFi/6iHkdWucOlQyX.
+                )
+
+        )
+
+    [datetime] => 2023-09-25 10:31:42
+)
+
+========END========
+2023-09-25 18:46:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏e
+                    [birth] => 1995-10-01
+                    [TWID] => N126000000
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:46:10
+)
+
+========END========
+2023-09-25 18:46:49
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏e
+                    [birth] => 1995-10-01
+                    [TWID] => N126000000
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:46:49
+)
+
+========END========
+2023-09-25 18:47:00
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏e
+                    [birth] => 1995-10-01
+                    [TWID] => N126000000
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:47:00
+)
+
+========END========
+2023-09-25 18:47:08
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-01
+                    [TWID] => N126000000
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:47:08
+)
+
+========END========
+2023-09-25 18:47:14
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-01
+                    [TWID] => N126000001
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:47:14
+)
+
+========END========
+2023-09-25 18:47:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:47:21
+)
+
+========END========
+2023-09-25 18:47:27
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0975673907
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:47:27
+)
+
+========END========
+2023-09-25 18:48:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0975673907
+                    [phone_verified] => 1
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:48:15
+)
+
+========END========
+2023-09-25 18:50:01
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:50:01
+)
+
+========END========
+2023-09-25 18:54:01
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:54:01
+)
+
+========END========
+2023-09-25 18:54:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0900000000
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:54:35
+)
+
+========END========
+2023-09-25 18:57:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 18:57:11
+)
+
+========END========
+2023-09-25 19:00:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 19:00:15
+)
+
+========END========
+2023-09-25 19:00:38
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 19:00:38
+)
+
+========END========
+2023-09-25 19:00:53
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042780
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 19:00:53
+)
+
+========END========
+2023-09-25 19:03:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏eeeeeee
+                    [birth] => 1995-10-02
+                    [TWID] => N126000001
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 19:03:10
+)
+
+========END========

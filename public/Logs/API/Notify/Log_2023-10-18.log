@@ -1,0 +1,77 @@
+2023-10-18 14:13:59
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 34
+            [ecpay_info] => {"Barcode1":"1210216V1","Barcode2":"2176329436275043","Barcode3":"1021BX000008590","ExpireDate":"2023\/10\/21 23:59:59","MerchantID":"2000132","MerchantTradeNo":"BMX230926VPSNzZg5001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"8590","TradeDate":"2023\/10\/18 14:13:58","TradeNo":"2310181413514350","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"1A8B61C129D8D70D064B70D515073475079BA7ECB7882A9036170C3CB833A590"}
+        )
+
+    [datetime] => 2023-10-18 14:13:59
+)
+
+========END========
+2023-10-18 14:14:01
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 34
+            [ecpay_info] => {"Barcode1":"1210216V1","Barcode2":"2176329436275043","Barcode3":"1021BX000008590","ExpireDate":"2023\/10\/21 23:59:59","MerchantID":"2000132","MerchantTradeNo":"BMX230926VPSNzZg5001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"8590","TradeDate":"2023\/10\/18 14:13:58","TradeNo":"2310181413514350","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"1A8B61C129D8D70D064B70D515073475079BA7ECB7882A9036170C3CB833A590"}
+        )
+
+    [datetime] => 2023-10-18 14:14:01
+)
+
+========END========
+2023-10-18 16:02:21
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 112
+            [ecpay_info] => {"Barcode1":"1210216V1","Barcode2":"2176329483210791","Barcode3":"102186000001841","ExpireDate":"2023\/10\/21 23:59:59","MerchantID":"2000132","MerchantTradeNo":"KDE231018RXCTy0Gj001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1841","TradeDate":"2023\/10\/18 16:02:20","TradeNo":"2310181602135385","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"BB4314E246B247FC35B73EF34F4710202690B7557EDE14AA55E3E2D026AD148F"}
+        )
+
+    [datetime] => 2023-10-18 16:02:21
+)
+
+========END========
+2023-10-18 16:02:23
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 112
+            [ecpay_info] => {"Barcode1":"1210216V1","Barcode2":"2176329483210791","Barcode3":"102186000001841","ExpireDate":"2023\/10\/21 23:59:59","MerchantID":"2000132","MerchantTradeNo":"KDE231018RXCTy0Gj001","PaymentNo":null,"PaymentType":"BARCODE_BARCODE","RtnCode":"10100073","RtnMsg":"Get CVS Code Succeeded.","TradeAmt":"1841","TradeDate":"2023\/10\/18 16:02:20","TradeNo":"2310181602135385","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"BB4314E246B247FC35B73EF34F4710202690B7557EDE14AA55E3E2D026AD148F"}
+        )
+
+    [datetime] => 2023-10-18 16:02:23
+)
+
+========END========
+2023-10-18 16:03:48
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 112
+            [payment_date] => 2023-10-18
+            [payment] => 1841
+            [ecpay_return] => {"PaymentType":"BARCODE_BARCODE","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/10\/18 16:03:47","TradeNo":"2310181602135385","TradeAmt":"1841","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"KDE231018RXCTy0Gj001","CustomField4":null,"CheckMacValue":"708CF5039A8401568075EFF949351DE0F7EC86C20360063DBA1C926CF239BD3A","TradeDate":"2023\/10\/18 16:02:13","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-10-18 16:03:48
+)
+
+========END========

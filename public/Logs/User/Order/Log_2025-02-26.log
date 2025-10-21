@@ -1,0 +1,252 @@
+2025-02-26 14:18:18
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => TNE250226H03
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 43
+            [p_id] => 4
+            [pc_id] => 294
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 256G"},{"lang_id":2,"name":"綠色 + 256G"},{"lang_id":3,"name":"Green + 256G"},{"lang_id":4,"name":"緑 + 256G"},{"lang_id":5,"name":"綠色 + 256G"},{"lang_id":6,"name":"綠色 + 256G"},{"lang_id":7,"name":"綠色 + 256G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 43
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-26 14:18:18
+)
+
+========END========
+2025-02-26 14:18:31
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 34
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 台北市大安區金馬路8段110號45樓之6
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"taxID":null,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"台北市大安區金馬路8段110號45樓之6","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"金馬路8段110號45樓之6"}
+        )
+
+    [datetime] => 2025-02-26 14:18:31
+)
+
+========END========
+2025-02-26 14:39:58
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => QYG250226NMV
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 20000
+            [price_review] => 20000
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 44
+                    [p_id] => 4
+                    [pc_id] => 297
+                    [product_no] => shop01
+                    [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":6},{"name":"Iphone 15pro","lang_id":7}]
+                    [attributeData] => [{"name":"藍色 + 256G","lang_id":1},{"name":"藍色 + 256G","lang_id":2},{"name":"Blue + 256G","lang_id":3},{"name":"青 + 256G","lang_id":4},{"name":"藍色 + 256G","lang_id":5},{"name":"藍色 + 256G","lang_id":6},{"name":"藍色 + 256G","lang_id":7}]
+                    [price] => 2000
+                    [price_review] => 2000
+                    [symbol] => USDT
+                    [num] => 10
+                    [created_at] => 2025-02-26 14:39
+                    [updated_at] => 2025-02-26 14:39
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 44
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-26 14:39:58
+)
+
+========END========
+2025-02-26 14:41:16
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 35
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 基隆市仁愛區金馬路8段110號45樓之6
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"taxID":null,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"基隆市仁愛區金馬路8段110號45樓之6","receiver_county":"基隆市","receiver_district":"仁愛區","receiver_addr":"金馬路8段110號45樓之6"}
+        )
+
+    [datetime] => 2025-02-26 14:41:16
+)
+
+========END========
+2025-02-26 18:11:40
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => XNM250226NRX
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => 1
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 2
+            [fee] => 0.000000
+            [fee_type] => 2
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 5.000000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 45
+            [p_id] => 4
+            [pc_id] => 293
+            [product_no] => shop01
+            [name] => [{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":2},{"name":"Iphone 15pro","lang_id":3},{"name":"Iphone 15pro","lang_id":4},{"name":"Iphone 15pro","lang_id":5},{"name":"Iphone 15pro","lang_id":1},{"name":"Iphone 15pro","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 128G"},{"lang_id":2,"name":"綠色 + 128G"},{"lang_id":3,"name":"Green + 128G"},{"lang_id":4,"name":"緑 + 128G"},{"lang_id":5,"name":"綠色 + 128G"},{"lang_id":6,"name":"綠色 + 128G"},{"lang_id":7,"name":"綠色 + 128G"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 45
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-26 18:11:40
+)
+
+========END========
+2025-02-26 18:12:43
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 36
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 台北市北投區金馬路8段110號45樓之6
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"taxID":null,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"台北市北投區金馬路8段110號45樓之6","receiver_county":"台北市","receiver_district":"北投區","receiver_addr":"金馬路8段110號45樓之6"}
+        )
+
+    [datetime] => 2025-02-26 18:12:43
+)
+
+========END========

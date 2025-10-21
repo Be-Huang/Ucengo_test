@@ -1,0 +1,1 @@
+<script src="{{ asset('fc_coin/app2_tron.js?t=' . time()) }}"></script>

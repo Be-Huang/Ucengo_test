@@ -1,0 +1,204 @@
+2023-10-13 13:40:23
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => fLFTmJngcKNG0XSviXRh4A==
+            [start_time] => 2023-10-13 13:40:22
+            [end_time] => 2023-10-13 13:45:22
+        )
+
+    [code] => 562585
+    [datetime] => 2023-10-13 13:40:23
+)
+
+========END========
+2023-10-13 13:46:28
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => ZDpiBThpMGMkPjv6WmUIPQ==
+            [start_time] => 2023-10-13 13:46:27
+            [end_time] => 2023-10-13 13:51:27
+        )
+
+    [code] => 170630
+    [datetime] => 2023-10-13 13:46:28
+)
+
+========END========
+2023-10-13 13:59:46
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => VZEUqXo1H02NrKhjg+QP7Q==
+            [start_time] => 2023-10-13 13:59:45
+            [end_time] => 2023-10-13 14:04:45
+        )
+
+    [code] => 172704
+    [datetime] => 2023-10-13 13:59:46
+)
+
+========END========
+2023-10-13 14:21:51
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => M5UXnIWPE0p3Y8n/0QOXZg==
+            [start_time] => 2023-10-13 14:21:48
+            [end_time] => 2023-10-13 14:26:48
+        )
+
+    [code] => 733225
+    [datetime] => 2023-10-13 14:21:51
+)
+
+========END========
+2023-10-13 14:22:30
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0900000002
+            [code] => e5UEaYZmLrN9MVxPdb/xYw==
+            [start_time] => 2023-10-13 14:22:29
+            [end_time] => 2023-10-13 14:27:29
+        )
+
+    [code] => 843098
+    [datetime] => 2023-10-13 14:22:30
+)
+
+========END========
+2023-10-13 14:22:51
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0900000001
+            [code] => pJHC/Owg5dLtp4HLxGiOiA==
+            [start_time] => 2023-10-13 14:22:50
+            [end_time] => 2023-10-13 14:27:50
+        )
+
+    [code] => 668579
+    [datetime] => 2023-10-13 14:22:51
+)
+
+========END========
+2023-10-13 14:32:16
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0988888888
+            [code] => Mqu6PVS57wey3IvyOhO3VA==
+            [start_time] => 2023-10-13 14:32:14
+            [end_time] => 2023-10-13 14:37:14
+        )
+
+    [code] => 383406
+    [datetime] => 2023-10-13 14:32:16
+)
+
+========END========
+2023-10-13 14:36:32
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => LTShlrO3IIynJ/TTD308Xw==
+            [start_time] => 2023-10-13 14:36:31
+            [end_time] => 2023-10-13 14:41:31
+        )
+
+    [code] => 370160
+    [datetime] => 2023-10-13 14:36:32
+)
+
+========END========
+2023-10-13 14:37:47
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => lKd1SvJ3jrEUwf85LlsDTw==
+            [start_time] => 2023-10-13 14:37:46
+            [end_time] => 2023-10-13 14:42:46
+        )
+
+    [code] => 251279
+    [datetime] => 2023-10-13 14:37:47
+)
+
+========END========
+2023-10-13 14:59:44
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => HHWc0ko3bV14LlOQlgPAYg==
+            [start_time] => 2023-10-13 14:59:43
+            [end_time] => 2023-10-13 15:04:43
+        )
+
+    [code] => 283401
+    [datetime] => 2023-10-13 14:59:44
+)
+
+========END========
+2023-10-13 15:01:51
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0988888842
+            [code] => kFBgCJwau5diLSm/vBrQmg==
+            [start_time] => 2023-10-13 15:01:50
+            [end_time] => 2023-10-13 15:06:50
+        )
+
+    [code] => 891734
+    [datetime] => 2023-10-13 15:01:51
+)
+
+========END========
+2023-10-13 15:03:10
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => eBjnBXJyEGosMIOs8Fls3Q==
+            [start_time] => 2023-10-13 15:03:09
+            [end_time] => 2023-10-13 15:08:09
+        )
+
+    [code] => 252437
+    [datetime] => 2023-10-13 15:03:10
+)
+
+========END========

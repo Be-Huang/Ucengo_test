@@ -1,0 +1,28 @@
+2025-04-11 18:27:41
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 3
+            [category_id] => 1
+            [product_id] => 4
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [date_start] => 2025-02-01
+            [date_end] => 2025-06-11 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-02-21T09:37:16.000000Z
+            [deleted_at] => 2025-02-21 17:37:16
+        )
+
+    [datetime] => 2025-04-11 18:27:41
+)
+
+========END========

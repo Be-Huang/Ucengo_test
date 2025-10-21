@@ -1,0 +1,128 @@
+2025-01-06 07:48:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [customize_id] => PZC231016X4T
+            [title] => 輪播001
+            [link] => google
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2023-10-16T23:01:02.000000Z
+            [updated_at] => 2025-01-03T08:43:04.000000Z
+            [deleted_at] => 2025-01-03 08:43:04
+            [has_upload] => 0
+        )
+
+    [datetime] => 2025-01-06 07:48:35
+)
+
+========END========
+2025-01-06 09:15:53
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 
+        )
+
+    [datetime] => 2025-01-06 09:15:53
+)
+
+========END========
+2025-01-06 09:15:54
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-06 09:15:54
+)
+
+========END========
+2025-01-06 09:15:55
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 
+        )
+
+    [datetime] => 2025-01-06 09:15:55
+)
+
+========END========
+2025-01-06 09:15:59
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-06 09:15:59
+)
+
+========END========
+2025-01-06 09:17:38
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => 輪播002
+            [link] => https://google.com
+            [is_life] => 1
+            [is_delete] => 0
+            [image] => "carousel\/ZXY250106VQZ\/ZXY250106VQZ_1736155058.png"
+            [customize_id] => ZXY250106VQZ
+        )
+
+    [datetime] => 2025-01-06 09:17:38
+)
+
+========END========
+2025-01-06 09:19:00
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => 輪播003
+            [link] => https://google.com
+            [is_life] => 1
+            [is_delete] => 0
+            [image] => "carousel\/ABH250106GME\/ABH250106GME_1736155140.png"
+            [customize_id] => ABH250106GME
+        )
+
+    [datetime] => 2025-01-06 09:19:00
+)
+
+========END========
+2025-01-06 09:19:28
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 6
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-01-06 09:19:28
+)
+
+========END========

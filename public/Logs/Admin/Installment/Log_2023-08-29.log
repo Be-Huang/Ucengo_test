@@ -1,0 +1,39 @@
+2023-08-29 09:45:28
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 11
+            [payment_date] => 2023-10-05
+            [payment] => 1583
+            [write_off_type] => 2
+            [write_off_Info] => {"period":2,"date":"2023-10-05","payment":1583,"image":"Installment\/DEF230824MD7\/Installment_1693273528.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-08-29 09:45:28
+)
+
+========END========
+2023-08-29 09:49:38
+Array
+(
+    [function] => closeOut
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [status] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-29 09:49:38
+)
+
+========END========

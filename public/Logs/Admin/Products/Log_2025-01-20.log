@@ -1,0 +1,2938 @@
+2025-01-20 03:00:38
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-17T08:29:00.000000Z
+            [deleted_at] => 2025-01-17 08:29:00
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:00:38
+)
+
+========END========
+2025-01-20 03:00:59
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:00:38.000000Z
+            [deleted_at] => 2025-01-20 03:00:38
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:00:59
+)
+
+========END========
+2025-01-20 03:04:35
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:00:59.000000Z
+            [deleted_at] => 2025-01-20 03:00:59
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:04:35
+)
+
+========END========
+2025-01-20 03:07:10
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:04:35.000000Z
+            [deleted_at] => 2025-01-20 03:04:35
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:07:10
+)
+
+========END========
+2025-01-20 03:08:02
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:07:10.000000Z
+            [deleted_at] => 2025-01-20 03:07:10
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:08:02
+)
+
+========END========
+2025-01-20 03:09:17
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:08:02.000000Z
+            [deleted_at] => 2025-01-20 03:08:02
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:09:17
+)
+
+========END========
+2025-01-20 03:09:34
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:09:17.000000Z
+            [deleted_at] => 2025-01-20 03:09:17
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:09:34
+)
+
+========END========
+2025-01-20 03:19:52
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.100000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:09:34.000000Z
+            [deleted_at] => 2025-01-20 03:09:34
+            [has_discount] => 0
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:19:52
+)
+
+========END========
+2025-01-20 03:24:19
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.200000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:19:52.000000Z
+            [deleted_at] => 2025-01-20 03:19:52
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:24:19
+)
+
+========END========
+2025-01-20 03:24:29
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => -1
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:24:19.000000Z
+            [deleted_at] => 2025-01-20 03:24:19
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:24:29
+)
+
+========END========
+2025-01-20 03:32:29
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.09
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 0
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:24:29.000000Z
+            [deleted_at] => 2025-01-20 03:24:29
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:32:29
+)
+
+========END========
+2025-01-20 03:45:01
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:32:29.000000Z
+            [deleted_at] => 2025-01-20 03:32:29
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => SAN ORIGIN
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=SANO&key=2
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 2
+                            [name] => 尺寸
+                            [attrd_id] => -99
+                        )
+
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 2
+                                    [attrd_id] => 8
+                                    [name] => XL
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 43
+                    [attr_id] => 2
+                    [attrd_id] => 8
+                    [is_life] => 1
+                    [created_at] => 2025-01-20 03:45
+                    [updated_at] => 2025-01-20 03:45
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 193
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-20 03:45
+                    [updated_at] => 2025-01-20 03:45
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 65
+                    [name] => SAN ORIGIN
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:45:01
+)
+
+========END========
+2025-01-20 03:50:23
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:45:01.000000Z
+            [deleted_at] => 2025-01-20 03:45:01
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 376
+                    [difference] => 0.1
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:50:23
+)
+
+========END========
+2025-01-20 03:50:38
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:50:23.000000Z
+            [deleted_at] => 2025-01-20 03:45:01
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 376
+                    [difference] => 0.100000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 03:50:38
+)
+
+========END========
+2025-01-20 07:40:20
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 10
+            [product_no] => Yu11
+            [price] => 100
+            [discounted_price] => 90
+            [can_coupon] => 0
+            [fee] => 0
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [is_life] => 0
+            [is_delete] => 0
+            [image] => [{"image":"products\/Yu11\/Yu11_1737358820_0.png","main":1}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [status] => 1
+            [symbol] => USDT
+            [tag] => ["SDP","教士"]
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 44
+                    [attr_id] => 1
+                    [attrd_id] => 30
+                    [is_life] => 1
+                    [created_at] => 2025-01-20 07:40
+                    [updated_at] => 2025-01-20 07:40
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 44
+                    [attr_id] => 3
+                    [attrd_id] => 11
+                    [is_life] => 1
+                    [created_at] => 2025-01-20 07:40
+                    [updated_at] => 2025-01-20 07:40
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 194
+                    [pa_id2] => 195
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-20 07:40
+                    [updated_at] => 2025-01-20 07:40
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 44
+                    [name] => 達比修有
+                    [lang_id] => 1
+                    [created_at] => 2025-01-20 07:40
+                    [updated_at] => 2025-01-20 07:40
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 44
+                    [name] => Yu Darvish
+                    [lang_id] => 3
+                    [created_at] => 2025-01-20 07:40
+                    [updated_at] => 2025-01-20 07:40
+                )
+
+        )
+
+    [datetime] => 2025-01-20 07:40:20
+)
+
+========END========
+2025-01-20 07:42:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 44
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 10
+            [product_no] => Yu11
+            [price] => 100.000000
+            [discounted_price] => 90.000000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => SDP
+                    [1] => 教士
+                )
+
+            [image] => [{"main": 1, "image": "products/Yu11/Yu11_1737358820_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:40:20.000000Z
+            [updated_at] => 2025-01-20T07:40:20.000000Z
+            [deleted_at] => 
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 達比修有
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Yu Darvish
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=Yu11&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 194
+                                    [p_id] => 44
+                                    [attr_id] => 1
+                                    [attrd_id] => 30
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-20T07:40:00.000000Z
+                                    [updated_at] => 2025-01-20T07:40:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 紅色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 195
+                                    [p_id] => 44
+                                    [attr_id] => 3
+                                    [attrd_id] => 11
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-20T07:40:00.000000Z
+                                    [updated_at] => 2025-01-20T07:40:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 512G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 66
+                    [name] => 達比修有
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 67
+                    [name] => Yu Darvish
+                    [lang_id] => 3
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 07:42:36
+)
+
+========END========
+2025-01-20 07:42:48
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 44
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 10
+            [product_no] => Yu11
+            [price] => 100.000000
+            [discounted_price] => 90.000000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["SDP", "教士"]
+            [image] => [{"main": 1, "image": "products/Yu11/Yu11_1737358820_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:40:20.000000Z
+            [updated_at] => 2025-01-20T07:42:36.000000Z
+            [deleted_at] => 2025-01-20 07:42:36
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 377
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 07:42:48
+)
+
+========END========
+2025-01-20 07:43:45
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => test0000000
+            [price] => 10.2
+            [discounted_price] => 10
+            [can_coupon] => 0
+            [fee] => 0
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [is_life] => 0
+            [is_delete] => 0
+            [image] => [{"image":"products\/test0000000\/test0000000_1737359025_0.png","main":1}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [status] => 1
+            [symbol] => USDT
+            [tag] => []
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 45
+                    [attr_id] => 2
+                    [attrd_id] => 6
+                    [is_life] => 1
+                    [created_at] => 2025-01-20 07:43
+                    [updated_at] => 2025-01-20 07:43
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 196
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-20 07:43
+                    [updated_at] => 2025-01-20 07:43
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 45
+                    [name] => test0000000
+                    [lang_id] => 1
+                    [created_at] => 2025-01-20 07:43
+                    [updated_at] => 2025-01-20 07:43
+                )
+
+        )
+
+    [datetime] => 2025-01-20 07:43:45
+)
+
+========END========
+2025-01-20 08:23:48
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 43
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 1
+            [product_no] => SANO
+            [price] => 0.100000
+            [discounted_price] => 0.090000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 0, "image": "products/SANO/SANO_1737101378_0.png"}, {"main": 0, "image": "products/SANO/SANO_1737102115_1.png"}, {"main": 1, "image": "products/SANO/SANO_1737102540_2.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-01-17T08:09:38.000000Z
+            [updated_at] => 2025-01-20T03:50:38.000000Z
+            [deleted_at] => 2025-01-20 03:45:01
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 376
+                    [difference] => 0.100000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 08:23:48
+)
+
+========END========
+2025-01-20 08:24:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 45
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => test0000000
+            [price] => 10.200000
+            [discounted_price] => 10.000000
+            [symbol] => USDT
+            [can_coupon] => 1
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 1, "image": "products/test0000000/test0000000_1737359025_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:43:45.000000Z
+            [updated_at] => 2025-01-20T07:43:45.000000Z
+            [deleted_at] => 
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => test0000000
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=test0000000&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 196
+                                    [p_id] => 45
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-20T07:43:00.000000Z
+                                    [updated_at] => 2025-01-20T07:43:00.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 68
+                    [name] => test0000000
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 08:24:06
+)
+
+========END========
+2025-01-20 08:24:22
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 45
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => test0000000
+            [price] => 10.200000
+            [discounted_price] => 10.000000
+            [symbol] => USDT
+            [can_coupon] => 1
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 1, "image": "products/test0000000/test0000000_1737359025_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:43:45.000000Z
+            [updated_at] => 2025-01-20T08:24:06.000000Z
+            [deleted_at] => 2025-01-20 08:24:06
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => test0000000
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=test0000000&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 196
+                                    [p_id] => 45
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-20T07:43:00.000000Z
+                                    [updated_at] => 2025-01-20T07:43:00.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 68
+                    [name] => test0000000
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 08:24:22
+)
+
+========END========
+2025-01-20 08:25:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 45
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => test0000000
+            [price] => 10.200000
+            [discounted_price] => 10.000000
+            [symbol] => USDT
+            [can_coupon] => 1
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                )
+
+            [image] => [{"main": 1, "image": "products/test0000000/test0000000_1737359025_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:43:45.000000Z
+            [updated_at] => 2025-01-20T08:24:22.000000Z
+            [deleted_at] => 2025-01-20 08:24:22
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => test0000000
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=test0000000&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 196
+                                    [p_id] => 45
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-20T07:43:00.000000Z
+                                    [updated_at] => 2025-01-20T07:43:00.000000Z
+                                    [attr_name] => 尺寸
+                                    [attrd_name] => M
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 68
+                    [name] => test0000000
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 08:25:24
+)
+
+========END========
+2025-01-20 08:25:34
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 45
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 1
+            [category_detail_info_id] => 9
+            [product_no] => test0000000
+            [price] => 10.200000
+            [discounted_price] => 10.000000
+            [symbol] => USDT
+            [can_coupon] => 1
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => []
+            [image] => [{"main": 1, "image": "products/test0000000/test0000000_1737359025_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-20T07:43:45.000000Z
+            [updated_at] => 2025-01-20T08:25:24.000000Z
+            [deleted_at] => 2025-01-20 08:25:24
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 378
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 08:25:34
+)
+
+========END========

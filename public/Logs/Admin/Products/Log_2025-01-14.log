@@ -1,0 +1,491 @@
+2025-01-14 02:50:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 1
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST241203
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST241203
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2025-01-14 02:50:54
+)
+
+========END========
+2025-01-14 09:21:41
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 1
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => A1
+                    [1] => A2
+                    [2] => A4
+                    [3] => A5
+                    [4] => A23
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-14T02:50:54.000000Z
+            [deleted_at] => 2025-01-14 02:50:54
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST241203
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 2
+                            [name] => 尺寸
+                            [attrd_id] => -99
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => -99
+                        )
+
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [name] => L
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 2
+                                    [attrd_id] => 6
+                                    [name] => M
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [name] => 黑色
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 41
+                    [attr_id] => 2
+                    [attrd_id] => 7
+                    [is_life] => 1
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 41
+                    [attr_id] => 2
+                    [attrd_id] => 6
+                    [is_life] => 1
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [2] => Array
+                (
+                    [p_id] => 41
+                    [attr_id] => 1
+                    [attrd_id] => 1
+                    [is_life] => 1
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [3] => Array
+                (
+                    [p_id] => 41
+                    [attr_id] => 1
+                    [attrd_id] => 4
+                    [is_life] => 1
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 189
+                    [pa_id2] => 191
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 189
+                    [pa_id2] => 192
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 190
+                    [pa_id2] => 191
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+            [3] => Array
+                (
+                    [pa_id1] => 190
+                    [pa_id2] => 192
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2025-01-14 09:21
+                    [updated_at] => 2025-01-14 09:21
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 62
+                    [name] => TEST241203
+                    [lang_id] => 1
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-14 09:21:41
+)
+
+========END========
+2025-01-14 09:21:45
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 1
+            [category_id] => 1
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => [{"main": 1, "image": "products/TEST241203/TEST241203_1733212657_0.png"}]
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2025-01-14T09:21:41.000000Z
+            [deleted_at] => 2025-01-14 09:21:41
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 326
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 327
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 328
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [3] => Array
+                (
+                    [id] => 329
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+            [id] => 44
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-14 09:21:45
+)
+
+========END========

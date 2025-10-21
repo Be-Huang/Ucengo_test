@@ -1,0 +1,90 @@
+2023-09-26 11:47:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 31
+            [payment_date] => 2023-11-01
+            [payment] => 788
+            [write_off_type] => 2
+            [write_off_Info] => {"period":1,"date":"2023-11-01","payment":788,"image":"Installment\/XKN2309269WD\/Installment_1695700027.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-26 11:47:07
+)
+
+========END========
+2023-09-26 11:47:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 32
+            [payment_date] => 2023-12-01
+            [payment] => 666
+            [write_off_type] => 2
+            [write_off_Info] => {"period":2,"date":"2023-12-01","payment":666,"image":"Installment\/XKN2309269WD\/Installment_1695700051.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-26 11:47:32
+)
+
+========END========
+2023-09-26 11:47:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 33
+            [payment_date] => 2023-12-02
+            [payment] => 666
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-12-02","payment":666,"image":"Installment\/XKN2309269WD\/Installment_1695700070.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-26 11:47:50
+)
+
+========END========
+2023-09-26 12:00:49
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 33
+            [payment_date] => 2023-12-03
+            [payment] => 666
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-12-03","payment":666,"image":"Installment\/XKN2309269WD\/Installment_1695700849.png"}
+        )
+
+    [datas] => Array
+        (
+            [id] => 6
+            [info] => Array
+                (
+                    [status] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-26 12:00:49
+)
+
+========END========

@@ -1,0 +1,285 @@
+2025-04-28 11:51:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [code] => TEST001
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 30
+            [redeemed_times] => 0
+            [amount] => 10.230000
+            [symbol] => USDT
+            [exception] => [{"id":4,"name":"Iphone 15pro","product_no":"shop01"},{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-02-01
+            [date_end] => 2025-04-26 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-04T01:39:20.000000Z
+            [updated_at] => 2025-04-25T07:55:29.000000Z
+            [deleted_at] => 2025-04-25 15:55:29
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 4
+                            [name] => Iphone 15pro
+                            [product_no] => shop01
+                        )
+
+                    [1] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+            [ary_exception_info] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-28 11:51:36
+)
+
+========END========
+2025-04-28 14:04:38
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 300
+            [symbol] => USDT
+            [date_start] => 2025-05-10
+            [date_end] => 2025-05-10 23:59:59
+            [exception] => [{"id":6,"product_no":"shop02","name":"攜帶式水壺"}]
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [product_no] => shop02
+                            [name] => 攜帶式水壺
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-28 14:04:38
+)
+
+========END========
+2025-04-28 14:27:43
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => [{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-04-28T06:04:38.000000Z
+            [deleted_at] => 
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+            [ary_exception_info] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-28 14:27:43
+)
+
+========END========
+2025-04-28 14:27:51
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-28 14:27:51
+)
+
+========END========
+2025-04-28 14:27:51
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-28 14:27:51
+)
+
+========END========
+2025-04-28 14:27:52
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-28 14:27:52
+)
+
+========END========
+2025-04-28 14:42:26
+Array
+(
+    [function] => removeData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => []
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-04-28T06:27:43.000000Z
+            [deleted_at] => 2025-04-28 14:27:43
+            [ary_exception] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-28 14:42:26
+)
+
+========END========
+2025-04-28 14:42:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => []
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-04-28T06:42:26.000000Z
+            [deleted_at] => 2025-04-28 14:42:26
+            [ary_exception] => Array
+                (
+                )
+
+            [ary_exception_info] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-04-28 14:42:33
+)
+
+========END========
+2025-04-28 14:49:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 1
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => [{"id":6,"product_no":"shop02","name":"攜帶式水壺"}]
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-04-28T06:42:33.000000Z
+            [deleted_at] => 2025-04-28 14:42:33
+            [ary_exception] => Array
+                (
+                )
+
+            [ary_exception_info] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [product_no] => shop02
+                            [name] => 攜帶式水壺
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2025-04-28 14:49:52
+)
+
+========END========

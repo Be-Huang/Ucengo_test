@@ -1,0 +1,242 @@
+2023-09-05 17:01:56
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 2
+            [category_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-15T22:55:42.000000Z
+            [updated_at] => 2023-08-29T03:39:01.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 山道猴子的一生
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 吱吱吱
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => MONKEY
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=1
+                        )
+
+                    [2] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=2
+                        )
+
+                    [3] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=3
+                        )
+
+                    [4] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=Monkey&key=4
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子的一生
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => 吱吱吱
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 4
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-09-05 17:01:56
+)
+
+========END========
+2023-09-05 17:01:59
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [category_id] => 8
+            [product_no] => Monkey
+            [price] => 12300
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1"]
+            [payment_method] => ["1"]
+            [shipping] => ["1"]
+            [image] => [{"main": 0, "image": "products/Monkey/Monkey_1692168942_0.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_1.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_2.png"}, {"main": 0, "image": "products/Monkey/Monkey_1692171751_3.png"}, {"main": 1, "image": "products/Monkey/Monkey_1692171751_4.png"}]
+            [contents] => <p>RALEY</p>
+            [shoppingGuidelines] => <p><img title="md-226feac8290e1fe9e06da60a3356273f.jpeg" src="../../storage/tinymce/tYRae5Q5K9ihbsBh8eUtaiOxhQOooKAEIrPNmdlK.jpg" alt="" width="454" height="239">MANNY</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-15T22:55:42.000000Z
+            [updated_at] => 2023-09-05T09:01:56.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [p_id] => 1
+                    [period] => 3
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":-99,\"down_payment\":4100,\"monthly_pay\":4100,\"_interest\":0,\"total\":12300}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [p_id] => 1
+                    [period] => 6
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":-99,\"down_payment\":2050,\"monthly_pay\":2050,\"_interest\":0,\"total\":12300}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [p_id] => 1
+                    [period] => 9
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":-99,\"down_payment\":1372,\"monthly_pay\":1366,\"_interest\":0,\"total\":12300}"]
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [p_id] => 1
+                    [period] => 18
+                    [interest] => 0.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":-99,\"down_payment\":689,\"monthly_pay\":683,\"_interest\":0,\"total\":12300}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-05 17:01:59
+)
+
+========END========

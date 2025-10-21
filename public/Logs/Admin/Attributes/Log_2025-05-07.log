@@ -1,0 +1,28 @@
+2025-05-07 15:49:14
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-05-07 15:49:14
+)
+
+========END========
+2025-05-07 15:55:57
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-05-07 15:55:57
+)
+
+========END========

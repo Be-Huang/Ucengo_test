@@ -1,0 +1,687 @@
+2023-11-01 13:58:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 123
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 1
+            [reply] => "2023-11-01 13:58:24|test"
+            [price_review] => 31000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 102
+            [price_review] => 34100
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 102
+            [period_review] => 3
+            [monthly_payment] => 11366
+            [down_payment] => 11368
+        )
+
+    [datetime] => 2023-11-01 13:58:24
+)
+
+========END========
+2023-11-01 13:59:39
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 123
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 2
+            [reply] => "2023-11-01 13:58:24|test<br\/>2023-11-01 13:59:39|test2"
+            [price_review] => 31000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 102
+            [price_review] => 34100
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 102
+            [period_review] => 3
+            [monthly_payment] => 11366
+            [down_payment] => 11368
+        )
+
+    [datetime] => 2023-11-01 13:59:39
+)
+
+========END========
+2023-11-01 13:59:49
+Array
+(
+    [function] => loan
+    [data] => Array
+        (
+            [id] => 123
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 3
+            [reply] => "2023-11-01 13:58:24|test<br\/>2023-11-01 13:59:39|test2<br\/>2023-11-01 13:59:49|test3"
+            [price_review] => 31000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [installment] => 22
+    [installment_detail] => Array
+        (
+            [0] => Array
+                (
+                    [installment_id] => 22
+                    [period] => 1
+                    [monthly_pay] => 11373
+                    [deadline] => 2023-12-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 13:59:49
+                    [updated_at] => 
+                )
+
+            [1] => Array
+                (
+                    [installment_id] => 22
+                    [period] => 2
+                    [monthly_pay] => 11366
+                    [deadline] => 2024-01-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 13:59:49
+                    [updated_at] => 
+                )
+
+            [2] => Array
+                (
+                    [installment_id] => 22
+                    [period] => 3
+                    [monthly_pay] => 11366
+                    [deadline] => 2024-02-01|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 13:59:49
+                    [updated_at] => 
+                )
+
+        )
+
+    [datetime] => 2023-11-01 13:59:49
+)
+
+========END========
+2023-11-01 15:01:44
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 123
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 4
+            [reply] => "2023-11-01 13:58:24|test<br\/>2023-11-01 13:59:39|test2<br\/>2023-11-01 13:59:49|test3"
+            [price_review] => 31000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 102
+            [price_review] => 34100
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 102
+            [period_review] => 3
+            [monthly_payment] => 11366
+            [down_payment] => 11368
+        )
+
+    [datetime] => 2023-11-01 15:01:44
+)
+
+========END========
+2023-11-01 16:54:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 129
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 1
+            [price_review] => 31000
+            [interest_review] => 20
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 108
+            [price_review] => 37200
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 108
+            [period_review] => 6
+            [monthly_payment] => 6200
+            [down_payment] => 6200
+        )
+
+    [datetime] => 2023-11-01 16:54:33
+)
+
+========END========
+2023-11-01 16:56:00
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 129
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 2
+            [price_review] => 31000
+            [interest_review] => 20.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 108
+            [price_review] => 37200
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 108
+            [period_review] => 6
+            [monthly_payment] => 6200
+            [down_payment] => 6200
+        )
+
+    [datetime] => 2023-11-01 16:56:00
+)
+
+========END========
+2023-11-01 16:56:19
+Array
+(
+    [function] => loan
+    [data] => Array
+        (
+            [id] => 129
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 3
+            [price_review] => 31000
+            [interest_review] => 20.00
+            [interest_type_review] => 2
+        )
+
+    [installment] => 23
+    [installment_detail] => Array
+        (
+            [0] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 1
+                    [monthly_pay] => 6205
+                    [deadline] => 2023-12-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+            [1] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 2
+                    [monthly_pay] => 6200
+                    [deadline] => 2024-01-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+            [2] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 3
+                    [monthly_pay] => 6200
+                    [deadline] => 2024-02-01|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+            [3] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 4
+                    [monthly_pay] => 6200
+                    [deadline] => 2024-03-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+            [4] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 5
+                    [monthly_pay] => 6200
+                    [deadline] => 2024-04-01|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+            [5] => Array
+                (
+                    [installment_id] => 23
+                    [period] => 6
+                    [monthly_pay] => 6200
+                    [deadline] => 2024-05-01
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-11-01 16:56:19
+                    [updated_at] => 
+                )
+
+        )
+
+    [datetime] => 2023-11-01 16:56:19
+)
+
+========END========
+2023-11-01 16:56:45
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 129
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 4
+            [price_review] => 31000
+            [interest_review] => 20.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 108
+            [price_review] => 37200
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 108
+            [period_review] => 6
+            [monthly_payment] => 6200
+            [down_payment] => 6200
+        )
+
+    [datetime] => 2023-11-01 16:56:45
+)
+
+========END========
+2023-11-01 17:30:47
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 132
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 0
+            [reply] => "2023-11-01 17:30:47|www"
+            [price_review] => 10000
+            [interest_review] => 10
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 111
+            [price_review] => 10010
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 111
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [datetime] => 2023-11-01 17:30:47
+)
+
+========END========
+2023-11-01 17:31:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 132
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 1
+            [reply] => "2023-11-01 17:30:47|www"
+            [price_review] => 10000
+            [interest_review] => 10.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 111
+            [price_review] => 10010
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 111
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [datetime] => 2023-11-01 17:31:11
+)
+
+========END========
+2023-11-01 17:31:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 132
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 2
+            [reply] => "2023-11-01 17:30:47|www"
+            [price_review] => 10000
+            [interest_review] => 10.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 111
+            [price_review] => 10010
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 111
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [datetime] => 2023-11-01 17:31:21
+)
+
+========END========
+2023-11-01 17:31:27
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 132
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 3
+            [reply] => "2023-11-01 17:30:47|www"
+            [price_review] => 10000
+            [interest_review] => 10.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 111
+            [price_review] => 10010
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 111
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [datetime] => 2023-11-01 17:31:27
+)
+
+========END========
+2023-11-01 17:31:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 132
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 4
+            [reply] => "2023-11-01 17:30:47|www"
+            [price_review] => 10000
+            [interest_review] => 10.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 111
+            [price_review] => 10010
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 111
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+        )
+
+    [datetime] => 2023-11-01 17:31:35
+)
+
+========END========
+2023-11-01 18:01:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 133
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 0
+            [price_review] => 50000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 112
+            [price_review] => 55000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 112
+            [period_review] => 6
+            [monthly_payment] => 9166
+            [down_payment] => 9170
+        )
+
+    [datetime] => 2023-11-01 18:01:31
+)
+
+========END========
+2023-11-01 18:01:43
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 133
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 1
+            [price_review] => 50000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 112
+            [price_review] => 55000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 112
+            [period_review] => 6
+            [monthly_payment] => 9166
+            [down_payment] => 9170
+        )
+
+    [datetime] => 2023-11-01 18:01:43
+)
+
+========END========
+2023-11-01 18:01:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 133
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 2
+            [price_review] => 50000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 112
+            [price_review] => 55000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 112
+            [period_review] => 6
+            [monthly_payment] => 9166
+            [down_payment] => 9170
+        )
+
+    [datetime] => 2023-11-01 18:01:52
+)
+
+========END========
+2023-11-01 18:01:59
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 133
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => -2
+            [price_review] => 50000
+            [interest_review] => 10.00
+            [interest_type_review] => 2
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 112
+            [price_review] => 55000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 112
+            [period_review] => 6
+            [monthly_payment] => 9166
+            [down_payment] => 9170
+        )
+
+    [datetime] => 2023-11-01 18:01:59
+)
+
+========END========

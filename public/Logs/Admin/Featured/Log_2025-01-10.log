@@ -1,0 +1,388 @@
+2025-01-10 02:58:56
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 17
+                    [p_id] => 23
+                    [f_id] => 5
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 5
+                    [p_id] => 6
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-10 02:58
+                    [updated_at] => 2025-01-10 02:58
+                )
+
+        )
+
+    [datetime] => 2025-01-10 02:58:56
+)
+
+========END========
+2025-01-10 03:00:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 17
+                    [p_id] => 23
+                    [f_id] => 5
+                )
+
+            [1] => Array
+                (
+                    [id] => 45
+                    [p_id] => 6
+                    [f_id] => 5
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 5
+                    [p_id] => 12
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-10 03:00
+                    [updated_at] => 2025-01-10 03:00
+                )
+
+        )
+
+    [datetime] => 2025-01-10 03:00:13
+)
+
+========END========
+2025-01-10 03:09:43
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 17
+                    [p_id] => 23
+                    [f_id] => 5
+                )
+
+            [1] => Array
+                (
+                    [id] => 45
+                    [p_id] => 6
+                    [f_id] => 5
+                )
+
+            [2] => Array
+                (
+                    [id] => 46
+                    [p_id] => 12
+                    [f_id] => 5
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 03:09:43
+)
+
+========END========
+2025-01-10 03:13:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [f_id] => 5
+                    [lang_id] => 1
+                    [name] => 3直購商品
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 17
+                    [p_id] => 23
+                    [f_id] => 5
+                )
+
+            [1] => Array
+                (
+                    [id] => 45
+                    [p_id] => 6
+                    [f_id] => 5
+                )
+
+            [2] => Array
+                (
+                    [id] => 46
+                    [p_id] => 12
+                    [f_id] => 5
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 03:13:54
+)
+
+========END========
+2025-01-10 03:14:05
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [f_id] => 5
+                    [lang_id] => 1
+                    [name] => 直購商品
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 17
+                    [p_id] => 23
+                    [f_id] => 5
+                )
+
+            [1] => Array
+                (
+                    [id] => 45
+                    [p_id] => 6
+                    [f_id] => 5
+                )
+
+            [2] => Array
+                (
+                    [id] => 46
+                    [p_id] => 12
+                    [f_id] => 5
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 03:14:05
+)
+
+========END========
+2025-01-10 03:27:02
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-10 03:27:02
+)
+
+========END========
+2025-01-10 03:27:03
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 2
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-10 03:27:03
+)
+
+========END========
+2025-01-10 03:27:10
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-01-10 03:27:10
+)
+
+========END========
+2025-01-10 03:35:00
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 45
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-10 03:35:00
+)
+
+========END========
+2025-01-10 03:35:06
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 45
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-01-10 03:35:06
+)
+
+========END========
+2025-01-10 03:35:12
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 45
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-01-10 03:35:12
+)
+
+========END========
+2025-01-10 03:35:18
+Array
+(
+    [function] => deleteDetailLife
+    [data] => Array
+        (
+            [id] => 17
+            [is_delete] => 1
+        )
+
+    [datetime] => 2025-01-10 03:35:18
+)
+
+========END========
+2025-01-10 06:05:59
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST
+                    [created_at] => 2025-01-10 06:05
+                    [updated_at] => 2025-01-10 06:05
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 38
+                    [p_id] => 7
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2025-01-10 06:05
+                    [updated_at] => 2025-01-10 06:05
+                )
+
+        )
+
+    [datetime] => 2025-01-10 06:05:59
+)
+
+========END========
+2025-01-10 07:07:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 43
+                    [f_id] => 38
+                    [lang_id] => 1
+                    [name] => TEST
+                )
+
+        )
+
+    [ary_featured] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 47
+                    [p_id] => 7
+                    [f_id] => 38
+                )
+
+        )
+
+    [ary_featured_new] => Array
+        (
+        )
+
+    [datetime] => 2025-01-10 07:07:24
+)
+
+========END========

@@ -1,0 +1,49 @@
+.banner
+  .page-text
+    position: absolute
+    bottom: 0px
+    left: 50%
+    transform: translateX(-50%)
+    z-index: 2
+    color: white
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, .2)
+    font-weight: 900
+    font-size: 5vw
+@media screen and ( min-width: 992px )
+  .banner
+    height: 400px
+@media screen and ( max-width: 991px )
+  .banner
+    max-height: 200px
+    .page-text
+      font-size: 10vw
+
+.page
+  &-title
+    color: $main
+    font-weight: 600
+    font-size: 25px
+  &-info
+    i.fas
+      color: $main
+      width: 40px
+      text-align: center
+      font-size: 25px
+.form-group
+  label
+    margin-top: 10px
+  input,textarea
+    border: solid 1px #d8d8d8
+    padding: 2px 5px
+    &:focus
+      outline: none
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, .15)
+  textarea
+    height: 80%
+  .submit-btn
+    background: $main
+    color: white
+    text-align: center
+    border: none
+
+

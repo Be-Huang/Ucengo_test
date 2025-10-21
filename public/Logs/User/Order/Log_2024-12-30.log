@@ -1,0 +1,202 @@
+2024-12-30 06:03:51
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => HQU24123083F
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.01
+            [price_review] => 0.01
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 16
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"TEST241203","lang_id":1},{"name":"TEST241203","lang_id":2},{"name":"TEST241203","lang_id":3},{"name":"TEST241203","lang_id":4},{"name":"TEST241203","lang_id":5},{"name":"TEST241203","lang_id":6},{"name":"TEST241203","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-30 06:03
+                    [updated_at] => 2024-12-30 06:03
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 16
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2024-12-30 06:03:51
+)
+
+========END========
+2024-12-30 06:05:10
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 14
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 彰化縣彰化市金馬路8段110號45樓之6
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"彰化縣彰化市金馬路8段110號45樓之6","receiver_county":"彰化縣","receiver_district":"彰化市","receiver_addr":"金馬路8段110號45樓之6"}
+        )
+
+    [datetime] => 2024-12-30 06:05:10
+)
+
+========END========
+2024-12-30 06:12:24
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 14
+            [image] => {"signature":"Order\/HQU24123083F\/sign_1735539144.png"}
+        )
+
+    [datetime] => 2024-12-30 06:12:24
+)
+
+========END========
+2024-12-30 06:15:25
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => JRD2412301JP
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.01
+            [price_review] => 0.01
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 17
+                    [p_id] => 41
+                    [pc_id] => 0
+                    [product_no] => TEST241203
+                    [name] => [{"name":"TEST241203","lang_id":1},{"name":"TEST241203","lang_id":2},{"name":"TEST241203","lang_id":3},{"name":"TEST241203","lang_id":4},{"name":"TEST241203","lang_id":5},{"name":"TEST241203","lang_id":6},{"name":"TEST241203","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 0.010000
+                    [price_review] => 0.010000
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2024-12-30 06:15
+                    [updated_at] => 2024-12-30 06:15
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 17
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2024-12-30 06:15:25
+)
+
+========END========
+2024-12-30 06:15:39
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 15
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 新竹縣湖口鄉金馬路8段110號45樓之6
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"新竹縣湖口鄉金馬路8段110號45樓之6","receiver_county":"新竹縣","receiver_district":"湖口鄉","receiver_addr":"金馬路8段110號45樓之6"}
+        )
+
+    [datetime] => 2024-12-30 06:15:39
+)
+
+========END========
+2024-12-30 06:15:59
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 15
+            [image] => {"signature":"Order\/JRD2412301JP\/sign_1735539359.png"}
+        )
+
+    [datetime] => 2024-12-30 06:15:59
+)
+
+========END========

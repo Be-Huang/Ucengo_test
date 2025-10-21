@@ -1,0 +1,16 @@
+2025-01-21 07:53:50
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [freight_carrier] => 大榮
+            [api] => https://www.test.com
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-01-21 07:53:50
+)
+
+========END========

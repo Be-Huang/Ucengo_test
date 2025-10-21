@@ -1,0 +1,92 @@
+2023-10-16 14:12:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0911111111
+                    [phone_verified] => 0
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:12:15
+)
+
+========END========
+2023-10-16 17:39:40
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0911111111
+                    [phone_verified] => 0
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:39:40
+)
+
+========END========
+2023-10-16 17:39:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0911111111
+                    [phone_verified] => 0
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:39:48
+)
+
+========END========
+2023-10-16 17:39:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0911111111
+                    [phone_verified] => 0
+                    [type] => 2
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:39:57
+)
+
+========END========

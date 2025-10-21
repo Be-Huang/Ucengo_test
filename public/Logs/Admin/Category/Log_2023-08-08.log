@@ -1,0 +1,86 @@
+2023-08-08 05:32:45
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 15
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-08 05:32:45
+)
+
+========END========
+2023-08-08 05:32:56
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 15
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-08 05:32:56
+)
+
+========END========
+2023-08-08 05:33:02
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 11
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-08-08 05:33:02
+)
+
+========END========
+2023-08-08 05:33:11
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 11
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-08-08 05:33:11
+)
+
+========END========
+2023-08-08 05:34:55
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 15
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-08-08 05:34:55
+)
+
+========END========

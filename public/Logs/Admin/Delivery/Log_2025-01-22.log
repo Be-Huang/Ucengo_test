@@ -1,0 +1,16 @@
+2025-01-22 02:03:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [shipping_fee] => 3.000000
+            [free_shipping] => 0.200000
+            [symbol] => USDT
+        )
+
+    [datetime] => 2025-01-22 02:03:02
+)
+
+========END========

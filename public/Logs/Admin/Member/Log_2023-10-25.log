@@ -1,0 +1,32 @@
+2023-10-25 10:24:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [id] => 3
+                    [member_no] => 9E12LE39AP
+                    [name] => 彭于晏
+                    [birth] => 1995-10-10
+                    [TWID] => M120000000
+                    [phone] => 0923333333
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => harry123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$u1tpkElEMr9XjoR3zOKgKOxEz1yOvhAQJaeU6ET2hyvpx7cmJibri
+                    [remark] => 這人顏值過高，建議放寬審查
+                    [created_at] => 2023-09-18T07:17:45.000000Z
+                    [updated_at] => 2023-10-23T09:52:33.000000Z
+                    [create_at] => 2023-09-18 15:17:45
+                )
+
+        )
+
+    [datetime] => 2023-10-25 10:24:50
+)
+
+========END========

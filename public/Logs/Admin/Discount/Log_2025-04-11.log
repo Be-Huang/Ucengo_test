@@ -1,0 +1,64 @@
+2025-04-11 16:57:10
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-04-11 16:57:10
+)
+
+========END========
+2025-04-11 18:32:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [type] => 1
+            [category_id] => 0
+            [minimum_purchase] => 20000.012000
+            [discount] => 200.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-03-09 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-02T19:17:29.000000Z
+            [updated_at] => 2025-04-11T08:57:10.000000Z
+            [deleted_at] => 2025-02-05 09:07:22
+        )
+
+    [datetime] => 2025-04-11 18:32:46
+)
+
+========END========
+2025-04-11 18:39:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [type] => 1
+            [category_id] => 0
+            [minimum_purchase] => 20000.012000
+            [discount] => 200.000000
+            [symbol] => USDT
+            [date_start] => 2025-02-03
+            [date_end] => 2025-06-12 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-02-02T19:17:29.000000Z
+            [updated_at] => 2025-04-11T10:32:46.000000Z
+            [deleted_at] => 2025-04-11 18:32:46
+        )
+
+    [datetime] => 2025-04-11 18:39:52
+)
+
+========END========

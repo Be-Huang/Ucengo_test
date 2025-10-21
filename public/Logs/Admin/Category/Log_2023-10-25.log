@@ -1,0 +1,623 @@
+2023-10-25 14:54:30
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 11
+            [name] => 24時間迅速な到着
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 13
+                    [name] => 24H快速到貨
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 24
+                    [name] => 24H快速到貨
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 11
+                    [name] => 24時間迅速な到着
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-10-25 14:54:30
+)
+
+========END========
+2023-10-25 16:05:43
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => JVG2310258EZ
+            [is_show] => 1
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 14
+                    [name] => qqqq1
+                    [lang_id] => 1
+                    [created_at] => 2023-10-25 16:05
+                    [updated_at] => 2023-10-25 16:05
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:05:43
+)
+
+========END========
+2023-10-25 16:05:52
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => JQV231025VFW
+            [is_show] => 1
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 15
+                    [name] => aaaaa111
+                    [lang_id] => 1
+                    [created_at] => 2023-10-25 16:05
+                    [updated_at] => 2023-10-25 16:05
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:05:52
+)
+
+========END========
+2023-10-25 16:05:52
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => MER23102525B
+            [is_show] => 1
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 16
+                    [name] => aaaaa111
+                    [lang_id] => 1
+                    [created_at] => 2023-10-25 16:05
+                    [updated_at] => 2023-10-25 16:05
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:05:52
+)
+
+========END========
+2023-10-25 16:06:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [name] => wwww2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => wwww2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:02
+)
+
+========END========
+2023-10-25 16:06:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [name] => wwww2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => wwww2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:02
+)
+
+========END========
+2023-10-25 16:06:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [name] => wwww2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => wwww2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:03
+)
+
+========END========
+2023-10-25 16:06:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [name] => wwww2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => wwww2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:03
+)
+
+========END========
+2023-10-25 16:06:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 28
+            [name] => wwww2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => wwww2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:03
+)
+
+========END========
+2023-10-25 16:06:07
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:07
+)
+
+========END========
+2023-10-25 16:06:12
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:12
+)
+
+========END========
+2023-10-25 16:06:18
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:18
+)
+
+========END========
+2023-10-25 16:06:21
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 15
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:21
+)
+
+========END========
+2023-10-25 16:06:26
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 14
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:26
+)
+
+========END========
+2023-10-25 16:06:32
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 14
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:06:32
+)
+
+========END========
+2023-10-25 16:07:14
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:07:14
+)
+
+========END========
+2023-10-25 16:07:21
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:07:21
+)
+
+========END========
+2023-10-25 16:08:23
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 13
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:08:23
+)
+
+========END========
+2023-10-25 16:26:08
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:26:08
+)
+
+========END========
+2023-10-25 16:30:04
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 16
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:30:04
+)
+
+========END========
+2023-10-25 16:30:09
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 14
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:30:09
+)
+
+========END========
+2023-10-25 16:38:55
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 15
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:38:55
+)
+
+========END========
+2023-10-25 16:47:19
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => GDS231025VCE
+            [is_delete] => 0
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 17
+                    [name] => aaaa123
+                    [lang_id] => 1
+                    [created_at] => 2023-10-25 16:47
+                    [updated_at] => 2023-10-25 16:47
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:47:19
+)
+
+========END========
+2023-10-25 16:47:28
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => MQE231025DEN
+            [is_delete] => 0
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 18
+                    [name] => cccc321
+                    [lang_id] => 1
+                    [created_at] => 2023-10-25 16:47
+                    [updated_at] => 2023-10-25 16:47
+                )
+
+        )
+
+    [datetime] => 2023-10-25 16:47:28
+)
+
+========END========
+2023-10-25 17:11:27
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 18
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:11:27
+)
+
+========END========
+2023-10-25 17:11:31
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 17
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:11:31
+)
+
+========END========
+2023-10-25 17:11:54
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 8
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:11:54
+)
+
+========END========
+2023-10-25 17:12:13
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 12
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-25 17:12:13
+)
+
+========END========

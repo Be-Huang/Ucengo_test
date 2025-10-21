@@ -1,0 +1,1514 @@
+2023-07-31 03:13:50
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-07-31 03:13:50
+)
+
+========END========
+2023-07-31 03:14:40
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-07-31 03:14:40
+)
+
+========END========
+2023-07-31 03:39:14
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-07-31 03:39:14
+)
+
+========END========
+2023-07-31 03:42:38
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-07-31 03:42:38
+)
+
+========END========
+2023-07-31 04:33:04
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-07-31 04:33:04
+)
+
+========END========
+2023-07-31 06:32:34
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-07-31 06:32:34
+)
+
+========END========
+2023-07-31 08:28:02
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 1
+            [product_no] => TEST
+            [price] => 1500
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=TEST
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:20:10.000000Z
+            [updated_at] => 2023-07-27T09:20:10.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=TEST
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang] => 1
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:28:02
+)
+
+========END========
+2023-07-31 08:28:30
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [mall_id] => 1
+            [product_no] => TEST1234
+            [price] => 1500
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=TEST
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:20:10.000000Z
+            [updated_at] => 2023-07-31T08:28:02.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=TEST
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang] => 1
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:28:30
+)
+
+========END========
+2023-07-31 08:32:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => 123456
+            [price] => 1200
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=123456
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:13:12.000000Z
+            [updated_at] => 2023-07-27T09:13:12.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 測試
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => GGG
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=123456
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 測試
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => GGG
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:32:18
+)
+
+========END========
+2023-07-31 08:40:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => 123456456
+            [price] => 1200
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=123456
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:13:12.000000Z
+            [updated_at] => 2023-07-31T08:32:18.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 測試
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => GGG
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=123456
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 測試
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => GGG
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:40:33
+)
+
+========END========
+2023-07-31 08:45:05
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => 123456456
+            [price] => 1200
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=123456456
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:13:12.000000Z
+            [updated_at] => 2023-07-31T08:40:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 測試
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => GGG
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=123456456
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 測試
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => GGG
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:45:05
+)
+
+========END========
+2023-07-31 08:55:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [status] => 1
+            [mall_id] => 2
+            [product_no] => 123456456
+            [price] => 1200
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=123456456
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-27T09:13:12.000000Z
+            [updated_at] => 2023-07-31T08:45:05.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 0
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 測試
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => GGG
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=123456456
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 測試
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => GGG
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 08:55:25
+)
+
+========END========
+2023-07-31 09:01:08
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 2
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-28T11:20:01.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 20230728
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => 
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 20230728
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 09:01:08
+)
+
+========END========
+2023-07-31 15:53:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T09:01:08.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 20230728
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 20230728
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 15:53:33
+)
+
+========END========
+2023-07-31 16:01:22
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T15:53:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 16:01:22
+)
+
+========END========
+2023-07-31 16:01:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T16:01:22.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 16:01:34
+)
+
+========END========
+2023-07-31 16:17:58
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T16:01:34.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 20230728444
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 20230728444
+                    [lang] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 16:17:58
+)
+
+========END========
+2023-07-31 16:23:47
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T16:20:49.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 20230728rrr
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 20230728rrr
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 16:23:47
+)
+
+========END========
+2023-07-31 16:24:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [status] => 1
+            [mall_id] => 3
+            [product_no] => R20230728
+            [price] => 45000
+            [fee] => 1000.00
+            [fee_type] => 1
+            [insurance] => 2000
+            [shipping_fee] => 2000
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => http://139.59.115.174/show?product=R20230728
+            [contents] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-07-28T10:58:26.000000Z
+            [updated_at] => 2023-07-31T16:23:47.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 230728
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                )
+
+            [content] => <p><img title="2.jpg" src="../../storage/tinymce/fuQnPayX6mfiLP7WXbk7k8kLlXRbfhniEM2uqTEN.jpg" alt="" width="78" height="78"></p>
+<p>&nbsp;</p>
+<p>4465465465</p>
+            [product_img] => http://139.59.115.174/show?product=R20230728
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => 230728
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-07-31 16:24:11
+)
+
+========END========

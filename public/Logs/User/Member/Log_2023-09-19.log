@@ -1,0 +1,145 @@
+2023-09-19 11:11:36
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [password] => kim123456
+                    [passwd_hash] => $2y$10$EyWSpkYBbwmrjmpDvydTruW7CCnbab4lCick4rFft0PT/KlNaoVNW
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:11:36
+)
+
+========END========
+2023-09-19 11:14:30
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [password] => kim123456
+                    [passwd_hash] => $2y$10$3.STuYBKsn0gGekFzGiYN.dym8e5ssDVfhKEwngZTFJ08mBtfx.iq
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:14:30
+)
+
+========END========
+2023-09-19 11:16:15
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [password] => kim123456
+                    [passwd_hash] => $2y$10$hSm.tdQdy47O6muHEXcnbe74xF1vBaL28abffBavQvWl6X2nxOvtC
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:16:15
+)
+
+========END========
+2023-09-19 11:18:18
+Array
+(
+    [function] => changePw
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [password] => kim12345
+                    [passwd_hash] => $2y$10$nL.BnJ3CczVRzHvRJAFHouLZB/Lj9XG4V7nFoTOhVcYdTSDQF5Uhu
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:18:18
+)
+
+========END========
+2023-09-19 11:20:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [name] => 金小胖
+                    [birth] => 2023-08-30
+                    [TWID] => K121233445
+                    [phone] => 0975269161
+                    [phone_verified] => 1
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:20:57
+)
+
+========END========
+2023-09-19 11:21:03
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [name] => 金小胖
+                    [birth] => 2023-08-30
+                    [TWID] => K121233445
+                    [phone] => 0975269161
+                    [phone_verified] => 1
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:21:03
+)
+
+========END========
+2023-09-19 11:21:11
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [name] => 金小胖
+                    [birth] => 2023-08-30
+                    [TWID] => K121233445
+                    [phone] => 0975269161
+                    [phone_verified] => 1
+                    [type] => 3
+                )
+
+        )
+
+    [datetime] => 2023-09-19 11:21:11
+)
+
+========END========

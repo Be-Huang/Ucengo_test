@@ -1,0 +1,904 @@
+2023-09-17 11:13:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-15T08:50:57.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:13:25
+)
+
+========END========
+2023-09-17 11:14:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:13:25.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:14:48
+)
+
+========END========
+2023-09-17 11:14:54
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:14:48.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:14:54
+)
+
+========END========
+2023-09-17 11:14:57
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:14:54.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 24
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 25
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1334,\"monthly_pay\":1333,\"_interest\":2000,\"total\":4000}","{\"combination\":25,\"down_payment\":1500,\"monthly_pay\":1500,\"_interest\":2000,\"total\":4500}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":4000,\"total\":6000}","{\"combination\":25,\"down_payment\":1085,\"monthly_pay\":1083,\"_interest\":4000,\"total\":6500}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":336,\"monthly_pay\":333,\"_interest\":1000,\"total\":3000}","{\"combination\":25,\"down_payment\":396,\"monthly_pay\":388,\"_interest\":1000,\"total\":3500}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:14:57
+)
+
+========END========
+2023-09-17 11:29:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:14:56.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:29:13
+)
+
+========END========
+2023-09-17 11:29:17
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:29:13.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 24
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 25
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1334,\"monthly_pay\":1333,\"_interest\":2000,\"total\":4000}","{\"combination\":25,\"down_payment\":1500,\"monthly_pay\":1500,\"_interest\":2000,\"total\":4500}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":4000,\"total\":6000}","{\"combination\":25,\"down_payment\":1085,\"monthly_pay\":1083,\"_interest\":4000,\"total\":6500}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":336,\"monthly_pay\":333,\"_interest\":1000,\"total\":3000}","{\"combination\":25,\"down_payment\":396,\"monthly_pay\":388,\"_interest\":1000,\"total\":3500}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-17 11:29:17
+)
+
+========END========
+2023-09-17 17:00:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T03:29:17.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-17 17:00:48
+)
+
+========END========
+2023-09-17 17:00:56
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T09:00:48.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 24
+                    [difference] => 1000.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 25
+                    [difference] => 1500.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1334,\"monthly_pay\":1333,\"_interest\":2000,\"total\":4000}","{\"combination\":25,\"down_payment\":1500,\"monthly_pay\":1500,\"_interest\":2000,\"total\":4500}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":4000,\"total\":6000}","{\"combination\":25,\"down_payment\":1085,\"monthly_pay\":1083,\"_interest\":4000,\"total\":6500}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":24,\"down_payment\":336,\"monthly_pay\":333,\"_interest\":1000,\"total\":3000}","{\"combination\":25,\"down_payment\":396,\"monthly_pay\":388,\"_interest\":1000,\"total\":3500}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-17 17:00:56
+)
+
+========END========

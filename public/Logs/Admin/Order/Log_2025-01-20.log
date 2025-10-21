@@ -1,0 +1,35 @@
+2025-01-20 09:04:40
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [payment_status] => 1
+            [delivery] => 1
+            [status] => 2
+            [price_review] => 0.01
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+        )
+
+    [OrderInsdata] => Array
+        (
+        )
+
+    [installment] => Array
+        (
+        )
+
+    [installment_detail] => Array
+        (
+        )
+
+    [datetime] => 2025-01-20 09:04:40
+)
+
+========END========

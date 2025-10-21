@@ -1,0 +1,444 @@
+2024-12-26 06:24:35
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 17
+            [is_delete] => 1
+            [updated_at] => 2024-12-26 06:24:35
+        )
+
+    [datetime] => 2024-12-26 06:24:35
+)
+
+========END========
+2024-12-26 06:24:49
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 06:24:49
+)
+
+========END========
+2024-12-26 07:34:52
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 3
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 07:34:52
+)
+
+========END========
+2024-12-26 08:28:57
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 39
+            [status] => 2
+            [category_id] => 13
+            [product_no] => TRON001
+            [price] => 2.000000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["11"]
+            [image] => http://192.168.18.244:18101/show?product=TRON001&key=0
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-09-13T10:47:36.000000Z
+            [updated_at] => 2024-12-16T02:27:24.000000Z
+            [deleted_at] => 2024-12-16 02:27:24
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 2.000000
+            [product_name] => Tron Test
+            [category_name] => 限時出清
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 2.000000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:28:57
+)
+
+========END========
+2024-12-26 08:29:01
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 39
+            [status] => 2
+            [category_id] => 13
+            [product_no] => TRON001
+            [price] => 2.000000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["11"]
+            [image] => http://192.168.18.244:18101/show?product=TRON001&key=0
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-09-13T10:47:36.000000Z
+            [updated_at] => 2024-12-16T02:27:24.000000Z
+            [deleted_at] => 2024-12-16 02:27:24
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 2.000000
+            [product_name] => Tron Test
+            [category_name] => 限時出清
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 2.000000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:29:01
+)
+
+========END========
+2024-12-26 08:29:03
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 39
+            [status] => 2
+            [category_id] => 13
+            [product_no] => TRON001
+            [price] => 2.000000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["11"]
+            [image] => http://192.168.18.244:18101/show?product=TRON001&key=0
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-09-13T10:47:36.000000Z
+            [updated_at] => 2024-12-16T02:27:24.000000Z
+            [deleted_at] => 2024-12-16 02:27:24
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 2.000000
+            [product_name] => Tron Test
+            [category_name] => 限時出清
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 2.000000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:29:03
+)
+
+========END========
+2024-12-26 08:29:04
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 39
+            [status] => 2
+            [category_id] => 13
+            [product_no] => TRON001
+            [price] => 2.000000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["11"]
+            [image] => http://192.168.18.244:18101/show?product=TRON001&key=0
+            [contents] => 
+            [shoppingGuidelines] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-09-13T10:47:36.000000Z
+            [updated_at] => 2024-12-16T02:27:24.000000Z
+            [deleted_at] => 2024-12-16 02:27:24
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 2.000000
+            [product_name] => Tron Test
+            [category_name] => 限時出清
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 2.000000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:29:04
+)
+
+========END========
+2024-12-26 08:31:43
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 19
+            [is_delete] => 1
+            [updated_at] => 2024-12-26 08:31:43
+        )
+
+    [datetime] => 2024-12-26 08:31:43
+)
+
+========END========
+2024-12-26 08:44:58
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:44:58
+)
+
+========END========
+2024-12-26 08:46:29
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:46:29
+)
+
+========END========
+2024-12-26 08:46:31
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-26 08:46:31
+)
+
+========END========

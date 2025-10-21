@@ -1,0 +1,144 @@
+2024-09-13 11:26:10
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ANM240913YEW
+            [m_id] => 7
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 15
+            [price_review] => 15
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 0.00
+            [interest_type] => 1
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 151
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 5
+            [down_payment] => 5
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 151
+            [p_id] => 39
+            [pc_id] => 0
+            [product_no] => TRON001
+            [name] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [price] => 15
+            [price_review] => 15
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 151
+            [m_id] => 7
+            [name] => 測試1
+            [birth] => 1995-01-01
+            [TWID] => N120000001
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975673906
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-09-13 11:26:10
+)
+
+========END========
+2024-09-13 11:29:39
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 130
+            [birth] => 1995-01-01
+            [TWID] => N120000001
+            [phone] => 0975673906
+            [email] => 
+            [resident_addr] => 南投縣仁愛鄉wwwww
+            [current_addr] => 南投縣仁愛鄉wwwww
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2024-09-13 11:29:39
+)
+
+========END========
+2024-09-13 11:30:08
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 130
+            [receiverData] => {"has_taxID":0,"name":"測試1","tel":null,"phone":"0975673906","addr":"台北市大安區wwwww","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"wwwww"}
+            [contactData] => {"secret":1,"name1":"eee","relationship1":"eee","tel1":null,"phone1":"0911111111","phone2":"0911111111","relationship2":"eee","name2":"eee"}
+        )
+
+    [datetime] => 2024-09-13 11:30:08
+)
+
+========END========
+2024-09-13 11:32:12
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 130
+            [TWID_county] => 彰縣
+            [TWID_date] => 51/7/3
+            [TWID_type] => 2
+            [image] => {"front":"Order\/ANM240913YEW\/front_1726198332.png","back":"Order\/ANM240913YEW\/back_1726198332.png"}
+        )
+
+    [datetime] => 2024-09-13 11:32:12
+)
+
+========END========
+2024-09-13 11:32:59
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 130
+            [image] => {"back":"Order\/ANM240913YEW\/back_1726198332.png","front":"Order\/ANM240913YEW\/front_1726198332.png","signature":"Order\/ANM240913YEW\/sign_1726198379.png"}
+        )
+
+    [datetime] => 2024-09-13 11:32:59
+)
+
+========END========

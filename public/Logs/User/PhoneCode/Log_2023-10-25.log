@@ -1,0 +1,34 @@
+2023-10-25 10:25:32
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => LGV9S3IlrMDQk5KGcqjAMw==
+            [start_time] => 2023-10-25 10:25:31
+            [end_time] => 2023-10-25 10:30:31
+        )
+
+    [code] => 374956
+    [datetime] => 2023-10-25 10:25:32
+)
+
+========END========
+2023-10-25 10:31:59
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => eu2PSQUl5PWQostAR1is5w==
+            [start_time] => 2023-10-25 10:31:58
+            [end_time] => 2023-10-25 10:36:58
+        )
+
+    [code] => 364008
+    [datetime] => 2023-10-25 10:31:59
+)
+
+========END========

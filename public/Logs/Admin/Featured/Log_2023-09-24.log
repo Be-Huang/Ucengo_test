@@ -1,0 +1,42 @@
+2023-09-24 21:40:59
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 6
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-09-24 21:40:59
+)
+
+========END========
+2023-09-24 22:30:54
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 5
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-09-24 22:30:54
+)
+
+========END========
+2023-09-24 22:30:58
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 5
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-09-24 22:30:58
+)
+
+========END========

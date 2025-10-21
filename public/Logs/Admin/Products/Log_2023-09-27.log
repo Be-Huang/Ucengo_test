@@ -1,0 +1,227 @@
+2023-09-27 10:20:45
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [status] => 2
+            [category_id] => 1
+            [product_no] => shop01
+            [price] => 40000
+            [fee] => 10.00
+            [fee_type] => 2
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                    [2] => 3
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 0, "image": "products/shop01/shop01_1695611391_0.png"}, {"main": 1, "image": "products/shop01/shop01_1695611391_1.png"}]
+            [contents] => <p>1111111</p>
+<p>&nbsp;</p>
+<p><img title="記事本.jpeg" src="../../storage/tinymce/GvgE4CxxaOL2G1gIwMWPlsFrPZbAcyX792wrhINh.jpg" alt="" width="500" height="500"></p>
+            [shoppingGuidelines] => <p>1111</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-09-25T03:09:51.000000Z
+            [updated_at] => 2023-09-26T09:46:04.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => Iphone 15pro
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => Iphone 15pro
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Iphone 15pro
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => Iphone 15pro
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 0
+                            [image] => http://139.59.115.174/show?product=shop01&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174/show?product=shop01&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 23
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 24
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 25
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 41
+                                    [p_id] => 4
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T09:21:00.000000Z
+                                    [updated_at] => 2023-09-25T09:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 28
+                                    [p_id] => 4
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-25T03:09:00.000000Z
+                                    [updated_at] => 2023-09-25T03:09:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 6
+                    [name] => Iphone 15pro
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => Iphone 15pro
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 8
+                    [name] => Iphone 15pro
+                    [lang_id] => 3
+                )
+
+            [3] => Array
+                (
+                    [id] => 9
+                    [name] => Iphone 15pro
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-09-27 10:20:45
+)
+
+========END========

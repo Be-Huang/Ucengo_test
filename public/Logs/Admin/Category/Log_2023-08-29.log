@@ -1,0 +1,669 @@
+2023-08-29 10:55:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => 
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+        )
+
+    [datetime] => 2023-08-29 10:55:26
+)
+
+========END========
+2023-08-29 11:38:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => 
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [mall_id] => 8
+                    [name] => MONKEY
+                    [lang_id] => 4
+                    [created_at] => 2023-08-29 11:38
+                    [updated_at] => 2023-08-29 11:38
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:38:24
+)
+
+========END========
+2023-08-29 11:39:29
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => MONKEY
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子YA
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:39:29
+)
+
+========END========
+2023-08-29 11:39:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => MONKEY
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:39:34
+)
+
+========END========
+2023-08-29 11:44:04
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => MONKEY
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子2
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:44:04
+)
+
+========END========
+2023-08-29 11:46:59
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => MONKEY
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子3
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:46:59
+)
+
+========END========
+2023-08-29 11:48:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 7
+            [name] => 
+            [lang_id] => 2
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 山道猴子
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [mall_id] => 8
+                    [name] => MONKEY
+                    [lang_id] => 4
+                    [created_at] => 2023-08-29 11:48
+                    [updated_at] => 2023-08-29 11:48
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:48:32
+)
+
+========END========
+2023-08-29 11:48:44
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => 
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => 山道猴子3
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => 
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:48:44
+)
+
+========END========
+2023-08-29 11:48:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => 
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => 山道猴子1
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => 
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:48:52
+)
+
+========END========
+2023-08-29 11:50:12
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => 
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => 山道猴子31
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => 
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:50:12
+)
+
+========END========
+2023-08-29 11:51:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => 
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => 山道1猴子
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 7
+                    [name] => 
+                    [lang_id] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 9
+                    [name] => 
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 11:51:31
+)
+
+========END========
+2023-08-29 13:52:36
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [name] => 24H快速到貨2
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨2
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-29 13:52:36
+)
+
+========END========
+2023-08-29 13:52:41
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [name] => 24H快速到貨
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-29 13:52:41
+)
+
+========END========
+2023-08-29 13:53:17
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [name] => 24H快速到貨
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [mall_id] => 1
+                    [name] => 24時間迅速な到着
+                    [lang_id] => 4
+                    [created_at] => 2023-08-29 13:53
+                    [updated_at] => 2023-08-29 13:53
+                )
+
+        )
+
+    [datetime] => 2023-08-29 13:53:17
+)
+
+========END========
+2023-08-29 14:06:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 11
+            [name] => 24時間迅速な到着
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => 24H快速到貨
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 11
+                    [name] => 24時間迅速な到着
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 14:06:50
+)
+
+========END========
+2023-08-29 14:09:35
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => BWY2308299Y6
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [mall_id] => 9
+                    [name] => 台灣製造
+                    [lang_id] => 1
+                    [created_at] => 2023-08-29 14:09
+                    [updated_at] => 2023-08-29 14:09
+                )
+
+        )
+
+    [datetime] => 2023-08-29 14:09:35
+)
+
+========END========
+2023-08-29 14:09:44
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 12
+            [name] => 台灣製造
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 12
+                    [name] => 台灣製造
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-29 14:09:44
+)
+
+========END========
+2023-08-29 14:10:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [name] => 運動休閒
+            [lang_id] => 1
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => 運動休閒
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-08-29 14:10:06
+)
+
+========END========
+2023-08-29 14:10:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 9
+            [name] => MONKEY
+            [lang_id] => 4
+        )
+
+    [name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 8
+                    [name] => 汽車保養
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 9
+                    [name] => MONKEY
+                    [lang_id] => 4
+                )
+
+        )
+
+    [datetime] => 2023-08-29 14:10:48
+)
+
+========END========

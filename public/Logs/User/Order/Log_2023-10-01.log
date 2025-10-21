@@ -1,0 +1,239 @@
+2023-10-01 18:28:38
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => SEJ2310012TU
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1000
+            [price_review] => 1000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 6
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 666
+            [down_payment] => 668
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 6
+            [p_id] => 8
+            [pc_id] => 91
+            [product_no] => shop04
+            [name] => [{"name":"MLB2023搖頭娃娃","lang_id":1},{"name":"MLB2023搖頭娃娃","lang_id":1},{"name":"MLB2023搖頭娃娃","lang_id":1},{"name":"MLB2023搖頭娃娃","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色"},{"lang_id":2,"name":"綠色"},{"lang_id":3,"name":"Green"},{"lang_id":4,"name":"緑"}]
+            [price] => 2000
+            [price_review] => 2000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 6
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0968042783
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-01 18:28:38
+)
+
+========END========
+2023-10-01 18:28:59
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 6
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [phone] => 0968042783
+            [email] => 
+            [resident_addr] => 宜蘭縣頭城鎮sssss
+            [current_addr] => 台北市大安區sssss
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-01 18:28:59
+)
+
+========END========
+2023-10-01 18:41:04
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => ZNX231001TFS
+            [m_id] => 3
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 1
+            [fee] => 1000.00
+            [fee_type] => 1
+            [interest] => 1000.00
+            [interest_type] => 1
+            [interest_review] => 1000.00
+            [interest_type_review] => 1
+            [insurance] => 1000
+            [shipping_fee] => 120
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 7
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 7
+            [p_id] => 6
+            [pc_id] => 70
+            [product_no] => shop02
+            [name] => [{"name":"攜帶式水壺","lang_id":1},{"name":"携带式水壶","lang_id":2},{"name":"portable kettle","lang_id":3},{"name":"ポータブルケトル","lang_id":4}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 甲等"},{"lang_id":2,"name":"綠色 + 甲等"},{"lang_id":3,"name":"Green + 甲等"},{"lang_id":4,"name":"緑 + 甲等"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 7
+            [m_id] => 3
+            [name] => 彭于晏
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0968042783
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-10-01 18:41:04
+)
+
+========END========
+2023-10-01 18:41:23
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 7
+            [birth] => 1995-10-01
+            [TWID] => N126000000
+            [phone] => 0968042783
+            [email] => 
+            [resident_addr] => 新北市金山區吃
+            [current_addr] => 台北市大安區吃
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"3","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"2","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-10-01 18:41:23
+)
+
+========END========
+2023-10-01 18:42:40
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 7
+            [receiverData] => {"has_taxID":0,"name":"彭于晏","tel":null,"phone":"0968042783","addr":"台北市大安區","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":null}
+            [contactData] => {"secret":1,"name1":"乾乾乾","name2":"法法法","relationship1":"哈囉","relationship2":"哈囉","tel1":"0912121212","phone1":"0912121212","tel2":"0912121212","phone2":"0912121212"}
+        )
+
+    [datetime] => 2023-10-01 18:42:40
+)
+
+========END========
+2023-10-01 18:42:58
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 7
+            [TWID_county] => 基市
+            [TWID_date] => 35/7/5
+            [TWID_type] => 1
+            [image] => {"front":"Order\/ZNX231001TFS\/front_1696156978.png","back":"Order\/ZNX231001TFS\/back_1696156978.png"}
+        )
+
+    [datetime] => 2023-10-01 18:42:58
+)
+
+========END========
+2023-10-01 18:43:08
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 7
+            [image] => {"back":"Order\/ZNX231001TFS\/back_1696156978.png","front":"Order\/ZNX231001TFS\/front_1696156978.png","signature":"Order\/ZNX231001TFS\/sign_1696156988.png"}
+        )
+
+    [datetime] => 2023-10-01 18:43:08
+)
+
+========END========

@@ -1,0 +1,63 @@
+2023-09-25 14:13:43
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 30
+            [payment_date] => 2023-09-25
+            [payment] => 3000
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-09-25","payment":3000,"image":"Installment\/XBN230922Y5H\/Installment_1695622423.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-25 14:13:43
+)
+
+========END========
+2023-09-25 14:15:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 30
+            [payment_date] => 2023-09-25
+            [payment] => 200
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-09-25","payment":200,"image":"Installment\/XBN230922Y5H\/Installment_1695622507.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-25 14:15:07
+)
+
+========END========
+2023-09-25 14:18:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 30
+            [payment_date] => 2023-09-25
+            [payment] => 1000
+            [write_off_type] => 2
+            [write_off_Info] => {"period":3,"date":"2023-09-25","payment":1000,"image":"Installment\/XBN230922Y5H\/Installment_1695622693.png"}
+        )
+
+    [datas] => Array
+        (
+        )
+
+    [datetime] => 2023-09-25 14:18:13
+)
+
+========END========

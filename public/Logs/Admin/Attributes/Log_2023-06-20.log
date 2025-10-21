@@ -1,0 +1,957 @@
+2023-06-20 03:57:27
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 顏色
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [attr_id] => 1
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 2
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => RED
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 徐乃麟
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+            [4] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => BLUE
+                    [created_at] => 2023-06-20 03:57
+                    [updated_at] => 2023-06-20 03:57
+                )
+
+        )
+
+    [datetime] => 2023-06-20 03:57:27
+)
+
+========END========
+2023-06-20 04:00:21
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 顏色
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 04:00
+                    [updated_at] => 2023-06-20 04:00
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [attr_id] => 1
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 04:00
+                    [updated_at] => 2023-06-20 04:00
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => RED
+                    [created_at] => 2023-06-20 04:00
+                    [updated_at] => 2023-06-20 04:00
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 藍色
+                    [created_at] => 2023-06-20 04:00
+                    [updated_at] => 2023-06-20 04:00
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => BLUE
+                    [created_at] => 2023-06-20 04:00
+                    [updated_at] => 2023-06-20 04:00
+                )
+
+        )
+
+    [datetime] => 2023-06-20 04:00:21
+)
+
+========END========
+2023-06-20 05:38:33
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => COLOR
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => COLOR
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 3
+                    [name] => COLOR
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [attr_id] => 1
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => RED
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 綠色
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => GREEN
+                    [created_at] => 2023-06-20 05:38
+                    [updated_at] => 2023-06-20 05:38
+                )
+
+        )
+
+    [datetime] => 2023-06-20 05:38:33
+)
+
+========END========
+2023-06-20 05:51:16
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => COLOR
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => COLOR
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 3
+                    [name] => COLOR
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => RED
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 1
+                    [name] => 綠色
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 3
+                    [name] => GREEN
+                    [created_at] => 2023-06-20 05:51
+                    [updated_at] => 2023-06-20 05:51
+                )
+
+        )
+
+    [datetime] => 2023-06-20 05:51:16
+)
+
+========END========
+2023-06-20 05:53:49
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 顏色
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => Color
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 3
+                    [name] => Color
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [2] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 綠色
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => Green
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 3
+                    [name] => Red
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [4] => Array
+                (
+                    [attrd_id] => 4
+                    [lang_id] => 1
+                    [name] => 藍色
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+            [5] => Array
+                (
+                    [attrd_id] => 4
+                    [lang_id] => 3
+                    [name] => Blue
+                    [created_at] => 2023-06-20 05:53
+                    [updated_at] => 2023-06-20 05:53
+                )
+
+        )
+
+    [datetime] => 2023-06-20 05:53:49
+)
+
+========END========
+2023-06-20 05:55:04
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 顏色
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => Color
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 1
+                    [name] => 顏色
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [lang_id] => 3
+                    [name] => Color
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [2] => Array
+                (
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 1
+                    [name] => 綠色
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 1
+                    [lang_id] => 3
+                    [name] => Green
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 1
+                    [name] => 紅色
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 2
+                    [lang_id] => 3
+                    [name] => Red
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [4] => Array
+                (
+                    [attrd_id] => 3
+                    [lang_id] => 1
+                    [name] => 藍色
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+            [5] => Array
+                (
+                    [attrd_id] => 3
+                    [lang_id] => 3
+                    [name] => Blue
+                    [created_at] => 2023-06-20 05:55
+                    [updated_at] => 2023-06-20 05:55
+                )
+
+        )
+
+    [datetime] => 2023-06-20 05:55:04
+)
+
+========END========
+2023-06-20 08:23:38
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-06-20 08:23:38
+)
+
+========END========
+2023-06-20 08:26:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-06-20 08:26:08
+)
+
+========END========
+2023-06-20 08:27:11
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [datetime] => 2023-06-20 08:27:11
+)
+
+========END========
+2023-06-20 08:27:54
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-06-20 08:27:54
+)
+
+========END========
+2023-06-20 08:27:58
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-20 08:27:58
+)
+
+========END========
+2023-06-20 08:29:27
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2023-06-20 08:29:27
+)
+
+========END========
+2023-06-20 08:29:30
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-20 08:29:30
+)
+
+========END========
+2023-06-20 08:32:54
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-06-20 08:32:54
+)
+
+========END========
+2023-06-20 08:33:26
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-06-20 08:33:26
+)
+
+========END========
+2023-06-20 09:46:43
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => 顏色s
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 顏色s
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => Color
+                        )
+
+                )
+
+        )
+
+    [data_name] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 2
+                    [lang_id] => 1
+                    [name] => 顏色s
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 2
+                    [lang_id] => 3
+                    [name] => Color
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+        )
+
+    [detail] => Array
+        (
+            [0] => Array
+                (
+                    [attr_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+            [1] => Array
+                (
+                    [attr_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+        )
+
+    [detail_name] => Array
+        (
+            [0] => Array
+                (
+                    [attrd_id] => 4
+                    [lang_id] => 1
+                    [name] => 綠色
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+            [1] => Array
+                (
+                    [attrd_id] => 4
+                    [lang_id] => 3
+                    [name] => Green
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+            [2] => Array
+                (
+                    [attrd_id] => 5
+                    [lang_id] => 1
+                    [name] => 藍色
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+            [3] => Array
+                (
+                    [attrd_id] => 5
+                    [lang_id] => 3
+                    [name] => Blue
+                    [created_at] => 2023-06-20 09:46
+                    [updated_at] => 2023-06-20 09:46
+                )
+
+        )
+
+    [datetime] => 2023-06-20 09:46:43
+)
+
+========END========

@@ -1,0 +1,329 @@
+2023-10-13 10:15:15
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 10:15:15
+)
+
+========END========
+2023-10-13 11:00:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0968042783
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 11:00:48
+)
+
+========END========
+2023-10-13 13:46:43
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 170630
+        )
+
+    [datetime] => 2023-10-13 13:46:43
+)
+
+========END========
+2023-10-13 13:59:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0968042783
+                    [phone_verified] => 0
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 13:59:25
+)
+
+========END========
+2023-10-13 13:59:56
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 172704
+        )
+
+    [datetime] => 2023-10-13 13:59:56
+)
+
+========END========
+2023-10-13 13:59:58
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 13:59:58
+)
+
+========END========
+2023-10-13 14:21:59
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 733225
+        )
+
+    [datetime] => 2023-10-13 14:21:59
+)
+
+========END========
+2023-10-13 14:24:26
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 733225
+        )
+
+    [datetime] => 2023-10-13 14:24:26
+)
+
+========END========
+2023-10-13 14:25:27
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 733225
+        )
+
+    [datetime] => 2023-10-13 14:25:27
+)
+
+========END========
+2023-10-13 14:26:43
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 733225
+        )
+
+    [datetime] => 2023-10-13 14:26:43
+)
+
+========END========
+2023-10-13 14:36:42
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 370160
+        )
+
+    [datetime] => 2023-10-13 14:36:42
+)
+
+========END========
+2023-10-13 14:37:19
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 370160
+        )
+
+    [datetime] => 2023-10-13 14:37:19
+)
+
+========END========
+2023-10-13 14:37:58
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 251279
+        )
+
+    [datetime] => 2023-10-13 14:37:58
+)
+
+========END========
+2023-10-13 15:00:10
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 283401
+        )
+
+    [datetime] => 2023-10-13 15:00:10
+)
+
+========END========
+2023-10-13 15:01:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0988888888
+                    [phone_verified] => 0
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 15:01:32
+)
+
+========END========
+2023-10-13 15:02:08
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 283401
+        )
+
+    [datetime] => 2023-10-13 15:02:08
+)
+
+========END========
+2023-10-13 15:02:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0975269161
+                    [phone_verified] => 1
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 15:02:10
+)
+
+========END========
+2023-10-13 15:03:19
+Array
+(
+    [function] => checkPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975673906
+            [code] => 252437
+        )
+
+    [datetime] => 2023-10-13 15:03:19
+)
+
+========END========
+2023-10-13 15:31:06
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [name] => 彭于晏
+                    [birth] => 1995-10-05
+                    [TWID] => N126000000
+                    [phone] => 0975269161
+                    [phone_verified] => 0
+                    [type] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-13 15:31:06
+)
+
+========END========

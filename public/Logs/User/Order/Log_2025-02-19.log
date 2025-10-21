@@ -1,0 +1,103 @@
+2025-02-19 14:09:34
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => REQ2502196VX
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0.19
+            [price_review] => 0.19
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0.200000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 32
+                    [p_id] => 43
+                    [pc_id] => 376
+                    [product_no] => SANO
+                    [name] => [{"name":"SAN ORIGIN","lang_id":1},{"name":"SAN ORIGIN","lang_id":2},{"name":"SAN ORIGIN","lang_id":3},{"name":"SAN ORIGIN","lang_id":4},{"name":"SAN ORIGIN","lang_id":5},{"name":"SAN ORIGIN","lang_id":6},{"name":"SAN ORIGIN","lang_id":7}]
+                    [attributeData] => [{"name":"XL","lang_id":1},{"name":"XL","lang_id":2},{"name":"XL","lang_id":3},{"name":"XL","lang_id":4},{"name":"XL","lang_id":5},{"name":"XL","lang_id":6},{"name":"XL","lang_id":7}]
+                    [price] => 0.19
+                    [price_review] => 0.19
+                    [symbol] => USDT
+                    [num] => 1
+                    [created_at] => 2025-02-19 14:09
+                    [updated_at] => 2025-02-19 14:09
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 32
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-02-19 14:09:34
+)
+
+========END========
+2025-02-19 14:15:52
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 24
+            [birth] => 1993-11-23
+            [phone] => 0900000001
+            [email] => 
+            [current_addr] => 宜蘭縣壯圍鄉eeeee
+            [current_tel] => 
+            [receiverData] => {"has_taxID":0,"taxID":null,"need_carrier":0,"receiver_name":"Erasmo Ramirez","receiver_tel":null,"receiver_phone":"0900000001","addr":"宜蘭縣壯圍鄉eeeee","receiver_county":"宜蘭縣","receiver_district":"壯圍鄉","receiver_addr":"eeeee"}
+        )
+
+    [datetime] => 2025-02-19 14:15:52
+)
+
+========END========
+2025-02-19 14:18:18
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 24
+            [image] => {"signature":"Order\/REQ2502196VX\/sign_1739945898.png"}
+        )
+
+    [datetime] => 2025-02-19 14:18:18
+)
+
+========END========

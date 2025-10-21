@@ -1,0 +1,115 @@
+2025-05-07 16:50:53
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [code] => TEST005
+            [type] => 3
+            [category_id] => 7
+            [product_id] => 43
+            [redeemable_times] => 10
+            [redeemed_times] => 0
+            [amount] => 20
+            [symbol] => USDT
+            [date_start] => 2025-05-07
+            [date_end] => 2025-06-07 23:59:59
+            [exception] => []
+            [ary_exception] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-05-07 16:50:53
+)
+
+========END========
+2025-05-07 16:51:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 7
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 10
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => [{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-04-28T06:49:52.000000Z
+            [deleted_at] => 2025-04-28 14:49:52
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+            [ary_exception_info] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-05-07 16:51:26
+)
+
+========END========
+2025-05-07 16:52:32
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [code] => TEST004
+            [type] => 2
+            [category_id] => 7
+            [product_id] => -99
+            [redeemable_times] => 10
+            [redeemed_times] => 10
+            [amount] => 300.000000
+            [symbol] => USDT
+            [exception] => [{"id":6,"name":"攜帶式水壺","product_no":"shop02"}]
+            [date_start] => 2025-04-28
+            [date_end] => 2025-05-10 23:59:59
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-04-28T06:04:38.000000Z
+            [updated_at] => 2025-05-07T08:51:26.000000Z
+            [deleted_at] => 2025-05-07 16:51:26
+            [ary_exception] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 6
+                            [name] => 攜帶式水壺
+                            [product_no] => shop02
+                        )
+
+                )
+
+            [ary_exception_info] => Array
+                (
+                )
+
+        )
+
+    [datetime] => 2025-05-07 16:52:32
+)
+
+========END========

@@ -1,0 +1,1007 @@
+2023-09-21 13:49:31
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => HJZ230921D5H
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 12
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 12
+            [p_id] => 2
+            [pc_id] => 2
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 128G"},{"lang_id":2,"name":"藍色 + 128G"},{"lang_id":3,"name":"Blue + 128G"},{"lang_id":4,"name":"青 + 128G"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 12
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 13:49:31
+)
+
+========END========
+2023-09-21 14:07:35
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => TEK230921VAU
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 13
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 13
+            [p_id] => 2
+            [pc_id] => 2
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 128G"},{"lang_id":2,"name":"藍色 + 128G"},{"lang_id":3,"name":"Blue + 128G"},{"lang_id":4,"name":"青 + 128G"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 13
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 14:07:35
+)
+
+========END========
+2023-09-21 14:12:31
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => YAT2309213PE
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 14
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 14
+            [p_id] => 2
+            [pc_id] => 4
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 256G"},{"lang_id":2,"name":"綠色 + 256G"},{"lang_id":3,"name":"Green + 256G"},{"lang_id":4,"name":"緑 + 256G"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 14
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 14:12:31
+)
+
+========END========
+2023-09-21 14:15:51
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JCU230921S82
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 15
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 15
+            [p_id] => 2
+            [pc_id] => 2
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 128G"},{"lang_id":2,"name":"藍色 + 128G"},{"lang_id":3,"name":"Blue + 128G"},{"lang_id":4,"name":"青 + 128G"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 15
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 14:15:51
+)
+
+========END========
+2023-09-21 14:19:11
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 13
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市大安區rrrrrrr
+            [current_addr] => 台北市大安區rrrrrrr
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"2","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-09-21 14:19:11
+)
+
+========END========
+2023-09-21 14:20:30
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 13
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區rrrrrrr","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"rrrrrrr"}
+            [contactData] => {"secret":1,"name1":"wwww","relationship1":"wwww","tel1":"0099223344","phone1":"0922334455","phone2":"0922334455","name2":"2222","relationship2":"3333","tel2":"4444"}
+        )
+
+    [datetime] => 2023-09-21 14:20:30
+)
+
+========END========
+2023-09-21 14:25:01
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 13
+            [TWID_county] => 北市
+            [TWID_date] => 32/3/3
+            [TWID_type] => 3
+            [image] => {"front":"Order\/JCU230921S82\/front_1695277501.png","back":"Order\/JCU230921S82\/back_1695277501.png","secondfront":"Order\/JCU230921S82\/secondfront_1695277501.png","secondback":"Order\/JCU230921S82\/secondback_1695277501.png"}
+        )
+
+    [datetime] => 2023-09-21 14:25:01
+)
+
+========END========
+2023-09-21 14:25:33
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 13
+            [image] => {"back":"Order\/JCU230921S82\/back_1695277501.png","front":"Order\/JCU230921S82\/front_1695277501.png","secondback":"Order\/JCU230921S82\/secondback_1695277501.png","secondfront":"Order\/JCU230921S82\/secondfront_1695277501.png","signature":"Order\/JCU230921S82\/sign_1695277533.png"}
+        )
+
+    [datetime] => 2023-09-21 14:25:33
+)
+
+========END========
+2023-09-21 14:42:50
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => FTA230921SXA
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 16
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 16
+            [p_id] => 2
+            [pc_id] => 3
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 128G"},{"lang_id":2,"name":"黑色 + 128G"},{"lang_id":3,"name":"Black + 128G"},{"lang_id":4,"name":"黒 + 128G"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 16
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 14:42:50
+)
+
+========END========
+2023-09-21 14:43:10
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 14
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 桃園市楊梅區444444
+            [current_addr] => 台北市大安區444444
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-09-21 14:43:10
+)
+
+========END========
+2023-09-21 14:44:39
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 14
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區444444","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"444444"}
+            [contactData] => {"secret":"0","name1":"TE","name2":"ES","relationship2":"333","relationship1":"222","tel1":"0911223344","phone1":"0911223344","tel2":"0911223344","phone2":"0911223344"}
+        )
+
+    [datetime] => 2023-09-21 14:44:39
+)
+
+========END========
+2023-09-21 14:45:24
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 14
+            [TWID_county] => 桃縣
+            [TWID_date] => 31/10/4
+            [TWID_type] => 2
+            [image] => {"front":"Order\/FTA230921SXA\/front_1695278724.png","back":"Order\/FTA230921SXA\/back_1695278724.png","secondfront":"Order\/FTA230921SXA\/secondfront_1695278724.png","secondback":"Order\/FTA230921SXA\/secondback_1695278724.png"}
+        )
+
+    [datetime] => 2023-09-21 14:45:24
+)
+
+========END========
+2023-09-21 14:45:34
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 14
+            [image] => {"back":"Order\/FTA230921SXA\/back_1695278724.png","front":"Order\/FTA230921SXA\/front_1695278724.png","secondback":"Order\/FTA230921SXA\/secondback_1695278724.png","secondfront":"Order\/FTA230921SXA\/secondfront_1695278724.png","signature":"Order\/FTA230921SXA\/sign_1695278734.png"}
+        )
+
+    [datetime] => 2023-09-21 14:45:34
+)
+
+========END========
+2023-09-21 14:46:23
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 14
+            [image] => {"back":"Order\/FTA230921SXA\/back_1695278724.png","front":"Order\/FTA230921SXA\/front_1695278724.png","signature":"Order\/FTA230921SXA\/sign_1695278783.png","secondback":"Order\/FTA230921SXA\/secondback_1695278724.png","secondfront":"Order\/FTA230921SXA\/secondfront_1695278724.png"}
+        )
+
+    [datetime] => 2023-09-21 14:46:23
+)
+
+========END========
+2023-09-21 15:25:34
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => DSH2309213T7
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 17
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 17
+            [p_id] => 2
+            [pc_id] => 5
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 17
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 15:25:34
+)
+
+========END========
+2023-09-21 15:27:20
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => PAC230921P7A
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 3000
+            [price_review] => 3000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 2000.00
+            [interest_type] => 1
+            [interest_review] => 2000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 18
+            [period] => 3
+            [period_review] => 3
+            [monthly_payment] => 1000
+            [down_payment] => 1000
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 18
+            [p_id] => 2
+            [pc_id] => 5
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"}]
+            [price] => 3000
+            [price_review] => 3000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 18
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 15:27:20
+)
+
+========END========
+2023-09-21 15:43:48
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 16
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 新北市板橋區rrrrr
+            [current_addr] => 台北市大安區rrrrr
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => 1
+            [companyData] => {"jobtype":"2","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"2","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-09-21 15:43:48
+)
+
+========END========
+2023-09-21 15:44:20
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 16
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區rrrrr","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"rrrrr"}
+            [contactData] => {"secret":1,"name1":"TTTT","relationship1":"3333","name2":"DDDD","relationship2":"SSSS","tel1":"0912121122","phone1":"0988776655","phone2":"0988776655","tel2":"0988776655"}
+        )
+
+    [datetime] => 2023-09-21 15:44:20
+)
+
+========END========
+2023-09-21 15:44:46
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 16
+            [TWID_county] => 桃市
+            [TWID_date] => 35/10/7
+            [TWID_type] => 3
+            [image] => {"front":"Order\/PAC230921P7A\/front_1695282286.png","back":"Order\/PAC230921P7A\/back_1695282286.png","secondfront":"Order\/PAC230921P7A\/secondfront_1695282286.png","secondback":"Order\/PAC230921P7A\/secondback_1695282286.png"}
+        )
+
+    [datetime] => 2023-09-21 15:44:46
+)
+
+========END========
+2023-09-21 15:44:55
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 16
+            [image] => {"back":"Order\/PAC230921P7A\/back_1695282286.png","front":"Order\/PAC230921P7A\/front_1695282286.png","secondback":"Order\/PAC230921P7A\/secondback_1695282286.png","secondfront":"Order\/PAC230921P7A\/secondfront_1695282286.png","signature":"Order\/PAC230921P7A\/sign_1695282295.png"}
+        )
+
+    [datetime] => 2023-09-21 15:44:55
+)
+
+========END========
+2023-09-21 18:25:35
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => JFZ230921R2P
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 19
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 19
+            [p_id] => 2
+            [pc_id] => 2
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 128G"},{"lang_id":2,"name":"藍色 + 128G"},{"lang_id":3,"name":"Blue + 128G"},{"lang_id":4,"name":"青 + 128G"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 19
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 18:25:35
+)
+
+========END========
+2023-09-21 18:26:25
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 17
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市信義區rrrrrr
+            [current_addr] => 台北市大安區eeeeee
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => 1
+            [can_apply] => 1
+            [companyData] => {"jobtype":"4","company_name":"wwwww","company_tel":"1212121212","company_extension":null,"seniority_year":"3","seniority_month":"5","salary":"3.5","company_county":"新北市","company_district":"板橋區","company_addr":"444444"}
+            [bankData] => {"status":"99","card":"22222222222","bank":"104","bankMonth":"11","bankYear":"22"}
+        )
+
+    [datetime] => 2023-09-21 18:26:25
+)
+
+========END========
+2023-09-21 18:26:51
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 17
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區eeeeee","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"eeeeee"}
+            [contactData] => {"secret":1,"name1":"eeeeee","name2":"2222222","relationship1":"111","relationship2":"222","tel1":"0909090909","tel2":"0909090909","phone1":"0909090909","phone2":"0909090909"}
+        )
+
+    [datetime] => 2023-09-21 18:26:51
+)
+
+========END========
+2023-09-21 18:27:15
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 17
+            [TWID_county] => 北市
+            [TWID_date] => 32/3/4
+            [TWID_type] => 3
+            [image] => {"front":"Order\/JFZ230921R2P\/front_1695292035.png","back":"Order\/JFZ230921R2P\/back_1695292035.png","secondfront":"Order\/JFZ230921R2P\/secondfront_1695292035.png","secondback":"Order\/JFZ230921R2P\/secondback_1695292035.png"}
+        )
+
+    [datetime] => 2023-09-21 18:27:15
+)
+
+========END========
+2023-09-21 18:27:39
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 17
+            [image] => {"back":"Order\/JFZ230921R2P\/back_1695292035.png","front":"Order\/JFZ230921R2P\/front_1695292035.png","secondback":"Order\/JFZ230921R2P\/secondback_1695292035.png","secondfront":"Order\/JFZ230921R2P\/secondfront_1695292035.png","signature":"Order\/JFZ230921R2P\/sign_1695292059.png"}
+        )
+
+    [datetime] => 2023-09-21 18:27:39
+)
+
+========END========
+2023-09-21 18:40:41
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => KTE2309212AV
+            [m_id] => 2
+            [payment_status] => -99
+            [payment_type] => 1
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 5000
+            [price_review] => 5000
+            [price_type] => 1
+            [fee] => 0.00
+            [fee_type] => 1
+            [interest] => 4000.00
+            [interest_type] => 1
+            [interest_review] => 4000.00
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 20
+            [period] => 6
+            [period_review] => 6
+            [monthly_payment] => 833
+            [down_payment] => 835
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 20
+            [p_id] => 2
+            [pc_id] => 3
+            [product_no] => TEST1234
+            [name] => [{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1},{"name":"TEST","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"黑色 + 128G"},{"lang_id":2,"name":"黑色 + 128G"},{"lang_id":3,"name":"Black + 128G"},{"lang_id":4,"name":"黒 + 128G"}]
+            [price] => 5000
+            [price_review] => 5000
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 20
+            [m_id] => 2
+            [name] => 金小胖
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0975269161
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2023-09-21 18:40:41
+)
+
+========END========
+2023-09-21 18:40:55
+Array
+(
+    [function] => updateData
+    [status] => 2
+    [data] => Array
+        (
+            [id] => 18
+            [birth] => 2023-08-30
+            [TWID] => K121233445
+            [phone] => 0975269161
+            [email] => 
+            [resident_addr] => 台北市大安區ㄍ
+            [current_addr] => 台北市大安區ㄍ
+            [resident_tel] => 
+            [current_tel] => 
+            [type] => 3
+            [house_type] => -99
+            [can_apply] => 2
+            [companyData] => {"jobtype":"1","company_name":null,"company_tel":null,"company_extension":null,"seniority_year":null,"seniority_month":null,"salary":null,"company_county":"台北市","company_district":"大安區","company_addr":null}
+            [bankData] => {"status":"1","card":null,"bank":-99,"bankMonth":null,"bankYear":null}
+        )
+
+    [datetime] => 2023-09-21 18:40:55
+)
+
+========END========
+2023-09-21 18:41:27
+Array
+(
+    [function] => updateData
+    [status] => 3
+    [data] => Array
+        (
+            [id] => 18
+            [receiverData] => {"has_taxID":0,"name":"金小胖","tel":null,"phone":"0975269161","addr":"台北市大安區ㄍ","receiver_county":"台北市","receiver_district":"大安區","receiver_addr":"ㄍ"}
+            [contactData] => {"secret":1,"name1":"ＴＴＴ","name2":"ＲＲＲ","relationship1":"111","relationship2":"222","tel1":"0912121212","phone1":"0912121212","tel2":"0912121212","phone2":"0912121212"}
+        )
+
+    [datetime] => 2023-09-21 18:41:27
+)
+
+========END========
+2023-09-21 18:41:51
+Array
+(
+    [function] => updateData
+    [status] => 4
+    [data] => Array
+        (
+            [id] => 18
+            [TWID_county] => 北縣
+            [TWID_date] => 32/3/3
+            [TWID_type] => 2
+            [image] => {"front":"Order\/KTE2309212AV\/front_1695292911.png","back":"Order\/KTE2309212AV\/back_1695292911.png","secondfront":"Order\/KTE2309212AV\/secondfront_1695292911.png","secondback":"Order\/KTE2309212AV\/secondback_1695292911.png"}
+        )
+
+    [datetime] => 2023-09-21 18:41:51
+)
+
+========END========
+2023-09-21 18:41:58
+Array
+(
+    [function] => updateData
+    [status] => 5
+    [data] => Array
+        (
+            [id] => 18
+            [image] => {"back":"Order\/KTE2309212AV\/back_1695292911.png","front":"Order\/KTE2309212AV\/front_1695292911.png","secondback":"Order\/KTE2309212AV\/secondback_1695292911.png","secondfront":"Order\/KTE2309212AV\/secondfront_1695292911.png","signature":"Order\/KTE2309212AV\/sign_1695292918.png"}
+        )
+
+    [datetime] => 2023-09-21 18:41:58
+)
+
+========END========

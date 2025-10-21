@@ -1,0 +1,170 @@
+2023-09-17 00:01:13
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 7Ex0H4JDP+8BmnT16zv6qw==
+            [start_time] => 2023-09-17 00:01:12
+            [end_time] => 2023-09-17 00:06:12
+        )
+
+    [code] => 791547
+    [datetime] => 2023-09-17 00:01:13
+)
+
+========END========
+2023-09-17 00:02:11
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => LNoKB/KTr/NZeZzPIw7PPA==
+            [start_time] => 2023-09-17 00:02:10
+            [end_time] => 2023-09-17 00:07:10
+        )
+
+    [code] => 291082
+    [datetime] => 2023-09-17 00:02:11
+)
+
+========END========
+2023-09-17 00:14:12
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => Pm/3jpMQRHhsiS8QO45wqA==
+            [start_time] => 2023-09-17 00:14:11
+            [end_time] => 2023-09-17 00:19:11
+        )
+
+    [code] => 112770
+    [datetime] => 2023-09-17 00:14:12
+)
+
+========END========
+2023-09-17 00:14:16
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => l74i3wRjEKnKS+7WvcXzxA==
+            [start_time] => 2023-09-17 00:14:15
+            [end_time] => 2023-09-17 00:19:15
+        )
+
+    [code] => 325400
+    [datetime] => 2023-09-17 00:14:16
+)
+
+========END========
+2023-09-17 00:14:30
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 3Nc8wf2OqlWpUcnxcRNljA==
+            [start_time] => 2023-09-17 00:14:29
+            [end_time] => 2023-09-17 00:19:29
+        )
+
+    [code] => 370301
+    [datetime] => 2023-09-17 00:14:30
+)
+
+========END========
+2023-09-17 00:15:28
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => wMEU8K/WRTPQcU++rfDssA==
+            [start_time] => 2023-09-17 00:15:27
+            [end_time] => 2023-09-17 00:20:27
+        )
+
+    [code] => 378505
+    [datetime] => 2023-09-17 00:15:28
+)
+
+========END========
+2023-09-17 00:16:05
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => gtR2bZA4Q16aZfNwQFw7uA==
+            [start_time] => 2023-09-17 00:16:04
+            [end_time] => 2023-09-17 00:21:04
+        )
+
+    [code] => 158090
+    [datetime] => 2023-09-17 00:16:05
+)
+
+========END========
+2023-09-17 00:45:13
+Array
+(
+    [function] => sendSMS
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => le++pxmffkvSUhffW8jt7A==
+            [start_time] => 2023-09-17 00:45:12
+            [end_time] => 2023-09-17 00:50:12
+        )
+
+    [code] => 189839
+    [datetime] => 2023-09-17 00:45:13
+)
+
+========END========
+2023-09-17 01:27:20
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => 7S0RT9QhtXYkMlkllJ46vg==
+            [start_time] => 2023-09-17 01:27:19
+            [end_time] => 2023-09-17 01:32:19
+        )
+
+    [code] => 143962
+    [datetime] => 2023-09-17 01:27:20
+)
+
+========END========
+2023-09-17 01:34:03
+Array
+(
+    [function] => getPhoneVerified
+    [data] => Array
+        (
+            [phone] => 0975269161
+            [code] => SaGhZpvFyLMJxuOwbgNTxQ==
+            [start_time] => 2023-09-17 01:34:02
+            [end_time] => 2023-09-17 01:39:02
+        )
+
+    [code] => 971814
+    [datetime] => 2023-09-17 01:34:03
+)
+
+========END========

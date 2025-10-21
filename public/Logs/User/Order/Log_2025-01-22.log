@@ -1,0 +1,335 @@
+2025-01-22 02:58:42
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => UHJ250122T68
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 10
+            [price_review] => 10
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0.200000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 19
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":2},{"name":"Tron Test","lang_id":3},{"name":"Tron Test","lang_id":4},{"name":"Tron Test","lang_id":5},{"name":"Tron Test","lang_id":6},{"name":"Tron Test","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 5
+                    [created_at] => 2025-01-22 02:58
+                    [updated_at] => 2025-01-22 02:58
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 19
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-01-22 02:58:42
+)
+
+========END========
+2025-01-22 03:04:41
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => YQK250122N0D
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0
+            [price_review] => 0
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0.200000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 20
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":2},{"name":"Tron Test","lang_id":3},{"name":"Tron Test","lang_id":4},{"name":"Tron Test","lang_id":5},{"name":"Tron Test","lang_id":6},{"name":"Tron Test","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 5
+                    [created_at] => 2025-01-22 03:04
+                    [updated_at] => 2025-01-22 03:04
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 20
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-01-22 03:04:41
+)
+
+========END========
+2025-01-22 03:06:32
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => UPZ250122EUN
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 0
+            [price_review] => 0
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0.200000
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 21
+                    [p_id] => 39
+                    [pc_id] => 0
+                    [product_no] => TRON001
+                    [name] => [{"name":"Tron Test","lang_id":1},{"name":"Tron Test","lang_id":2},{"name":"Tron Test","lang_id":3},{"name":"Tron Test","lang_id":4},{"name":"Tron Test","lang_id":5},{"name":"Tron Test","lang_id":6},{"name":"Tron Test","lang_id":7}]
+                    [attributeData] => [{"name":null,"lang_id":1},{"name":null,"lang_id":2},{"name":null,"lang_id":3},{"name":null,"lang_id":4},{"name":null,"lang_id":5},{"name":null,"lang_id":6},{"name":null,"lang_id":7}]
+                    [price] => 2.000000
+                    [price_review] => 2.000000
+                    [symbol] => USDT
+                    [num] => 5
+                    [created_at] => 2025-01-22 03:06
+                    [updated_at] => 2025-01-22 03:06
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 21
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-01-22 03:06:32
+)
+
+========END========
+2025-01-22 03:06:55
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => UAH2501226E7
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1.9
+            [price_review] => 1.9
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 22
+                    [p_id] => 43
+                    [pc_id] => 376
+                    [product_no] => SANO
+                    [name] => [{"name":"SAN ORIGIN","lang_id":1},{"name":"SAN ORIGIN","lang_id":2},{"name":"SAN ORIGIN","lang_id":3},{"name":"SAN ORIGIN","lang_id":4},{"name":"SAN ORIGIN","lang_id":5},{"name":"SAN ORIGIN","lang_id":6},{"name":"SAN ORIGIN","lang_id":7}]
+                    [attributeData] => [{"name":"XL","lang_id":1},{"name":"XL","lang_id":2},{"name":"XL","lang_id":3},{"name":"XL","lang_id":4},{"name":"XL","lang_id":5},{"name":"XL","lang_id":6},{"name":"XL","lang_id":7}]
+                    [price] => 0.2
+                    [price_review] => 0.2
+                    [symbol] => USDT
+                    [num] => 10
+                    [created_at] => 2025-01-22 03:06
+                    [updated_at] => 2025-01-22 03:06
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 22
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-01-22 03:06:55
+)
+
+========END========
+2025-01-22 03:09:14
+Array
+(
+    [function] => produceCartOrder
+    [data] => Array
+        (
+            [order_no] => HPG250122TRY
+            [chain] => Tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 1.9
+            [price_review] => 1.9
+            [price_type] => 2
+            [fee] => 0
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [delivery_freight] => -99
+            [freight_no] => 
+            [reply] => 
+        )
+
+    [Detail] => Array
+        (
+            [0] => Array
+                (
+                    [o_id] => 23
+                    [p_id] => 43
+                    [pc_id] => 376
+                    [product_no] => SANO
+                    [name] => [{"name":"SAN ORIGIN","lang_id":1},{"name":"SAN ORIGIN","lang_id":2},{"name":"SAN ORIGIN","lang_id":3},{"name":"SAN ORIGIN","lang_id":4},{"name":"SAN ORIGIN","lang_id":5},{"name":"SAN ORIGIN","lang_id":6},{"name":"SAN ORIGIN","lang_id":7}]
+                    [attributeData] => [{"name":"XL","lang_id":1},{"name":"XL","lang_id":2},{"name":"XL","lang_id":3},{"name":"XL","lang_id":4},{"name":"XL","lang_id":5},{"name":"XL","lang_id":6},{"name":"XL","lang_id":7}]
+                    [price] => 0.19
+                    [price_review] => 0.19
+                    [symbol] => USDT
+                    [num] => 10
+                    [created_at] => 2025-01-22 03:09
+                    [updated_at] => 2025-01-22 03:09
+                )
+
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 23
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+        )
+
+    [datetime] => 2025-01-22 03:09:14
+)
+
+========END========

@@ -1,0 +1,171 @@
+2023-10-16 13:58:37
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [image] => "banner\/banner_1697435917.png"
+                    [is_life] => 1
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-09-25T02:59:44.000000Z
+                    [has_upload] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:58:37
+)
+
+========END========
+2023-10-16 13:58:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [is_life] => 0
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T05:58:37.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:58:50
+)
+
+========END========
+2023-10-16 14:39:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [is_life] => 1
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T05:58:50.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:39:34
+)
+
+========END========
+2023-10-16 14:41:58
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [is_life] => 0
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T06:39:34.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:41:58
+)
+
+========END========
+2023-10-16 14:42:14
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [is_life] => 1
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T06:41:58.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:42:14
+)
+
+========END========
+2023-10-16 14:42:31
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [image] => "banner\/banner_1697438551.png"
+                    [is_life] => 1
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T06:42:14.000000Z
+                    [has_upload] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:42:31
+)
+
+========END========
+2023-10-16 14:42:50
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [title] => TITLE
+                    [link] => https://google.com
+                    [image] => "banner\/banner_1697438569.png"
+                    [is_life] => 1
+                    [created_at] => 2023-08-31T02:09:23.000000Z
+                    [updated_at] => 2023-10-16T06:42:31.000000Z
+                    [has_upload] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:42:50
+)
+
+========END========

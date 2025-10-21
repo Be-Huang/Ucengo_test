@@ -1,0 +1,124 @@
+2023-10-16 16:28:31
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 91
+            [ecpay_info] => {"BankCode":"822","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCzt1HM001","PaymentType":"ATM_CHINATRUST","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"17835","TradeDate":"2023\/10\/16 16:28:30","TradeNo":"2310161628213901","vAccount":"9251232926319057","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"06F338FD41A5A88C9BAE4D719BD3428B5381565ECCC577B7A2FEF487FFB09FBB"}
+        )
+
+    [datetime] => 2023-10-16 16:28:31
+)
+
+========END========
+2023-10-16 16:28:33
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 91
+            [ecpay_info] => {"BankCode":"822","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCzt1HM001","PaymentType":"ATM_CHINATRUST","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"17835","TradeDate":"2023\/10\/16 16:28:30","TradeNo":"2310161628213901","vAccount":"9251232926319057","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"06F338FD41A5A88C9BAE4D719BD3428B5381565ECCC577B7A2FEF487FFB09FBB"}
+        )
+
+    [datetime] => 2023-10-16 16:28:33
+)
+
+========END========
+2023-10-16 16:28:59
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 1
+            [id] => 91
+            [payment_date] => 2023-10-16
+            [payment] => 17835
+            [ecpay_return] => {"PaymentType":"ATM_CHINATRUST","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/10\/16 16:28:59","TradeNo":"2310161628213901","TradeAmt":"17835","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"MAC231016WRCzt1HM001","CustomField4":null,"CheckMacValue":"D2798160B164C728AF9F765FE36F0B17956312CBF6A5CAFD15B2E46232F52F23","TradeDate":"2023\/10\/16 16:28:21","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-10-16 16:28:59
+)
+
+========END========
+2023-10-16 16:30:13
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 2
+            [id] => 92
+            [ecpay_info] => {"BankCode":"004","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRC79Vev002","PaymentType":"ATM_BOT","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"16833","TradeDate":"2023\/10\/16 16:30:12","TradeNo":"2310161630013918","vAccount":"3833573292238079","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"97BF07A9147AA905C8294BE8C0501F7FD7CD346C478292D647EF4AF509D172B3"}
+        )
+
+    [datetime] => 2023-10-16 16:30:13
+)
+
+========END========
+2023-10-16 16:30:15
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 2
+            [id] => 92
+            [ecpay_info] => {"BankCode":"004","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRC79Vev002","PaymentType":"ATM_BOT","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"16833","TradeDate":"2023\/10\/16 16:30:12","TradeNo":"2310161630013918","vAccount":"3833573292238079","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"97BF07A9147AA905C8294BE8C0501F7FD7CD346C478292D647EF4AF509D172B3"}
+        )
+
+    [datetime] => 2023-10-16 16:30:15
+)
+
+========END========
+2023-10-16 16:48:46
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 3
+            [id] => 93
+            [ecpay_info] => {"BankCode":"005","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCxwvBe003","PaymentType":"ATM_LAND","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"17133","TradeDate":"2023\/10\/16 16:48:45","TradeNo":"2310161648334058","vAccount":"5219229283170419","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"96AFFB138B87269320ED65781B2FCC257E9FC570C92CEF400BE48CF6B97070F6"}
+        )
+
+    [datetime] => 2023-10-16 16:48:46
+)
+
+========END========
+2023-10-16 16:48:48
+Array
+(
+    [function] => payRecord
+    [data] => Array
+        (
+            [period] => 3
+            [id] => 93
+            [ecpay_info] => {"BankCode":"005","ExpireDate":"2023\/10\/19","MerchantID":"2000132","MerchantTradeNo":"MAC231016WRCxwvBe003","PaymentType":"ATM_LAND","RtnCode":"2","RtnMsg":"Get VirtualAccount Succeeded","TradeAmt":"17133","TradeDate":"2023\/10\/16 16:48:45","TradeNo":"2310161648334058","vAccount":"5219229283170419","StoreID":null,"CustomField1":null,"CustomField2":null,"CustomField3":null,"CustomField4":null,"CheckMacValue":"96AFFB138B87269320ED65781B2FCC257E9FC570C92CEF400BE48CF6B97070F6"}
+        )
+
+    [datetime] => 2023-10-16 16:48:48
+)
+
+========END========
+2023-10-16 16:50:23
+Array
+(
+    [function] => payReturn
+    [data] => Array
+        (
+            [period] => 3
+            [id] => 93
+            [payment_date] => 2023-10-16
+            [payment] => 17133
+            [ecpay_return] => {"PaymentType":"ATM_LAND","RtnMsg":"付款成功","SimulatePaid":"1","CustomField2":null,"PaymentDate":"2023\/10\/16 16:50:23","TradeNo":"2310161648334058","TradeAmt":"17133","MerchantID":"2000132","StoreID":null,"CustomField3":null,"MerchantTradeNo":"MAC231016WRCxwvBe003","CustomField4":null,"CheckMacValue":"8BE40117405FA9A74C76CBEEA1D9E9013E4709F5E0DDDA2B28A1723D51425D0E","TradeDate":"2023\/10\/16 16:48:33","CustomField1":null,"RtnCode":"1","PaymentTypeChargeFee":"0"}
+        )
+
+    [datetime] => 2023-10-16 16:50:23
+)
+
+========END========

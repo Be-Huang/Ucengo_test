@@ -1,0 +1,90 @@
+2025-04-18 14:18:40
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [no] => PJN250408CT8
+            [o_id] => 46
+            [shipping_no] => rrrrr11222
+            [delivery_freight] => 1
+            [status] => 1
+            [apply_time] => 2025-04-08 15:54:04
+            [return_type] => 2
+            [reason] => ffff
+            [attached_image] => 
+            [reply] => 
+            [reply_time] => 
+            [refund_type] => -99
+            [created_at] => 2025-04-08T07:54:04.000000Z
+            [updated_at] => 2025-04-18T06:17:03.000000Z
+            [order_no] => DYT250227XPS
+            [freight_carrier] => 大榮貨運
+            [reply_user] => 1
+        )
+
+    [datetime] => 2025-04-18 14:18:40
+)
+
+========END========
+2025-04-18 14:19:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [no] => PJN250408CT8
+            [o_id] => 46
+            [shipping_no] => rrrrr11222
+            [delivery_freight] => 1
+            [status] => 2
+            [apply_time] => 2025-04-08 15:54:04
+            [return_type] => 2
+            [reason] => ffff
+            [attached_image] => 
+            [reply] => 
+            [reply_time] => 
+            [refund_type] => -99
+            [created_at] => 2025-04-08T07:54:04.000000Z
+            [updated_at] => 2025-04-18T06:18:40.000000Z
+            [order_no] => DYT250227XPS
+            [freight_carrier] => 大榮貨運
+            [reply_user] => 1
+        )
+
+    [datetime] => 2025-04-18 14:19:13
+)
+
+========END========
+2025-04-18 17:58:07
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [no] => UZX250409JNQ
+            [o_id] => 47
+            [shipping_no] => eeee4444
+            [delivery_freight] => 2
+            [status] => 0
+            [apply_time] => 2025-04-09 14:52:15
+            [return_type] => 1
+            [reason] => 1234567
+            [attached_image] => 
+            [reply] => TEST
+            [reply_time] => 
+            [refund_type] => -99
+            [created_at] => 2025-04-09T06:52:15.000000Z
+            [updated_at] => 2025-04-09T06:52:15.000000Z
+            [order_no] => SNR250303NTX
+            [freight_carrier] => 新竹貨運
+            [reply_user] => 1
+        )
+
+    [datetime] => 2025-04-18 17:58:07
+)
+
+========END========

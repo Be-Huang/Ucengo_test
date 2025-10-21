@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!--<link rel="stylesheet" href="dist/demo.css" />-->
+    <link rel="stylesheet" type="text/css" href="https://unpkg.com/plyr@3/dist/plyr.css">
+
+    <script src="https://cdn.plyr.io/3.4.6/plyr.js" type="text/javascript" ></script>
+    <!--<script src="dist/demo.js" crossorigin="anonymous"></script>-->
+</head>
+<body>
+
+  <video controls poster="https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-HD.jpg" id="player">
+    <source src="https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-1080p.mp4" type="video/mp4" size="1080">
+  </video>
+<script type="text/javascript">
+    const player = new Plyr(document.getElementById('player'));
+</script>
+</body>
+</html>
+
+

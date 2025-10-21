@@ -1,0 +1,487 @@
+2023-10-18 13:53:29
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [payment_status] => 1
+            [delivery] => 2
+            [status] => 1
+            [reply] => "2023-10-18 13:53:29|wwwwww"
+            [price_review] => 20000
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 73
+            [price_review] => 20000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 73
+            [period_review] => 24
+            [monthly_payment] => 833
+            [down_payment] => 841
+        )
+
+    [datetime] => 2023-10-18 13:53:29
+)
+
+========END========
+2023-10-18 13:53:55
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [payment_status] => 1
+            [delivery] => 2
+            [status] => 2
+            [reply] => "2023-10-18 13:53:29|wwwwww"
+            [price_review] => 20000
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 73
+            [price_review] => 20000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 73
+            [period_review] => 24
+            [monthly_payment] => 833
+            [down_payment] => 841
+        )
+
+    [datetime] => 2023-10-18 13:53:55
+)
+
+========END========
+2023-10-18 13:54:03
+Array
+(
+    [function] => loan
+    [data] => Array
+        (
+            [id] => 94
+            [payment_status] => 1
+            [delivery] => 2
+            [status] => 3
+            [reply] => "2023-10-18 13:53:29|wwwwww"
+            [price_review] => 20000
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [installment] => 17
+    [installment_detail] => Array
+        (
+            [0] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 1
+                    [monthly_pay] => 1841
+                    [deadline] => 2023-11-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [1] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 2
+                    [monthly_pay] => 833
+                    [deadline] => 2023-12-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [2] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 3
+                    [monthly_pay] => 833
+                    [deadline] => 2024-01-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [3] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 4
+                    [monthly_pay] => 833
+                    [deadline] => 2024-02-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [4] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 5
+                    [monthly_pay] => 833
+                    [deadline] => 2024-03-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [5] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 6
+                    [monthly_pay] => 833
+                    [deadline] => 2024-04-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [6] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 7
+                    [monthly_pay] => 833
+                    [deadline] => 2024-05-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [7] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 8
+                    [monthly_pay] => 833
+                    [deadline] => 2024-06-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [8] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 9
+                    [monthly_pay] => 833
+                    [deadline] => 2024-07-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [9] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 10
+                    [monthly_pay] => 833
+                    [deadline] => 2024-08-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [10] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 11
+                    [monthly_pay] => 833
+                    [deadline] => 2024-09-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [11] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 12
+                    [monthly_pay] => 833
+                    [deadline] => 2024-10-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [12] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 13
+                    [monthly_pay] => 833
+                    [deadline] => 2024-11-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [13] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 14
+                    [monthly_pay] => 833
+                    [deadline] => 2024-12-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [14] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 15
+                    [monthly_pay] => 833
+                    [deadline] => 2025-01-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [15] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 16
+                    [monthly_pay] => 833
+                    [deadline] => 2025-02-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [16] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 17
+                    [monthly_pay] => 833
+                    [deadline] => 2025-03-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [17] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 18
+                    [monthly_pay] => 833
+                    [deadline] => 2025-04-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [18] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 19
+                    [monthly_pay] => 833
+                    [deadline] => 2025-05-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [19] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 20
+                    [monthly_pay] => 833
+                    [deadline] => 2025-06-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [20] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 21
+                    [monthly_pay] => 833
+                    [deadline] => 2025-07-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [21] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 22
+                    [monthly_pay] => 833
+                    [deadline] => 2025-08-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [22] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 23
+                    [monthly_pay] => 833
+                    [deadline] => 2025-09-18|
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+            [23] => Array
+                (
+                    [installment_id] => 17
+                    [period] => 24
+                    [monthly_pay] => 833
+                    [deadline] => 2025-10-18
+                    [payment_date] => 
+                    [payment] => 
+                    [late_fee] => 0
+                    [write_off_type] => 0
+                    [is_delete] => 0
+                    [created_at] => 2023-10-18 13:54:03
+                    [updated_at] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-18 13:54:03
+)
+
+========END========
+2023-10-18 13:54:23
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 94
+            [payment_status] => 1
+            [delivery] => 2
+            [status] => 4
+            [reply] => "2023-10-18 13:53:29|wwwwww"
+            [price_review] => 20000
+            [interest_review] => 0.00
+            [interest_type_review] => 1
+        )
+
+    [Detaildata] => Array
+        (
+            [id] => 73
+            [price_review] => 20000
+        )
+
+    [Insdata] => Array
+        (
+            [id] => 73
+            [period_review] => 24
+            [monthly_payment] => 833
+            [down_payment] => 841
+        )
+
+    [datetime] => 2023-10-18 13:54:23
+)
+
+========END========

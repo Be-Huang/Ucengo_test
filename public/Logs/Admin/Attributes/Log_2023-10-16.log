@@ -1,0 +1,324 @@
+2023-10-16 13:50:59
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:50:59
+)
+
+========END========
+2023-10-16 13:55:33
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:55:33
+)
+
+========END========
+2023-10-16 13:55:34
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:55:34
+)
+
+========END========
+2023-10-16 13:55:58
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:55:58
+)
+
+========END========
+2023-10-16 13:56:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:56:08
+)
+
+========END========
+2023-10-16 13:56:09
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 13:56:09
+)
+
+========END========
+2023-10-16 14:22:15
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:22:15
+)
+
+========END========
+2023-10-16 14:22:58
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:22:58
+)
+
+========END========
+2023-10-16 14:26:40
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:26:40
+)
+
+========END========
+2023-10-16 14:26:46
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 14:26:46
+)
+
+========END========
+2023-10-16 16:23:58
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 16:23:58
+)
+
+========END========
+2023-10-16 16:29:41
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 16:29:41
+)
+
+========END========
+2023-10-16 16:49:43
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 16:49:43
+)
+
+========END========
+2023-10-16 17:10:05
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:10:05
+)
+
+========END========
+2023-10-16 17:10:12
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:10:12
+)
+
+========END========
+2023-10-16 17:10:13
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:10:13
+)
+
+========END========
+2023-10-16 17:10:23
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:10:23
+)
+
+========END========
+2023-10-16 17:10:24
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [is_life] => 1
+                )
+
+        )
+
+    [datetime] => 2023-10-16 17:10:24
+)
+
+========END========

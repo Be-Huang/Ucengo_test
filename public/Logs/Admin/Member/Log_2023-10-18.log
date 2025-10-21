@@ -1,0 +1,96 @@
+2023-10-18 15:51:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [id] => 3
+                    [member_no] => 9E12LE39AP
+                    [name] => 彭于晏1
+                    [birth] => 1968-07-10
+                    [TWID] => N126000000
+                    [phone] => 0944444444
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => harry123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$u1tpkElEMr9XjoR3zOKgKOxEz1yOvhAQJaeU6ET2hyvpx7cmJibri
+                    [remark] => test123123123
+                    [created_at] => 2023-09-18T07:17:45.000000Z
+                    [updated_at] => 2023-10-13T07:39:34.000000Z
+                    [create_at] => 2023-09-18 15:17:45
+                )
+
+        )
+
+    [datetime] => 2023-10-18 15:51:35
+)
+
+========END========
+2023-10-18 15:51:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [id] => 3
+                    [member_no] => 9E12LE39AP
+                    [name] => 彭于晏1
+                    [birth] => 1968-07-10
+                    [TWID] => M120000000
+                    [phone] => 0944444444
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => harry123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$u1tpkElEMr9XjoR3zOKgKOxEz1yOvhAQJaeU6ET2hyvpx7cmJibri
+                    [remark] => test123123123
+                    [created_at] => 2023-09-18T07:17:45.000000Z
+                    [updated_at] => 2023-10-18T07:51:35.000000Z
+                    [create_at] => 2023-09-18 15:17:45
+                )
+
+        )
+
+    [datetime] => 2023-10-18 15:51:46
+)
+
+========END========
+2023-10-18 17:42:29
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 3
+            [info] => Array
+                (
+                    [id] => 3
+                    [member_no] => 9E12LE39AP
+                    [name] => 彭于晏
+                    [birth] => 1968-07-10
+                    [TWID] => M120000000
+                    [phone] => 0944444444
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => harry123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$u1tpkElEMr9XjoR3zOKgKOxEz1yOvhAQJaeU6ET2hyvpx7cmJibri
+                    [remark] => test123123123
+                    [created_at] => 2023-09-18T07:17:45.000000Z
+                    [updated_at] => 2023-10-18T07:51:46.000000Z
+                    [create_at] => 2023-09-18 15:17:45
+                )
+
+        )
+
+    [datetime] => 2023-10-18 17:42:29
+)
+
+========END========

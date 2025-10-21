@@ -1,0 +1,120 @@
+2023-08-31 11:47:34
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MALL A
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MALL A
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 1
+                    [p_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-31 11:47
+                    [updated_at] => 2023-08-31 11:47
+                )
+
+        )
+
+    [datetime] => 2023-08-31 11:47:34
+)
+
+========END========
+2023-08-31 11:54:25
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MALL B
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MALL B
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 2
+                    [p_id] => 2
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-31 11:54
+                    [updated_at] => 2023-08-31 11:54
+                )
+
+        )
+
+    [datetime] => 2023-08-31 11:54:25
+)
+
+========END========
+2023-08-31 15:54:54
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 2
+            [is_delete] => 1
+        )
+
+    [datetime] => 2023-08-31 15:54:54
+)
+
+========END========

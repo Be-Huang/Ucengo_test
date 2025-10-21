@@ -1,0 +1,26 @@
+2023-10-16 11:24:58
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [email] => service@8899.com.tw
+                    [phone] => 04-2566-8899
+                    [facebook] => FlyPay粉絲專頁
+                    [line] => FlyPay_8899
+                    [instagram] => FlyPay_8899
+                    [created_at] => 2023-02-01T08:12:35.000000Z
+                    [updated_at] => 2023-09-25T02:18:54.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-10-16 11:24:58
+)
+
+========END========

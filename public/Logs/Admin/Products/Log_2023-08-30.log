@@ -1,0 +1,198 @@
+2023-08-30 14:03:54
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MAIL2
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MAIL2
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 5
+                    [p_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30 14:03
+                    [updated_at] => 2023-08-30 14:03
+                )
+
+        )
+
+    [datetime] => 2023-08-30 14:03:54
+)
+
+========END========
+2023-08-30 14:04:17
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MAIL2
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MAIL2
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 6
+                    [p_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30 14:04
+                    [updated_at] => 2023-08-30 14:04
+                )
+
+        )
+
+    [datetime] => 2023-08-30 14:04:17
+)
+
+========END========
+2023-08-30 14:06:26
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MALL A
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MALL A
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [ary_detail] => Array
+        (
+            [0] => Array
+                (
+                    [f_id] => 1
+                    [p_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30 14:06
+                    [updated_at] => 2023-08-30 14:06
+                )
+
+        )
+
+    [datetime] => 2023-08-30 14:06:26
+)
+
+========END========
+2023-08-30 14:28:09
+Array
+(
+    [function] => saveFeatureData
+    [data] => Array
+        (
+            [name] => MALL B
+            [is_life] => 0
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => MALL B
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [is_delete] => 0
+        )
+
+    [datetime] => 2023-08-30 14:28:09
+)
+
+========END========

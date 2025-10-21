@@ -1,0 +1,154 @@
+2024-11-15 05:50:50
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2024-11-15 05:50:50
+)
+
+========END========
+2024-11-15 05:50:56
+Array
+(
+    [function] => changeDetailLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2024-11-15 05:50:56
+)
+
+========END========
+2024-11-15 05:51:02
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 1
+            [is_delete] => 1
+        )
+
+    [datetime] => 2024-11-15 05:51:02
+)
+
+========END========
+2024-11-15 06:58:13
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [customize_id] => WYF2411150W4
+            [is_delete] => 0
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 19
+                    [name] => 333333
+                    [lang_id] => 1
+                    [created_at] => 2024-11-15 06:58
+                    [updated_at] => 2024-11-15 06:58
+                )
+
+            [1] => Array
+                (
+                    [category_id] => 19
+                    [name] => 11111
+                    [lang_id] => 2
+                    [created_at] => 2024-11-15 06:58
+                    [updated_at] => 2024-11-15 06:58
+                )
+
+        )
+
+    [datetime] => 2024-11-15 06:58:13
+)
+
+========END========
+2024-11-15 06:58:30
+Array
+(
+    [function] => deleteData
+    [data] => Array
+        (
+            [id] => 19
+            [info] => Array
+                (
+                    [is_delete] => 1
+                )
+
+        )
+
+    [datetime] => 2024-11-15 06:58:30
+)
+
+========END========
+2024-11-15 08:08:47
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [is_life] => 1
+            [_name] => Array
+                (
+                    [1] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [name] => 
+                        )
+
+                    [5] => Array
+                        (
+                            [name] => 
+                        )
+
+                )
+
+            [customize_id] => UQB241115289
+            [is_delete] => 0
+        )
+
+    [$name] => Array
+        (
+            [0] => Array
+                (
+                    [category_id] => 21
+                    [name] => TEST
+                    [lang_id] => 1
+                    [created_at] => 2024-11-15 08:08
+                    [updated_at] => 2024-11-15 08:08
+                )
+
+        )
+
+    [datetime] => 2024-11-15 08:08:47
+)
+
+========END========

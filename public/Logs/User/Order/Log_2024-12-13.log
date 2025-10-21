@@ -1,0 +1,144 @@
+2024-12-13 03:23:36
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => GUZ241213JFG
+            [chain] => tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 2
+            [fee] => 1000.000000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 120.000000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 154
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+            [symbol] => USDT
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 154
+            [p_id] => 6
+            [pc_id] => 70
+            [product_no] => shop02
+            [name] => [{"name":"攜帶式水壺","lang_id":1},{"name":"携带式水壶","lang_id":2},{"name":"portable kettle","lang_id":3},{"name":"ポータブルケトル","lang_id":4},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 甲等"},{"lang_id":2,"name":"綠色 + 甲等"},{"lang_id":3,"name":"Green + 甲等"},{"lang_id":4,"name":"緑 + 甲等"},{"lang_id":5,"name":"綠色 + 甲等"},{"lang_id":6,"name":"綠色 + 甲等"},{"lang_id":7,"name":"綠色 + 甲等"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 154
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-13 03:23:36
+)
+
+========END========
+2024-12-13 03:23:37
+Array
+(
+    [function] => produceOrder
+    [data] => Array
+        (
+            [order_no] => CRQ2412135CB
+            [chain] => tron
+            [symbol] => USDT
+            [m_id] => 1
+            [payment_status] => -99
+            [payment_type] => 2
+            [delivery] => -99
+            [type] => 1
+            [status] => 0
+            [price] => 2000
+            [price_review] => 2000
+            [price_type] => 2
+            [fee] => 1000.000000
+            [fee_type] => 1
+            [interest] => 0
+            [interest_type] => 1
+            [interest_review] => 0
+            [interest_type_review] => 1
+            [insurance] => 1000.000000
+            [shipping_fee] => 120.000000
+            [reply] => 
+        )
+
+    [InsData] => Array
+        (
+            [o_id] => 155
+            [period] => 0
+            [period_review] => 0
+            [monthly_payment] => 0
+            [down_payment] => 0
+            [symbol] => USDT
+        )
+
+    [Detail] => Array
+        (
+            [o_id] => 155
+            [p_id] => 6
+            [pc_id] => 70
+            [product_no] => shop02
+            [name] => [{"name":"攜帶式水壺","lang_id":1},{"name":"携带式水壶","lang_id":2},{"name":"portable kettle","lang_id":3},{"name":"ポータブルケトル","lang_id":4},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1},{"name":"攜帶式水壺","lang_id":1}]
+            [attributeData] => [{"lang_id":1,"name":"綠色 + 甲等"},{"lang_id":2,"name":"綠色 + 甲等"},{"lang_id":3,"name":"Green + 甲等"},{"lang_id":4,"name":"緑 + 甲等"},{"lang_id":5,"name":"綠色 + 甲等"},{"lang_id":6,"name":"綠色 + 甲等"},{"lang_id":7,"name":"綠色 + 甲等"}]
+            [price] => 2000
+            [price_review] => 2000
+            [symbol] => USDT
+            [num] => 1
+        )
+
+    [PurchaseData] => Array
+        (
+            [o_id] => 155
+            [m_id] => 1
+            [name] => Erasmo Ramirez
+            [birth] => 1993-11-23
+            [TWID] => M223355663
+            [TWID_county] => -99
+            [TWID_type] => -99
+            [phone] => 0900000001
+            [type] => 1
+            [house_type] => -99
+            [can_apply] => -99
+        )
+
+    [datetime] => 2024-12-13 03:23:37
+)
+
+========END========

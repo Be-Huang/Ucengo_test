@@ -1,0 +1,335 @@
+2025-03-07 16:46:57
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 44
+            [status] => 2
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 10
+            [product_no] => Yu11
+            [price] => 100.000000
+            [discounted_price] => 70.000000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => Array
+                (
+                    [0] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                )
+
+            [tag] => Array
+                (
+                    [0] => SDP
+                    [1] => 教士
+                )
+
+            [image] => [{"main": 1, "image": "products/Yu11/Yu11_1737358820_0.png"}, {"main": 0, "image": "products/Yu11/Yu11_1741256101_1.png"}]
+            [contents] => <p><strong>達比修有</strong>（<a class="mw-redirect" title="日語" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E8%AA%9E">日文</a>：<span lang="ja">ダルビッシュ 有</span>，<a class="mw-redirect" title="波斯語" href="https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%AA%9E">波斯語</a>：<span dir="rtl" lang="fa">فرید یو درویش صفت</span>&lrm;，<small><a class="mw-redirect" title="波斯語羅馬化" href="https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%AA%9E%E7%BE%85%E9%A6%AC%E5%8C%96">羅馬化</a>：</small><span lang="fa-Latn" title="波斯語羅馬化">Farid Yu Darvish Sefat</span>，1986年8月16日<span class="useeditintro" title="Template:BLP editintro">&mdash;</span>）為<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a><a title="大阪府" href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%BA%9C">大阪</a><a title="羽曳野市" href="https://zh.wikipedia.org/wiki/%E7%BE%BD%E6%9B%B3%E9%87%8E%E5%B8%82">羽曳野市</a>出身的職業棒球選手，擔任投手，目前效力於<a class="mw-redirect" title="MLB" href="https://zh.wikipedia.org/wiki/MLB">MLB</a>球隊<a class="mw-redirect" title="聖地牙哥教士隊" href="https://zh.wikipedia.org/wiki/%E8%81%96%E5%9C%B0%E7%89%99%E5%93%A5%E6%95%99%E5%A3%AB%E9%9A%8A">聖地牙哥教士隊</a>。父親是<a title="伊朗" href="https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97">伊朗</a>人，母親是<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a>人。達比修為了代表<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a>參加<a class="mw-redirect" title="2008年夏季奧林匹克運動會棒球比賽" href="https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A%E6%A3%92%E7%90%83%E6%AF%94%E8%B5%9B">2008年北京奧運</a>，放棄原本<a class="mw-redirect" title="雙重國籍" href="https://zh.wikipedia.org/wiki/%E9%9B%99%E9%87%8D%E5%9C%8B%E7%B1%8D">雙重國籍</a>中的<a title="伊朗" href="https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97">伊朗</a><a title="國籍" href="https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%B1%8D">國籍</a>，至今只持有<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a><a title="國籍" href="https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%B1%8D">國籍</a><sup id="cite_ref-1" class="reference"><a href="https://zh.wikipedia.org/zh-tw/%E9%81%94%E6%AF%94%E4%BF%AE%E6%9C%89#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>。</p>
+<p>2011年球季後以入札制度轉投<a class="mw-disambig" title="大聯盟" href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%81%AF%E7%9B%9F">大聯盟</a>，12月19日由<a title="德州遊騎兵" href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9E%E9%81%8A%E9%A8%8E%E5%85%B5">德州遊騎兵</a>以5170萬<a class="mw-redirect" title="美金" href="https://zh.wikipedia.org/wiki/%E7%BE%8E%E9%87%91">美金</a>的入札金取得交涉權，為<a title="日本職棒" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%81%B7%E6%A3%92">日本職棒</a>實施<span class="ilh-all" data-orig-title="入札制度" data-lang-code="ja" data-lang-name="日語" data-foreign-title="ポスティングシステム"><span class="ilh-page"><a class="new" title="入札制度（頁面不存在）" href="https://zh.wikipedia.org/w/index.php?title=%E5%85%A5%E6%9C%AD%E5%88%B6%E5%BA%A6&amp;action=edit&amp;redlink=1">入札制度</a></span></span>以來入札金最高的<a title="球員" href="https://zh.wikipedia.org/wiki/%E7%90%83%E5%93%A1">球員</a>。<sup id="cite_ref-2" class="reference"><a href="https://zh.wikipedia.org/zh-tw/%E9%81%94%E6%AF%94%E4%BF%AE%E6%9C%89#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>2017年7月31日，為了季後賽補強戰力的<a title="洛杉磯道奇" href="https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6%E9%81%93%E5%A5%87">道奇隊</a>與<a title="德州遊騎兵" href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9E%E9%81%8A%E9%A8%8E%E5%85%B5">遊騎兵隊</a>完成交易協議，達比修有轉入道奇隊。2018年2月，與小熊隊簽下6年合約。2020年12月，與<a title="聖地牙哥教士" href="https://zh.wikipedia.org/wiki/%E5%9C%A3%E8%BF%AD%E6%88%88%E6%95%99%E5%A3%AB">聖地牙哥教士隊</a>簽約。</p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-19T23:40:20.000000Z
+            [updated_at] => 2025-03-06T10:16:12.000000Z
+            [deleted_at] => 2025-03-06 18:16:05
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => 達比修有
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => Yu Darvish
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                    [4] => Array
+                        (
+                            [lang] => 5
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://192.168.18.244:18101/show?product=Yu11&key=0
+                        )
+
+                    [1] => Array
+                        (
+                            [main] => 0
+                            [image] => http://192.168.18.244:18101/show?product=Yu11&key=1
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 194
+                                    [p_id] => 44
+                                    [attr_id] => 1
+                                    [attrd_id] => 30
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-19T23:40:00.000000Z
+                                    [updated_at] => 2025-01-19T23:40:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 紅色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 197
+                                    [p_id] => 44
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2025-03-06T10:15:00.000000Z
+                                    [updated_at] => 2025-03-06T10:15:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 198
+                                    [p_id] => 44
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2025-03-06T10:15:00.000000Z
+                                    [updated_at] => 2025-03-06T10:15:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 195
+                                    [p_id] => 44
+                                    [attr_id] => 3
+                                    [attrd_id] => 11
+                                    [is_life] => 1
+                                    [created_at] => 2025-01-19T23:40:00.000000Z
+                                    [updated_at] => 2025-01-19T23:40:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 512G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 199
+                                    [p_id] => 44
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2025-03-06T10:15:00.000000Z
+                                    [updated_at] => 2025-03-06T10:15:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 66
+                    [name] => 達比修有
+                    [lang_id] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 67
+                    [name] => Yu Darvish
+                    [lang_id] => 3
+                )
+
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-03-07 16:46:57
+)
+
+========END========
+2025-03-07 16:47:24
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 44
+            [status] => 1
+            [category_id] => 7
+            [category_detail_id] => 4
+            [category_detail_info_id] => 10
+            [product_no] => Yu11
+            [price] => 100.000000
+            [discounted_price] => 70.000000
+            [symbol] => USDT
+            [can_coupon] => 0
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => -99
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["SDP", "教士"]
+            [image] => [{"main": 1, "image": "products/Yu11/Yu11_1737358820_0.png"}, {"main": 0, "image": "products/Yu11/Yu11_1741256101_1.png"}]
+            [contents] => <p><strong>達比修有</strong>（<a class="mw-redirect" title="日語" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E8%AA%9E">日文</a>：<span lang="ja">ダルビッシュ 有</span>，<a class="mw-redirect" title="波斯語" href="https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%AA%9E">波斯語</a>：<span dir="rtl" lang="fa">فرید یو درویش صفت</span>&lrm;，<small><a class="mw-redirect" title="波斯語羅馬化" href="https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%AA%9E%E7%BE%85%E9%A6%AC%E5%8C%96">羅馬化</a>：</small><span lang="fa-Latn" title="波斯語羅馬化">Farid Yu Darvish Sefat</span>，1986年8月16日<span class="useeditintro" title="Template:BLP editintro">&mdash;</span>）為<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a><a title="大阪府" href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%BA%9C">大阪</a><a title="羽曳野市" href="https://zh.wikipedia.org/wiki/%E7%BE%BD%E6%9B%B3%E9%87%8E%E5%B8%82">羽曳野市</a>出身的職業棒球選手，擔任投手，目前效力於<a class="mw-redirect" title="MLB" href="https://zh.wikipedia.org/wiki/MLB">MLB</a>球隊<a class="mw-redirect" title="聖地牙哥教士隊" href="https://zh.wikipedia.org/wiki/%E8%81%96%E5%9C%B0%E7%89%99%E5%93%A5%E6%95%99%E5%A3%AB%E9%9A%8A">聖地牙哥教士隊</a>。父親是<a title="伊朗" href="https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97">伊朗</a>人，母親是<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a>人。達比修為了代表<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a>參加<a class="mw-redirect" title="2008年夏季奧林匹克運動會棒球比賽" href="https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A%E6%A3%92%E7%90%83%E6%AF%94%E8%B5%9B">2008年北京奧運</a>，放棄原本<a class="mw-redirect" title="雙重國籍" href="https://zh.wikipedia.org/wiki/%E9%9B%99%E9%87%8D%E5%9C%8B%E7%B1%8D">雙重國籍</a>中的<a title="伊朗" href="https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97">伊朗</a><a title="國籍" href="https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%B1%8D">國籍</a>，至今只持有<a title="日本" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC">日本</a><a title="國籍" href="https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%B1%8D">國籍</a><sup id="cite_ref-1" class="reference"><a href="https://zh.wikipedia.org/zh-tw/%E9%81%94%E6%AF%94%E4%BF%AE%E6%9C%89#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>。</p>
+<p>2011年球季後以入札制度轉投<a class="mw-disambig" title="大聯盟" href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%81%AF%E7%9B%9F">大聯盟</a>，12月19日由<a title="德州遊騎兵" href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9E%E9%81%8A%E9%A8%8E%E5%85%B5">德州遊騎兵</a>以5170萬<a class="mw-redirect" title="美金" href="https://zh.wikipedia.org/wiki/%E7%BE%8E%E9%87%91">美金</a>的入札金取得交涉權，為<a title="日本職棒" href="https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%81%B7%E6%A3%92">日本職棒</a>實施<span class="ilh-all" data-orig-title="入札制度" data-lang-code="ja" data-lang-name="日語" data-foreign-title="ポスティングシステム"><span class="ilh-page"><a class="new" title="入札制度（頁面不存在）" href="https://zh.wikipedia.org/w/index.php?title=%E5%85%A5%E6%9C%AD%E5%88%B6%E5%BA%A6&amp;action=edit&amp;redlink=1">入札制度</a></span></span>以來入札金最高的<a title="球員" href="https://zh.wikipedia.org/wiki/%E7%90%83%E5%93%A1">球員</a>。<sup id="cite_ref-2" class="reference"><a href="https://zh.wikipedia.org/zh-tw/%E9%81%94%E6%AF%94%E4%BF%AE%E6%9C%89#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>2017年7月31日，為了季後賽補強戰力的<a title="洛杉磯道奇" href="https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6%E9%81%93%E5%A5%87">道奇隊</a>與<a title="德州遊騎兵" href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9E%E9%81%8A%E9%A8%8E%E5%85%B5">遊騎兵隊</a>完成交易協議，達比修有轉入道奇隊。2018年2月，與小熊隊簽下6年合約。2020年12月，與<a title="聖地牙哥教士" href="https://zh.wikipedia.org/wiki/%E5%9C%A3%E8%BF%AD%E6%88%88%E6%95%99%E5%A3%AB">聖地牙哥教士隊</a>簽約。</p>
+            [shoppingGuidelines] => 
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2025-01-19T23:40:20.000000Z
+            [updated_at] => 2025-03-07T08:46:57.000000Z
+            [deleted_at] => 2025-03-07 16:46:57
+            [has_discount] => 1
+            [has_period] => 0
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 377
+                    [difference] => 10.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 3
+                )
+
+            [1] => Array
+                (
+                    [id] => 383
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 5
+                )
+
+            [2] => Array
+                (
+                    [id] => 381
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 11
+                )
+
+            [3] => Array
+                (
+                    [id] => 379
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 10
+                )
+
+            [4] => Array
+                (
+                    [id] => 382
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [5] => Array
+                (
+                    [id] => 380
+                    [difference] => 0.000000
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 6
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+        )
+
+    [FeaturedData] => Array
+        (
+        )
+
+    [datetime] => 2025-03-07 16:47:24
+)
+
+========END========

@@ -1,0 +1,3783 @@
+2023-09-18 13:44:10
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-17T09:00:56.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 13:44:10
+)
+
+========END========
+2023-09-18 13:59:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T05:57:20.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 13:59
+                    [updated_at] => 2023-09-18 13:59
+                )
+
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 13:59:46
+)
+
+========END========
+2023-09-18 14:01:09
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T05:59:58.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:01
+                    [updated_at] => 2023-09-18 14:01
+                )
+
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:01:09
+)
+
+========END========
+2023-09-18 14:10:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:01:09.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:10
+                    [updated_at] => 2023-09-18 14:10
+                )
+
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:10:35
+)
+
+========END========
+2023-09-18 14:11:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:10:35.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:11
+                    [updated_at] => 2023-09-18 14:11
+                )
+
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:11:48
+)
+
+========END========
+2023-09-18 14:13:29
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:11:48.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 17
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:11:00.000000Z
+                                    [updated_at] => 2023-09-18T06:11:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                            [2] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 11
+                                    [attrd_name] => 512G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 11
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:13
+                    [updated_at] => 2023-09-18 14:13
+                )
+
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:13:29
+)
+
+========END========
+2023-09-18 14:16:30
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 17
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [Combination] => Array
+        (
+            [id] => 32
+            [is_life] => 0
+        )
+
+    [NewCombination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 11
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 12
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 13
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:16:30
+)
+
+========END========
+2023-09-18 14:16:45
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:13:29.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 11
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 12
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 13
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-01T07:06:00.000000Z
+                                    [updated_at] => 2023-09-01T07:06:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 11
+                    [pa_id2] => 19
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 12
+                    [pa_id2] => 19
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 13
+                    [pa_id2] => 19
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:16
+                    [updated_at] => 2023-09-18 14:16
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:16:45
+)
+
+========END========
+2023-09-18 14:19:13
+Array
+(
+    [function] => removeAttr
+    [data] => Array
+        (
+            [id] => 19
+            [info] => Array
+                (
+                    [is_life] => 0
+                )
+
+        )
+
+    [Combination] => Array
+        (
+            [id] => 38
+            [is_life] => 0
+        )
+
+    [NewCombination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 11
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:19
+                    [updated_at] => 2023-09-18 14:19
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 12
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:19
+                    [updated_at] => 2023-09-18 14:19
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 13
+                    [pa_id2] => -99
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:19
+                    [updated_at] => 2023-09-18 14:19
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:19:13
+)
+
+========END========
+2023-09-18 14:20:08
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:16:45.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 2
+                            [name] => 尺寸
+                            [attrd_id] => -99
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => -99
+                        )
+
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 2
+                                    [attrd_id] => 7
+                                    [name] => L
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [name] => 黑色
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 2
+                    [attrd_id] => 7
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:20
+                    [updated_at] => 2023-09-18 14:20
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 1
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:20
+                    [updated_at] => 2023-09-18 14:20
+                )
+
+            [2] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 4
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:20
+                    [updated_at] => 2023-09-18 14:20
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 20
+                    [pa_id2] => 21
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:20
+                    [updated_at] => 2023-09-18 14:20
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 20
+                    [pa_id2] => 22
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:20
+                    [updated_at] => 2023-09-18 14:20
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:20:08
+)
+
+========END========
+2023-09-18 14:20:13
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:20:08.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 42
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 43
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":42,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":43,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":42,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":43,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":42,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":43,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:20:13
+)
+
+========END========
+2023-09-18 14:21:13
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:20:13.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                    [0] => Array
+                        (
+                            [attr_id] => 1
+                            [name] => 顏色
+                            [attrd_id] => -99
+                        )
+
+                    [1] => Array
+                        (
+                            [attr_id] => 3
+                            [name] => 容量
+                            [attrd_id] => -99
+                        )
+
+                )
+
+            [Detail] => Array
+                (
+                )
+
+            [ary_Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [name] => 128G
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 1
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+            [1] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 3
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+            [2] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 4
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+            [3] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 9
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 1
+                    [pa_id2] => 4
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 2
+                    [pa_id2] => 4
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 3
+                    [pa_id2] => 4
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:21
+                    [updated_at] => 2023-09-18 14:21
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:21:13
+)
+
+========END========
+2023-09-18 14:21:18
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:21:13.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":2,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":3,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":2,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":3,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":2,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":3,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:21:18
+)
+
+========END========
+2023-09-18 14:43:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:21:18.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 1
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 2
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 3
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 4
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 3
+                    [attrd_id] => 10
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:43
+                    [updated_at] => 2023-09-18 14:43
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 1
+                    [pa_id2] => 7
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:43
+                    [updated_at] => 2023-09-18 14:43
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 2
+                    [pa_id2] => 7
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:43
+                    [updated_at] => 2023-09-18 14:43
+                )
+
+            [2] => Array
+                (
+                    [pa_id1] => 3
+                    [pa_id2] => 7
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:43
+                    [updated_at] => 2023-09-18 14:43
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:43:33
+)
+
+========END========
+2023-09-18 14:43:58
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:43:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 4
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 6
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 7
+                )
+
+            [4] => Array
+                (
+                    [id] => 5
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 8
+                )
+
+            [5] => Array
+                (
+                    [id] => 6
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":2,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":3,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":4,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":5,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":6,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":2,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":3,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":4,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":5,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":6,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":2,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":3,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":4,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":5,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":6,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:43:58
+)
+
+========END========
+2023-09-18 14:44:28
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:43:58.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 1
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 2
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 3
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 4
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 7
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:43:00.000000Z
+                                    [updated_at] => 2023-09-18T06:43:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:44:28
+)
+
+========END========
+2023-09-18 14:44:33
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:44:28.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 4
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 6
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 7
+                )
+
+            [4] => Array
+                (
+                    [id] => 5
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 8
+                )
+
+            [5] => Array
+                (
+                    [id] => 6
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":2,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":3,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":4,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":5,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":6,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":2,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":3,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":4,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":5,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":6,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":2,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":3,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":4,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":5,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":6,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:44:33
+)
+
+========END========
+2023-09-18 14:44:46
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:44:33.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 1
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 2
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 3
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [3] => Array
+                                (
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 4
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 7
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:43:00.000000Z
+                                    [updated_at] => 2023-09-18T06:43:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+            [0] => Array
+                (
+                    [p_id] => 2
+                    [attr_id] => 1
+                    [attrd_id] => 12
+                    [is_life] => 1
+                    [created_at] => 2023-09-18 14:44
+                    [updated_at] => 2023-09-18 14:44
+                )
+
+        )
+
+    [combination] => Array
+        (
+            [0] => Array
+                (
+                    [pa_id1] => 4
+                    [pa_id2] => 8
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:44
+                    [updated_at] => 2023-09-18 14:44
+                )
+
+            [1] => Array
+                (
+                    [pa_id1] => 7
+                    [pa_id2] => 8
+                    [difference] => 0
+                    [stock] => 0
+                    [created_at] => 2023-09-18 14:44
+                    [updated_at] => 2023-09-18 14:44
+                )
+
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:44:46
+)
+
+========END========
+2023-09-18 14:45:20
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:44:46.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 4
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 6
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 7
+                )
+
+            [4] => Array
+                (
+                    [id] => 5
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 8
+                )
+
+            [5] => Array
+                (
+                    [id] => 6
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [6] => Array
+                (
+                    [id] => 7
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [7] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":2,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":3,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":4,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":5,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":6,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":7,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":8,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":2,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":3,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":4,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":5,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":6,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":7,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":8,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":2,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":3,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":4,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":5,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":6,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":7,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":8,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 14:45:20
+)
+
+========END========
+2023-09-18 15:04:59
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 2
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T06:45:20.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 1
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 2
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 3
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 8
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:44:00.000000Z
+                                    [updated_at] => 2023-09-18T06:44:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 4
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 7
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:43:00.000000Z
+                                    [updated_at] => 2023-09-18T06:43:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 15:04:59
+)
+
+========END========
+2023-09-18 16:29:35
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [payment_method] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [shipping] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T07:04:59.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+            [has_upload] => 0
+            [product_name] => Array
+                (
+                    [0] => Array
+                        (
+                            [lang] => 1
+                            [name] => TEST
+                        )
+
+                    [1] => Array
+                        (
+                            [lang] => 2
+                            [name] => 
+                        )
+
+                    [2] => Array
+                        (
+                            [lang] => 3
+                            [name] => 
+                        )
+
+                    [3] => Array
+                        (
+                            [lang] => 4
+                            [name] => 
+                        )
+
+                )
+
+            [product_oldimg] => Array
+                (
+                    [0] => Array
+                        (
+                            [main] => 1
+                            [image] => http://139.59.115.174:8019/show?product=TEST1234&key=0
+                        )
+
+                )
+
+            [product_img] => Array
+                (
+                )
+
+            [ary_attribute] => Array
+                (
+                )
+
+            [Detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 1
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 1
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 綠色
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 2
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 3
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 藍色
+                                )
+
+                            [2] => Array
+                                (
+                                    [id] => 3
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 4
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 黑色
+                                )
+
+                            [3] => Array
+                                (
+                                    [id] => 8
+                                    [p_id] => 2
+                                    [attr_id] => 1
+                                    [attrd_id] => 12
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:44:00.000000Z
+                                    [updated_at] => 2023-09-18T06:44:00.000000Z
+                                    [attr_name] => 顏色
+                                    [attrd_name] => 白色
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [id] => 4
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 9
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:21:00.000000Z
+                                    [updated_at] => 2023-09-18T06:21:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 128G
+                                )
+
+                            [1] => Array
+                                (
+                                    [id] => 7
+                                    [p_id] => 2
+                                    [attr_id] => 3
+                                    [attrd_id] => 10
+                                    [is_life] => 1
+                                    [created_at] => 2023-09-18T06:43:00.000000Z
+                                    [updated_at] => 2023-09-18T06:43:00.000000Z
+                                    [attr_name] => 容量
+                                    [attrd_name] => 256G
+                                )
+
+                        )
+
+                )
+
+            [ary_Detail] => Array
+                (
+                )
+
+        )
+
+    [attr] => Array
+        (
+        )
+
+    [combination] => Array
+        (
+        )
+
+    [product_name] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 3
+                    [name] => TEST
+                    [lang_id] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-18 16:29:35
+)
+
+========END========
+2023-09-18 16:29:40
+Array
+(
+    [function] => updateCalculation
+    [data] => Array
+        (
+            [id] => 2
+            [status] => 1
+            [category_id] => 2
+            [product_no] => TEST1234
+            [price] => 1000
+            [fee] => 0.00
+            [fee_type] => 1
+            [insurance] => 0
+            [shipping_fee] => 0
+            [payment_type] => ["1", "2"]
+            [payment_method] => ["1", "2"]
+            [shipping] => ["1", "2"]
+            [image] => [{"main": 1, "image": "products/TEST1234/TEST1234_1692175939_0.png"}]
+            [contents] => <p>克里姆林宮表示，在13日峰會上，俄羅斯與北韓元首互贈禮物，包括兩國製造的步槍等，會後普丁返回莫斯科，但金正恩的訪問還將持續數日。據悉，他將視察俄羅斯戰艦展示、參訪數間工廠，停留海參崴後，才返回北韓。</p>
+<p>BBC指出，這兩個被制裁政權會晤之際，他們與西方的關係皆處於歷史新低點。峰會期間，2名領袖討論了軍事問題及烏克蘭戰爭等，金正恩似乎對此表達支持，並且「意外延長」訪俄之旅。</p>
+<p>克宮發言人培斯科夫（Dmitry Peskov）未說明金正恩訪俄之旅延長的細節，但稱普丁「很感激地」接受了訪問北韓的邀請，還贈送一雙「上過太空很多次」的太空衣手套及一把俄製步槍，金正恩也回贈北韓製步槍等禮物。</p>
+            [shoppingGuidelines] => <p>此外，金正恩表達了對俄羅斯的支持，稱「我們將永遠支持普丁總統及俄國領導層的決定&hellip;共同對抗帝國主義。」普丁也透露，將會協助平壤開發衛星，但承認軍事合作「有一定的局限性」。</p>
+<p>美國對此表達關切，因為俄羅斯協助衛星科技，將改善北韓的導彈計畫。國務院發言人米勒（Matthew Miller）13日表示，「這令人相當不安」，且可能違反多項俄羅斯過去投票同意的聯合國安理會決議案。</p>
+<p>此前，美國就曾警告，如果北韓向俄羅斯提供武器，將「毫不猶豫」採取行動。克宮表示，對他們而言，重要的是俄羅斯和北韓的利益，「而非來自華府的警告」。</p>
+            [is_life] => 0
+            [is_delete] => 0
+            [created_at] => 2023-08-16T00:52:19.000000Z
+            [updated_at] => 2023-09-18T08:29:35.000000Z
+            [deleted_at] => 
+            [has_period] => 1
+            [has_attr] => 1
+            [attr_id] => -99
+        )
+
+    [ary_combination] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 4
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 6
+                )
+
+            [3] => Array
+                (
+                    [id] => 4
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 7
+                )
+
+            [4] => Array
+                (
+                    [id] => 5
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 8
+                )
+
+            [5] => Array
+                (
+                    [id] => 6
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [6] => Array
+                (
+                    [id] => 7
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+            [7] => Array
+                (
+                    [id] => 8
+                    [difference] => 0.00
+                    [type] => 1
+                    [is_life] => 1
+                    [stock] => 0
+                )
+
+        )
+
+    [ary_period] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [p_id] => 2
+                    [period] => 3
+                    [interest] => 2000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":2,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":3,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":4,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":5,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":6,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":7,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}","{\"combination\":8,\"down_payment\":1000,\"monthly_pay\":1000,\"_interest\":2000,\"total\":3000}"]
+                )
+
+            [1] => Array
+                (
+                    [id] => 6
+                    [p_id] => 2
+                    [period] => 6
+                    [interest] => 4000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":2,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":3,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":4,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":5,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":6,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":7,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}","{\"combination\":8,\"down_payment\":835,\"monthly_pay\":833,\"_interest\":4000,\"total\":5000}"]
+                )
+
+            [2] => Array
+                (
+                    [id] => 7
+                    [p_id] => 2
+                    [period] => 9
+                    [interest] => 1000.00
+                    [interest_type] => 1
+                    [is_life] => 1
+                    [jsonData] => ["{\"combination\":1,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":2,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":3,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":4,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":5,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":6,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":7,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}","{\"combination\":8,\"down_payment\":224,\"monthly_pay\":222,\"_interest\":1000,\"total\":2000}"]
+                )
+
+        )
+
+    [datetime] => 2023-09-18 16:29:40
+)
+
+========END========

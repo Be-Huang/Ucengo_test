@@ -1,0 +1,96 @@
+2023-10-17 13:55:05
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [id] => 4
+                    [member_no] => MYS2310121A6
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0975673906
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => chang123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$GnKX1JtWxgWKcg7kXoMpA.eTTROdza.6OiOq2Zy7Of1aVudf1J/ru
+                    [remark] => 
+                    [created_at] => 2023-10-12T07:58:06.000000Z
+                    [updated_at] => 2023-10-16T09:39:57.000000Z
+                    [create_at] => 2023-10-12 15:58:06
+                )
+
+        )
+
+    [datetime] => 2023-10-17 13:55:05
+)
+
+========END========
+2023-10-17 14:02:37
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 4
+            [info] => Array
+                (
+                    [id] => 4
+                    [member_no] => MYS2310121A6
+                    [name] => 金城武
+                    [birth] => 2023-10-01
+                    [TWID] => N111111111
+                    [phone] => 0977777777
+                    [phone_verified] => 1
+                    [type] => 2
+                    [account] => chang123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$GnKX1JtWxgWKcg7kXoMpA.eTTROdza.6OiOq2Zy7Of1aVudf1J/ru
+                    [remark] => 
+                    [created_at] => 2023-10-12T07:58:06.000000Z
+                    [updated_at] => 2023-10-17T05:55:05.000000Z
+                    [create_at] => 2023-10-12 15:58:06
+                )
+
+        )
+
+    [datetime] => 2023-10-17 14:02:37
+)
+
+========END========
+2023-10-17 14:05:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 5
+            [info] => Array
+                (
+                    [id] => 5
+                    [member_no] => KZY2310178SV
+                    [name] => 劉德華
+                    [birth] => 2023-10-17
+                    [TWID] => Q126000000
+                    [phone] => 0955555555
+                    [phone_verified] => 1
+                    [type] => 3
+                    [account] => test123456
+                    [password] => 12345678
+                    [passwd_hash] => $2y$10$z1iL0miyyvHXSUowbvFr8OniXWLzDtMcYMc5W/EEUtuH7KbYdsNyO
+                    [remark] => 
+                    [created_at] => 2023-10-17T06:04:49.000000Z
+                    [updated_at] => 2023-10-17T06:04:49.000000Z
+                    [create_at] => 2023-10-17 14:04:49
+                )
+
+        )
+
+    [datetime] => 2023-10-17 14:05:34
+)
+
+========END========

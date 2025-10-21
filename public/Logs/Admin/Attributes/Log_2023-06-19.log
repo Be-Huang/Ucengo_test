@@ -1,0 +1,70 @@
+2023-06-19 03:45:43
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => test
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-19 03:45:43
+)
+
+========END========
+2023-06-19 03:48:32
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => test
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-19 03:48:32
+)
+
+========END========
+2023-06-19 03:49:56
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => test2
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-19 03:49:56
+)
+
+========END========
+2023-06-19 03:51:22
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => test23
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-19 03:51:22
+)
+
+========END========
+2023-06-19 03:53:46
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [name] => test3
+            [is_life] => 1
+        )
+
+    [datetime] => 2023-06-19 03:53:46
+)
+
+========END========

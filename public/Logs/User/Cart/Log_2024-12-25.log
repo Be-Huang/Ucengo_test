@@ -1,0 +1,618 @@
+2024-12-25 03:24:50
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 7
+            [is_delete] => 1
+            [updated_at] => 2024-12-25 03:24:50
+        )
+
+    [datetime] => 2024-12-25 03:24:50
+)
+
+========END========
+2024-12-25 03:25:42
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 41
+            [pc_id] => 0
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 03:25:42
+        )
+
+    [datetime] => 2024-12-25 03:25:42
+)
+
+========END========
+2024-12-25 03:26:06
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 8
+            [is_delete] => 1
+            [updated_at] => 2024-12-25 03:26:06
+        )
+
+    [datetime] => 2024-12-25 03:26:06
+)
+
+========END========
+2024-12-25 03:26:35
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 41
+            [pc_id] => 0
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 03:26:35
+        )
+
+    [datetime] => 2024-12-25 03:26:35
+)
+
+========END========
+2024-12-25 03:26:40
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 9
+            [is_delete] => 1
+            [updated_at] => 2024-12-25 03:26:40
+        )
+
+    [datetime] => 2024-12-25 03:26:40
+)
+
+========END========
+2024-12-25 03:59:33
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 41
+            [pc_id] => 0
+            [quantity] => 2
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 03:59:33
+        )
+
+    [datetime] => 2024-12-25 03:59:33
+)
+
+========END========
+2024-12-25 03:59:44
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 39
+            [pc_id] => 0
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 03:59:44
+        )
+
+    [datetime] => 2024-12-25 03:59:44
+)
+
+========END========
+2024-12-25 05:26:07
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 4
+            [pc_id] => 297
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":"藍色 + 256G"},{"lang_id":2,"name":"藍色 + 256G"},{"lang_id":3,"name":"Blue + 256G"},{"lang_id":4,"name":"青 + 256G"},{"lang_id":5,"name":"藍色 + 256G"},{"lang_id":6,"name":"藍色 + 256G"},{"lang_id":7,"name":"藍色 + 256G"}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 05:26:07
+        )
+
+    [datetime] => 2024-12-25 05:26:07
+)
+
+========END========
+2024-12-25 05:29:17
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [m_id] => 1
+            [p_id] => 39
+            [pc_id] => 0
+            [quantity] => 1
+            [is_order] => 0
+            [is_delete] => 0
+            [attributeData] => [{"lang_id":1,"name":""},{"lang_id":2,"name":""},{"lang_id":3,"name":""},{"lang_id":4,"name":""},{"lang_id":5,"name":""},{"lang_id":6,"name":""},{"lang_id":7,"name":""}]
+            [periodData] => {"period":0,"down_payment":0,"monthly_pay":0,"total":0,"interest":0,"interest_type":1}
+            [created_at] => 2024-12-25 05:29:17
+        )
+
+    [datetime] => 2024-12-25 05:29:17
+)
+
+========END========
+2024-12-25 05:42:53
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 05:42:53
+)
+
+========END========
+2024-12-25 05:43:10
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 39
+            [status] => 2
+            [category_id] => 13
+            [product_no] => TRON001
+            [price] => 2.000000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 10
+            [payment_type] => ["2"]
+            [shipping] => ["1"]
+            [tag] => ["11"]
+            [image] => http://192.168.18.244:18101/show?product=TRON001&key=0
+            [contents] => 
+            [shoppingGuidelines] => 
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-09-13T10:47:36.000000Z
+            [updated_at] => 2024-12-16T02:27:24.000000Z
+            [deleted_at] => 2024-12-16 02:27:24
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 2.000000
+            [product_name] => Tron Test
+            [category_name] => 限時出清
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 2.000000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 05:43:10
+)
+
+========END========
+2024-12-25 05:43:17
+Array
+(
+    [function] => deleteCart
+    [data] => Array
+        (
+            [id] => 12
+            [is_delete] => 1
+            [updated_at] => 2024-12-25 05:43:17
+        )
+
+    [datetime] => 2024-12-25 05:43:17
+)
+
+========END========
+2024-12-25 06:50:57
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 3
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 06:50:57
+)
+
+========END========
+2024-12-25 07:04:19
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 07:04:19
+)
+
+========END========
+2024-12-25 07:06:19
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 07:06:19
+)
+
+========END========
+2024-12-25 07:33:30
+Array
+(
+    [function] => addCart
+    [data] => Array
+        (
+            [id] => 41
+            [status] => 2
+            [category_id] => 23
+            [product_no] => TEST241203
+            [price] => 0.010000
+            [symbol] => USDT
+            [fee] => 0.000000
+            [fee_type] => 1
+            [insurance] => 0.000000
+            [shipping_fee] => 0.000000
+            [stock] => 100
+            [payment_type] => ["2", "3"]
+            [shipping] => ["1"]
+            [tag] => ["A1", "A2", "A4", "A5", "A23"]
+            [image] => http://192.168.18.244:18101/show?product=TEST241203&key=0
+            [contents] => <p>111</p>
+            [shoppingGuidelines] => <p>111</p>
+            [tags] => 
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2024-12-03T07:57:37.000000Z
+            [updated_at] => 2024-12-24T07:18:32.000000Z
+            [deleted_at] => 2024-12-24 07:18:32
+            [has_period] => 0
+            [has_attr] => 0
+            [attr_id] => -99
+            [_price] => 0.010000
+            [product_name] => TEST241203
+            [category_name] => AAA
+            [pc_id] => 0
+            [quantity] => 1
+            [firstAttr] => 
+            [direct_purchase] => 1
+            [original_price] => 0.010000
+            [chain] => tron
+        )
+
+    [datetime] => 2024-12-25 07:33:30
+)
+
+========END========
+2024-12-25 09:25:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 1
+            [updated_at] => 2024-12-25 09:25:48
+        )
+
+    [datetime] => 2024-12-25 09:25:48
+)
+
+========END========
+2024-12-25 09:26:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 2
+            [updated_at] => 2024-12-25 09:26:18
+        )
+
+    [datetime] => 2024-12-25 09:26:18
+)
+
+========END========
+2024-12-25 09:26:48
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 3
+            [updated_at] => 2024-12-25 09:26:48
+        )
+
+    [datetime] => 2024-12-25 09:26:48
+)
+
+========END========
+2024-12-25 09:26:52
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 1
+            [updated_at] => 2024-12-25 09:26:52
+        )
+
+    [datetime] => 2024-12-25 09:26:52
+)
+
+========END========
+2024-12-25 09:34:18
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 2
+            [updated_at] => 2024-12-25 09:34:18
+        )
+
+    [datetime] => 2024-12-25 09:34:18
+)
+
+========END========
+2024-12-25 09:34:20
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 3
+            [updated_at] => 2024-12-25 09:34:20
+        )
+
+    [datetime] => 2024-12-25 09:34:20
+)
+
+========END========
+2024-12-25 09:34:21
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 4
+            [updated_at] => 2024-12-25 09:34:21
+        )
+
+    [datetime] => 2024-12-25 09:34:21
+)
+
+========END========
+2024-12-25 09:34:24
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 5
+            [updated_at] => 2024-12-25 09:34:24
+        )
+
+    [datetime] => 2024-12-25 09:34:24
+)
+
+========END========
+2024-12-25 09:34:25
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 6
+            [updated_at] => 2024-12-25 09:34:25
+        )
+
+    [datetime] => 2024-12-25 09:34:25
+)
+
+========END========
+2024-12-25 09:34:26
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 17
+            [quantity] => 7
+            [updated_at] => 2024-12-25 09:34:26
+        )
+
+    [datetime] => 2024-12-25 09:34:26
+)
+
+========END========

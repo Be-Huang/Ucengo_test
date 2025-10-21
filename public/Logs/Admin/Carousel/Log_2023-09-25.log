@@ -1,0 +1,53 @@
+2023-09-25 10:21:34
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 2
+            [info] => Array
+                (
+                    [id] => 2
+                    [customize_id] => BVW230815VPJ
+                    [title] => Title2
+                    [link] => https://www.youtube.
+                    [image] => "carousel\/BVW230815VPJ\/BVW230815VPJ_1695608494.png"
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-14T19:33:15.000000Z
+                    [updated_at] => 2023-09-22T10:25:51.000000Z
+                    [has_upload] => 1
+                )
+
+        )
+
+    [datetime] => 2023-09-25 10:21:34
+)
+
+========END========
+2023-09-25 10:21:42
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [info] => Array
+                (
+                    [id] => 1
+                    [customize_id] => NTU2308158G3
+                    [title] => Title1
+                    [link] => https://google.com
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-14T18:31:48.000000Z
+                    [updated_at] => 2023-09-22T10:25:30.000000Z
+                    [has_upload] => 0
+                )
+
+        )
+
+    [datetime] => 2023-09-25 10:21:42
+)
+
+========END========

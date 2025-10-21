@@ -1,0 +1,333 @@
+2024-11-15 02:13:25
+Array
+(
+    [function] => updateData
+    [create] => Array
+        (
+        )
+
+    [list] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-08-31T02:14:24.000000Z
+                    [deleted_at] => 
+                    [name] => 綠色4
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 綠色4
+                            [2] => 綠色
+                            [3] => Green
+                            [4] => 緑
+                        )
+
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-06-20T13:55:00.000000Z
+                    [deleted_at] => 
+                    [name] => 藍色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 藍色
+                            [2] => 藍色
+                            [3] => Blue
+                            [4] => 青
+                        )
+
+                )
+
+            [2] => Array
+                (
+                    [id] => 4
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T18:39:00.000000Z
+                    [updated_at] => 2023-06-20T18:39:00.000000Z
+                    [deleted_at] => 
+                    [name] => 黑色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 黑色
+                            [2] => 黑色
+                            [3] => Black
+                            [4] => 黒
+                        )
+
+                )
+
+            [3] => Array
+                (
+                    [id] => 12
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30T01:02:00.000000Z
+                    [updated_at] => 2023-08-30T01:02:00.000000Z
+                    [deleted_at] => 
+                    [name] => 白色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 白色
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2024-11-15 02:13:25
+)
+
+========END========
+2024-11-15 02:13:33
+Array
+(
+    [function] => updateData
+    [create] => Array
+        (
+        )
+
+    [list] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-08-31T02:14:24.000000Z
+                    [deleted_at] => 
+                    [name] => 綠色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 綠色
+                            [2] => 綠色
+                            [3] => Green
+                            [4] => 緑
+                        )
+
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-06-20T13:55:00.000000Z
+                    [deleted_at] => 
+                    [name] => 藍色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 藍色
+                            [2] => 藍色
+                            [3] => Blue
+                            [4] => 青
+                        )
+
+                )
+
+            [2] => Array
+                (
+                    [id] => 4
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T18:39:00.000000Z
+                    [updated_at] => 2023-06-20T18:39:00.000000Z
+                    [deleted_at] => 
+                    [name] => 黑色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 黑色
+                            [2] => 黑色
+                            [3] => Black
+                            [4] => 黒
+                        )
+
+                )
+
+            [3] => Array
+                (
+                    [id] => 12
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30T01:02:00.000000Z
+                    [updated_at] => 2023-08-30T01:02:00.000000Z
+                    [deleted_at] => 
+                    [name] => 白色
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 白色
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2024-11-15 02:13:33
+)
+
+========END========
+2024-11-15 02:13:57
+Array
+(
+    [function] => updateData
+    [create] => Array
+        (
+            [0] => Array
+                (
+                    [name] => 赤
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 紅色
+                            [2] => 
+                            [3] => 
+                            [4] => 赤
+                            [5] => 
+                        )
+
+                    [is_life] => 1
+                    [is_delete] => 0
+                )
+
+        )
+
+    [list] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-08-31T02:14:24.000000Z
+                    [deleted_at] => 
+                    [name] => 緑
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 綠色
+                            [2] => 綠色
+                            [3] => Green
+                            [4] => 緑
+                        )
+
+                )
+
+            [1] => Array
+                (
+                    [id] => 3
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T13:55:00.000000Z
+                    [updated_at] => 2023-06-20T13:55:00.000000Z
+                    [deleted_at] => 
+                    [name] => 青
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 藍色
+                            [2] => 藍色
+                            [3] => Blue
+                            [4] => 青
+                        )
+
+                )
+
+            [2] => Array
+                (
+                    [id] => 4
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-06-20T18:39:00.000000Z
+                    [updated_at] => 2023-06-20T18:39:00.000000Z
+                    [deleted_at] => 
+                    [name] => 黒
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 黑色
+                            [2] => 黑色
+                            [3] => Black
+                            [4] => 黒
+                        )
+
+                )
+
+            [3] => Array
+                (
+                    [id] => 12
+                    [attr_id] => 1
+                    [is_life] => 1
+                    [is_delete] => 0
+                    [created_at] => 2023-08-30T01:02:00.000000Z
+                    [updated_at] => 2023-08-30T01:02:00.000000Z
+                    [deleted_at] => 
+                    [error_null] => 
+                    [error_format] => 
+                    [error_repeat] => 
+                    [_name] => Array
+                        (
+                            [1] => 白色
+                        )
+
+                )
+
+        )
+
+    [datetime] => 2024-11-15 02:13:57
+)
+
+========END========

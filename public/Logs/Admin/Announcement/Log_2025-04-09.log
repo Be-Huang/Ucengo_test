@@ -1,0 +1,81 @@
+2025-04-09 10:59:40
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => 比特幣未能躲過「黑色星期一」風暴 跌至約7.6萬美元
+            [announcement_time] => 2025-04-09T10:59
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-04-09 10:59:40
+)
+
+========END========
+2025-04-09 11:01:34
+Array
+(
+    [function] => saveData
+    [data] => Array
+        (
+            [title] => 監管愈漸清晰，Tether計劃為美國市場發行新穩定幣
+            [announcement_time] => 2025-04-09T11:01
+            [is_life] => 1
+            [is_delete] => 0
+        )
+
+    [datetime] => 2025-04-09 11:01:34
+)
+
+========END========
+2025-04-09 11:03:31
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 0
+        )
+
+    [datetime] => 2025-04-09 11:03:31
+)
+
+========END========
+2025-04-09 11:04:08
+Array
+(
+    [function] => changeLife
+    [data] => Array
+        (
+            [id] => 1
+            [is_life] => 1
+        )
+
+    [datetime] => 2025-04-09 11:04:08
+)
+
+========END========
+2025-04-09 11:04:33
+Array
+(
+    [function] => updateData
+    [data] => Array
+        (
+            [id] => 1
+            [title] => 交易所執照申請倒數、USDT 交易對須許可！台灣金管會：逾半仍未動作，未申請恐面臨刑責
+            [announcement_time] => 2025-03-19 01:45:19
+            [is_life] => 1
+            [is_delete] => 0
+            [created_at] => 2025-03-19T08:45:19.000000Z
+            [updated_at] => 2025-04-09T03:04:08.000000Z
+            [deleted_at] => 2025-03-19 18:15:44
+            [has_upload] => 0
+        )
+
+    [datetime] => 2025-04-09 11:04:33
+)
+
+========END========

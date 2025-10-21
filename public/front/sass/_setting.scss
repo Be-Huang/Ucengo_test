@@ -1,0 +1,170 @@
+$light-purple: #eceef8;
+$middle-purple: #5f80f5;
+$blue-purple: #5894ea;
+$light-blue-purple: #92b6ec;
+$dark-purple: #5f80f5;
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@mixin textWrap($row) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $row;
+  overflow: hidden;
+}
+@mixin inputSet() {
+  background: $dark-purple;
+  border: solid 1px $dark-purple;
+  color: $light-purple;
+  padding: 3px 5px;
+  border-radius: 5px;
+  &::placeholder {
+    color: $light-purple;
+    font-weight: 300;
+    font-size: 13px;
+  }
+  &:focus {
+    border: solid 1px $dark-purple;
+    outline: none;
+  }
+}
+@mixin borderLine() {
+  border-right: solid 1px #1c253b;
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    right: 0.5px;
+    width: 1px;
+    top: 0px;
+    height: 100%;
+    background: #d8e1f22a;
+  }
+}
+@mixin bluePrimaryBtn($width) {
+  cursor: pointer;
+  padding: 12px 0px;
+  background: #146f50;
+  color: white;
+  width: $width;
+  border: none;
+  transition: 0.3s;
+  &:hover {
+    color: white;
+  }
+}
+@mixin blueSecondBtn($width) {
+  cursor: pointer;
+  padding: 12px 0px;
+  color: #585858;
+  width: $width;
+  background: transparent;
+  border: 1px solid #c3c3c3;
+  transition: 0.3s;
+  &:hover {
+    color: #585858;
+  }
+}
+.fa-ellipsis-h.more {
+  color: $dark-purple;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  height: 100vh;
+  background-image: none;
+  background-color: #edf2fb;
+  font-family: 'Noto Sans TC', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+div {
+  &::-webkit-scrollbar {
+    display: none; /* 不顯示滾動條 */
+  }
+}
+.container-fluid {
+  max-width: 1500px;
+}
+a {
+  text-decoration: none;
+}
+.color-lbp {
+  color: #54e5b5;
+}
+.color-red {
+  color: #e02323 !important;
+}
+.color-green {
+  color: #54e5b5 !important;
+}
+.color-gray {
+  color: #c3c3c3 !important;
+}
+.bg-dark-purple {
+  background: $dark-purple !important;
+}
+.text-red {
+  color: $danger !important;
+}
+.btn-group {
+  display: flex;
+  width: 100%;
+  .btn {
+    flex: 1;
+    width: auto;
+    margin-right: 8px;
+    &:last-child {
+      margin-right: 0px;
+    }
+  }
+}
+.btn-tab {
+  padding: 16px;
+  border-bottom: 0px;
+  .btn {
+    margin-right: 0px;
+  }
+}
+.btn-secondary {
+  border: none;
+  background-color: $secondary;
+  &:hover {
+    background-color: $secondary-light;
+  }
+}
+.btn-light-primary {
+  color: $white;
+  background-color: rgba($primary, 0.6);
+  &.active {
+    color: $white;
+    background-color: $primary;
+  }
+}
+.btn-ghost {
+  color: $icon-gray;
+  border: 1px solid $secondary;
+  background-color: transparent;
+}
+.btn-cancel {
+  color: $dark-gray;
+  border-radius: 5px !important;
+  background-color: $light_gray;
+}
+.btn-full {
+  font-size: 16px;
+  width: 100%;
+  padding: 16px;
+  border-radius: 1000px;
+}
+.breadcrumb {
+  &-item {
+    a {
+      color: #484b61;
+    }
+  }
+  &-item.active {
+    font-weight: 600 !important;
+    color: $dark-purple !important;
+  }
+}
